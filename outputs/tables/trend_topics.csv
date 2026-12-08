@@ -1,0 +1,17 @@
+item,freq,year_q1,year_med,year_q3
+traffic monitoring,5,2019,2019,2021
+hidden markov models,6,2019,2019,2020
+computational efficiency,5,2019,2020,2021
+semi-supervised learning,8,2018,2020,2022
+offloading,23,2019,2021,2023
+collaborative ids,38,2019,2021,2023
+sdn/nfv,51,2020,2021,2023
+mitigation/response,52,2020,2022,2024
+smart city/home,57,2021,2022,2023
+false alarm reduction,81,2020,2022,2024
+lightweight models,158,2022,2023,2024
+privacy preservation,185,2021,2023,2024
+iot,467,2021,2023,2024
+non-iid data,17,2022,2024,2024
+scalability,17,2022,2024,2024
+zero trust,18,2023,2024,2024

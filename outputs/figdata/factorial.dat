@@ -1,0 +1,54 @@
+term	Dim1	Dim2	cluster	freq
+5g/6g/mec	-0.5568	-0.0293	0	146
+agriculture	0.4666	0.2647	0	25
+autoencoder	0.4481	1.1373	0	51
+blockchain	-0.6331	1.1599	0	84
+bot-iot	2.7026	0.7818	2	24
+botnet	1.1030	0.2035	1	43
+cicids2017/cse-cic-ids2018	1.4739	0.8458	2	32
+clustering	0.2062	-0.2428	0	24
+cnn	1.0928	1.1308	2	113
+collaborative/hierarchical ids	-0.4675	0.7757	0	171
+containers/kubernetes	-1.0492	-0.1721	0	22
+ddos/dos	0.4132	-0.1959	0	150
+decision tree/boosting	1.8209	-0.6001	1	60
+deep learning	0.5974	0.6032	0	244
+ensemble learning	0.9807	-0.3134	1	54
+explainable ai	0.3819	1.3932	0	30
+feature selection	1.2380	-0.5334	1	72
+federated learning	-0.1778	1.4480	0	179
+healthcare	-0.3168	0.6486	0	105
+host-based telemetry	0.1455	0.3853	0	34
+ics/scada	-0.2949	-0.0814	0	43
+industrial iot	-0.0074	0.4688	0	129
+insider/selective forwarding	-0.5194	0.0175	0	27
+iot	0.3180	0.1294	0	606
+k-nn	2.6459	-0.8624	1	33
+lightweight	0.3593	0.1397	0	239
+malware/ransomware	0.1781	0.1532	0	99
+metaheuristics	0.8777	-0.6764	1	36
+mitigation/response	-0.0520	0.0994	0	206
+mitm/spoofing	0.0512	0.3748	0	27
+model compression	0.6292	0.6310	0	28
+nsl-kdd	1.5489	0.8035	2	37
+overhead/latency measured	0.0152	0.2813	0	290
+poisoning/adversarial ml	0.1353	1.2788	0	35
+privacy preservation	-0.1954	1.1264	0	259
+random forest	2.0313	-0.8611	1	52
+raspberry pi/jetson	0.8086	-0.0559	1	22
+reinforcement learning	-0.2144	-0.1054	0	32
+rnn/lstm/gru	1.3507	0.8350	2	95
+rule/signature/statistical	-0.0055	0.2743	0	34
+sdn/nfv	-0.0632	-0.3331	0	55
+smart city/home	-0.1428	0.0410	0	94
+smart grid	-0.2547	-0.2963	0	46
+svm	1.9197	-0.6580	1	42
+testbed/prototype	0.0701	-0.1020	0	56
+ton_iot	1.4265	1.1343	2	23
+transformer/attention	0.7527	1.5020	2	31
+trust	-1.0043	1.0756	0	95
+unsw-nb15	1.7115	0.3224	2	39
+vehicular networks	-0.5569	0.4770	0	86
+virtualization	-0.5506	-0.3895	0	37
+wsn	0.1161	-0.6767	0	27
+zero-day	1.0652	1.0721	2	37

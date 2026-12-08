@@ -1,0 +1,108 @@
+# Keyword cleaning for the OpenAlex keywords (field DE), the equivalent of the
+# "Synonyms" and "Terms to remove" options of biblioshiny.
+#
+# remove: the search vocabulary itself (columns A and B of the keyword matrix)
+# and generic labels. They occur in most papers by construction, so they
+# would only pull every theme towards the centre of the maps.
+remove:
+  - edge computing
+  - fog computing
+  - mobile edge computing
+  - edge computing security
+  - fog computing security
+  - edge security
+  - edge devices
+  - edge networks
+  - edge servers
+  - edge nodes
+  - fog nodes
+  - iot edge devices
+  - cloudlets
+  - intrusion detection
+  - intrusion detection systems
+  - network intrusion detection
+  - iot intrusion detection
+  - anomaly detection
+  - network anomaly detection
+  - network traffic anomaly detection
+  - iot anomaly detection
+  - attack detection
+  - network attack detection
+  - iot attack detection
+  - cyberattack detection
+  - threat detection
+  - cyber threat detection
+  - malicious traffic detection
+  - security monitoring
+  - network security
+  - cybersecurity
+  - cyberattacks
+  - cyber threats
+  - cyber defense
+  - network attacks
+  - iot attacks
+  - data security
+  - machine learning
+  - machine learning for intrusion detection
+  - machine learning for security
+  - deep learning for intrusion detection
+  - deep learning-based intrusion detection
+  - artificial intelligence
+  - artificial intelligence in cybersecurity
+  - machine learning models
+  - deep learning models
+
+# synonyms: canonical label -> variants merged into it
+synonyms:
+  iot: [internet of things, internet of things security, iot security, iot vulnerabilities, aiot]
+  industrial iot: [industrial internet of things, iiot security, industry 4.0, industrial cybersecurity]
+  ics/scada: [industrial control systems, cyber-physical systems, cyber-physical security, cyber-physical attacks, critical infrastructure security]
+  ddos: [ddos attack detection, ddos attacks, denial-of-service attacks, syn flood]
+  mitigation/response: [attack mitigation, ddos mitigation, incident response, intrusion prevention, intrusion detection and prevention]
+  cnn: [convolutional neural networks, lightweight convolutional neural network]
+  rnn/lstm: [recurrent neural networks, lstm, long short-term memory, bidirectional lstm, gated recurrent unit]
+  autoencoder: [deep autoencoder, variational autoencoder, lstm autoencoder]
+  federated learning: [federated deep learning, fedavg]
+  distributed learning: [decentralized learning, decentralized machine learning, distributed training, distributed deep learning, cooperative learning]
+  collaborative ids: [distributed intrusion detection, collaborative intrusion detection, distributed anomaly detection, distributed security, decentralized security]
+  privacy preservation: [data privacy, privacy, privacy-preserving machine learning, differential privacy, data protection, data confidentiality, privacy risks]
+  sdn/nfv: [software-defined networking, network function virtualization]
+  5g/6g: [5g, 6g, 5g security]
+  lightweight models: [resource-constrained devices, resource-constrained iot devices, resource-constrained edge devices, lightweight neural networks, lightweight machine learning, lightweight deep learning, lightweight intrusion detection, lightweight detection]
+  false alarm reduction: [false positive reduction, false alarm rate, false positive rate, false positives]
+  real-time detection: [real-time intrusion detection, real-time attack detection, real-time threat detection, low-latency detection, real-time security, detection delay]
+  latency/overhead: [latency reduction, communication overhead, communication cost reduction, communication efficiency, latency, low latency, network latency, response time]
+  energy efficiency: [energy consumption, energy consumption reduction]
+  nsl-kdd: [nsl-kdd dataset]
+  kdd cup 99: [kdd cup 1999 dataset]
+  bot-iot: [bot-iot dataset]
+  ton_iot: [ton-iot]
+  edge-iiotset: [edge-iiot dataset]
+  n-baiot: [n-baiot dataset]
+  svm: [support vector machine]
+  k-nn: [k-nearest neighbors]
+  boosting: [xgboost, gradient boosting, lightgbm, adaboost]
+  ensemble learning: [ensemble deep learning, extra trees]
+  blockchain: [smart contracts, distributed ledger technology]
+  trust management: [trust model]
+  zero trust: [zero-trust security, zero-trust architecture]
+  vehicular networks: [internet of vehicles, vanet security, vehicular ad hoc networks, connected vehicles, vehicular edge computing, autonomous vehicles, roadside units, intelligent transportation systems]
+  healthcare/iomt: [internet of medical things, smart healthcare, medical device security, healthcare cybersecurity, remote patient monitoring, health data sharing, wearable devices]
+  smart grid: [smart grid security, power system security]
+  explainable ai: [model interpretability, interpretability]
+  malware: [malware detection, iot malware detection, malware classification, android malware detection]
+  botnet: [botnet detection, botnet attacks, botnets, iot botnets]
+  mitm/spoofing: [man-in-the-middle attacks, spoofing attacks]
+  adversarial/poisoning: [data poisoning, poisoning attacks, backdoor attacks, adversarial attacks, adversarial robustness]
+  zero-day: [zero-day attacks, unknown attack detection]
+  feature selection: [dimensionality reduction, principal component analysis, feature reduction]
+  class imbalance: [smote]
+  metaheuristics: [genetic algorithm, metaheuristic optimization, grey wolf optimizer, particle swarm optimization]
+  reinforcement learning: [q-learning, deep reinforcement learning]
+  online learning/concept drift: [online learning, incremental learning, continuous learning, concept drift, model updating]
+  cloud-edge collaboration: [edge-cloud computing, edge-cloud architecture, collaborative edge computing]
+  offloading: [computation offloading, task offloading, model offloading, cloud offloading]
+  authentication/access control: [authentication, access control, identity management, unauthorized access]
+  anomaly-based detection: [anomaly-based intrusion detection]
+  unsupervised learning: [unsupervised anomaly detection]
+  smart city/home: [smart cities, home automation, smart home security]

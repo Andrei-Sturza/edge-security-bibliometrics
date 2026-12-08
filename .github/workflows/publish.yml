@@ -1,0 +1,24 @@
+# Publishes the Quarto website (site/) to the gh-pages branch.
+# The Python cells are not re-executed here: their results are stored in site/_freeze
+# (execute: freeze: auto), so render locally and commit _freeze after a new analysis run.
+name: publish-site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.9
+      - uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+          path: site
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

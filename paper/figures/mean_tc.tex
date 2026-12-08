@@ -1,0 +1,10 @@
+\documentclass[border=2pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=8.6cm,height=3.4cm, ymin=0, xmin=2014.6, xmax=2024.4, xtick={2015,...,2024},
+  x tick label style={/pgf/number format/1000 sep=}, ylabel={Mean TC / year}, ymajorgrids]
+\addplot[c1, thick, mark=*, mark size=1.6pt] table[x=PY,y=MeanTCperYear]{\datadir/annual.dat};
+\end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,21 @@
+\documentclass[border=2pt]{standalone}
+\input{common}
+\begin{document}
+\pgfplotstableread{\datadir/trend_topics.dat}\tt
+\begin{tikzpicture}
+\begin{axis}[width=7.2cm,height=7.0cm, xmin=2017.5, xmax=2024.5, xtick={2018,...,2024},
+  x tick label style={/pgf/number format/1000 sep=}, ytick=data,
+  yticklabels from table={\tt}{item}, y tick label style={font=\scriptsize},
+  xlabel={Publication year (Q1, median, Q3)}, xmajorgrids, enlarge y limits=0.04,
+  scatter/use mapped color={fill=c1, draw=white}]
+\addplot[only marks, mark=none, error bars/.cd, x dir=both, x explicit, error mark=|,
+  error bar style={c1!45, line width=1.6pt}, error mark options={c1!45, line width=0.8pt, mark size=2pt}]
+  table[x=year_med, y=idx, x error plus expr=\thisrow{year_q3}-\thisrow{year_med},
+        x error minus expr=\thisrow{year_med}-\thisrow{year_q1}, only marks]{\tt};
+\addplot[only marks, scatter, scatter src=explicit, mark=*, c1,
+  visualization depends on={sqrt(\thisrow{freq})/2.6+1.4 \as \perpointsize},
+  scatter/@pre marker code/.append style={/tikz/mark size=\perpointsize}]
+  table[x=year_med, y=idx, meta=freq]{\tt};
+\end{axis}
+\end{tikzpicture}
+\end{document}

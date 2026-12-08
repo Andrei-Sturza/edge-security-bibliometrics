@@ -1,0 +1,110 @@
+# Search protocol for the edge-security bibliometric investigation.
+# Every term here comes from the keyword matrix of Assignment 3 (Table II),
+# which was built from the ACM CCS 2012 and the IEEE Thesaurus (2023).
+# Columns A-C form the core query; D-F are only used to size the project's niche.
+
+database: Semantic Scholar Academic Graph API (bulk search endpoint)
+endpoint: https://api.semanticscholar.org/graph/v1/paper/search/bulk
+fields_searched: title and abstract
+
+boundaries:
+  years: "2015-2024"          # 10 years, excludes the current (2026) and previous (2025) year
+  document_types: [JournalArticle, Conference, Review]
+  language: English           # checked at screening (EC3)
+  subject: cyber-security of computing and network systems  # checked at screening (EC1)
+
+# Semantic Scholar bulk syntax: | = OR, + = AND, "..." = phrase, * = prefix
+columns:
+  A_edge:
+    - '"edge computing"'
+    - '"fog computing"'
+    - '"multi-access edge computing"'
+    - '"mobile edge computing"'
+    - '"edge-of-things"'
+    - '"edge intelligence"'
+    - '"edge device"'
+    - '"edge node"'
+    - '"edge server"'
+    - '"edge network"'
+    - '"edge cluster"'
+    - '"edge environment"'
+    - '"edge layer"'
+    - '"fog node"'
+    - 'cloudlet'
+  B_detection:
+    - '"intrusion detection"'
+    - '"attack detection"'
+    - '"malware detection"'
+    - '"threat detection"'
+    - '"intrusion prevention"'
+    - '"security monitoring"'
+    - '"DDoS detection"'
+    - '"botnet detection"'
+  C_security:
+    - security
+    - attack
+    - intrusion
+    - malicious
+    - cyberattack
+    - cybersecurity
+    - threat
+    - malware
+    - DDoS
+  D_containers:
+    - container*
+    - docker
+    - kubernetes
+    - k3s
+    - microservice*
+    - '"cloud-native"'
+  E_response:
+    - mitigation
+    - mitigate
+    - countermeasure*
+    - '"incident response"'
+    - '"intrusion response"'
+    - quarantine
+    - '"self-healing"'
+    - '"moving target defense"'
+  F_lightweight:
+    - lightweight
+    - '"low-power"'
+    - '"limited resources"'
+    - '"resource-constrained"'
+    - '"energy-efficient"'
+  F_testbed:
+    - '"raspberry pi"'
+    - jetson
+    - '"single-board computer"'
+    - testbed
+    - '"test bed"'
+    - prototype
+
+# The executed core query (I3). Built by queries.py from the columns above:
+# A + ( B | ("anomaly detection" + C) )
+core_query_id: I3
+
+# Iterations of Assignment 3 (Table III) and its positioning queries (Table IV),
+# with the reference values recorded on 31 October 2026.
+iterations:
+  I0: {expr: "A", reference: 60834, note: "All of edge computing: too broad"}
+  I1: {expr: "A + security", reference: 9184, note: "Mixes privacy, authentication, secure offloading"}
+  I2: {expr: "A + (B | anomaly)", reference: 1740, note: "Fault, video and sensor anomaly papers appear"}
+  I3: {expr: "A + (B | (anomaly + C))", reference: 1322, note: "Adopted as the core query"}
+  I3t: {expr: "I3 with publicationTypes filter", reference: 1161, note: "Rejected: drops untyped journal papers"}
+
+positioning:
+  core_D: {reference: 30}
+  core_E: {reference: 237}
+  core_F_lightweight: {reference: 364}
+  core_F_testbed: {reference: 99}
+  core_D_E: {reference: 12}
+  core_D_F_testbed: {reference: 4}
+  core_D_E_F_testbed: {reference: 0}
+  D_B_any_environment: {reference: 440}
+
+# Reference values of the corpus (Assignment 3 report, 31 Oct 2026, and the
+# rebuild of 11 Nov 2026 used in biblioshiny / OpenRefine).
+reference_corpus:
+  "2026-10-31": {identified: 1322, included: 1062, citations: 30060, h_index: 86}
+  "2026-11-11": {identified: 1324, included: 1107, citations: 30646}

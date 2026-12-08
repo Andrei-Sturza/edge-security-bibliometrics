@@ -1,0 +1,205 @@
+side,a,b,w
+L,Sensors,lightweight models,5
+R,lightweight models,USA,27
+R,iot,South Korea,14
+R,ddos,South Korea,4
+R,ddos,USA,16
+L,IEEE Access,ddos,12
+L,IEEE Access,privacy preservation,9
+R,ddos,China,23
+R,privacy preservation,China,44
+L,IEEE Transactions on Industrial Informatics,real-time detection,2
+R,real-time detection,USA,18
+R,real-time detection,Canada,4
+R,real-time detection,China,20
+R,false alarm reduction,China,16
+R,iot,China,70
+R,privacy preservation,USA,38
+R,iot,USA,72
+L,IEEE Transactions on Intelligent Transportation Systems,privacy preservation,2
+L,IEEE Transactions on Intelligent Transportation Systems,federated learning,3
+L,IEEE Transactions on Intelligent Transportation Systems,blockchain,2
+R,privacy preservation,United Arab Emirates,7
+R,privacy preservation,Canada,7
+R,federated learning,United Arab Emirates,6
+R,federated learning,Canada,5
+R,blockchain,United Arab Emirates,3
+R,blockchain,Canada,5
+R,ddos,India,38
+R,malware,India,14
+R,privacy preservation,India,35
+R,rnn/lstm,China,19
+L,IEEE Access,rnn/lstm,7
+L,IEEE Access,false alarm reduction,6
+L,IEEE Access,lightweight models,5
+L,IEEE Access,real-time detection,2
+L,IEEE Access,iot,23
+R,ddos,United Kingdom,3
+R,ddos,Australia,9
+R,rnn/lstm,United Kingdom,3
+R,rnn/lstm,Australia,4
+R,rnn/lstm,USA,7
+R,false alarm reduction,United Kingdom,5
+R,false alarm reduction,Australia,4
+R,false alarm reduction,USA,8
+R,lightweight models,United Kingdom,8
+R,lightweight models,Australia,10
+R,real-time detection,United Kingdom,3
+R,real-time detection,Australia,2
+R,iot,United Kingdom,29
+R,iot,Australia,24
+R,iot,Pakistan,9
+L,Sensors,ddos,3
+R,ddos,Pakistan,5
+R,rnn/lstm,India,18
+R,blockchain,India,24
+L,Sensors,malware,2
+L,Sensors,iot,5
+R,lightweight models,South Korea,5
+R,malware,South Korea,4
+R,iot,India,121
+R,false alarm reduction,Pakistan,5
+R,feature selection,USA,10
+R,federated learning,USA,27
+R,iot,United Arab Emirates,14
+L,IEEE GLOBECOM (incl. workshops),privacy preservation,5
+L,IEEE GLOBECOM (incl. workshops),iot,3
+L,IEEE GLOBECOM (incl. workshops),federated learning,3
+R,lightweight models,Canada,5
+R,lightweight models,India,24
+R,iot,Canada,17
+R,privacy preservation,United Kingdom,17
+R,federated learning,United Kingdom,16
+R,blockchain,United Kingdom,9
+R,industrial iot,USA,11
+R,iot,Saudi Arabia,33
+R,rnn/lstm,Saudi Arabia,8
+R,rnn/lstm,Pakistan,1
+R,real-time detection,Saudi Arabia,7
+R,real-time detection,Pakistan,3
+L,IEEE Transactions on Industrial Informatics,iot,3
+R,federated learning,India,14
+R,industrial iot,India,13
+L,Electronics,lightweight models,4
+L,Electronics,iot,5
+R,lightweight models,Saudi Arabia,8
+R,false alarm reduction,Saudi Arabia,4
+L,Transactions on Emerging Telecommunications Technologies,iot,5
+L,Security and Communication Networks,false alarm reduction,1
+R,federated learning,China,33
+R,feature selection,India,20
+R,ddos,Canada,5
+R,malware,China,16
+R,privacy preservation,Saudi Arabia,11
+L,IEEE Transactions on Intelligent Transportation Systems,iot,3
+R,federated learning,Australia,8
+R,blockchain,Australia,5
+R,malware,Australia,8
+R,feature selection,China,18
+R,real-time detection,India,16
+L,IEEE Transactions on Industrial Informatics,industrial iot,4
+R,industrial iot,Australia,7
+R,industrial iot,United Kingdom,7
+R,industrial iot,China,16
+R,malware,USA,17
+L,IEEE Access,federated learning,10
+L,IEEE Access,blockchain,3
+R,privacy preservation,South Korea,5
+R,federated learning,South Korea,4
+R,blockchain,South Korea,8
+R,false alarm reduction,India,29
+L,IEEE Internet of Things Journal,industrial iot,6
+L,IEEE Internet of Things Journal,blockchain,5
+L,IEEE Internet of Things Journal,malware,5
+L,IEEE Internet of Things Journal,iot,19
+R,blockchain,USA,7
+R,blockchain,China,8
+R,lightweight models,China,24
+L,IEEE Internet of Things Journal,ddos,4
+L,IEEE Internet of Things Journal,rnn/lstm,3
+R,ddos,Saudi Arabia,6
+R,false alarm reduction,South Korea,3
+L,IEEE GLOBECOM (incl. workshops),malware,2
+L,IEEE Transactions on Intelligent Transportation Systems,ddos,1
+L,IEEE Internet of Things Journal,lightweight models,7
+L,IEEE Internet of Things Journal,federated learning,8
+R,lightweight models,United Arab Emirates,6
+R,malware,United Kingdom,5
+R,malware,Canada,2
+L,IEEE Internet of Things Journal,false alarm reduction,3
+L,Security and Communication Networks,iot,3
+L,Transactions on Emerging Telecommunications Technologies,real-time detection,2
+L,Transactions on Emerging Telecommunications Technologies,false alarm reduction,2
+R,industrial iot,South Korea,7
+R,industrial iot,United Arab Emirates,3
+R,rnn/lstm,South Korea,1
+R,rnn/lstm,United Arab Emirates,2
+L,Sensors,false alarm reduction,2
+L,Electronics,privacy preservation,1
+L,Electronics,federated learning,2
+L,IEEE ICC (incl. workshops),iot,7
+L,IEEE Transactions on Industrial Informatics,malware,2
+R,feature selection,Australia,2
+L,Security and Communication Networks,malware,2
+L,IEEE Internet of Things Journal,privacy preservation,9
+R,rnn/lstm,Canada,3
+R,blockchain,Saudi Arabia,7
+L,IEEE ICC (incl. workshops),ddos,4
+L,IEEE ICC (incl. workshops),false alarm reduction,2
+R,federated learning,Pakistan,3
+L,Transactions on Emerging Telecommunications Technologies,industrial iot,1
+L,IEEE GLOBECOM (incl. workshops),real-time detection,2
+L,Security and Communication Networks,lightweight models,1
+R,privacy preservation,Australia,12
+R,ddos,United Arab Emirates,4
+L,Transactions on Emerging Telecommunications Technologies,lightweight models,1
+L,Transactions on Emerging Telecommunications Technologies,blockchain,1
+L,Transactions on Emerging Telecommunications Technologies,privacy preservation,1
+R,malware,United Arab Emirates,3
+R,feature selection,Canada,1
+L,IEEE ICC (incl. workshops),privacy preservation,3
+L,IEEE ICC (incl. workshops),federated learning,4
+L,IEEE GLOBECOM (incl. workshops),ddos,3
+R,privacy preservation,Pakistan,4
+L,IEEE Access,industrial iot,3
+L,IEEE Access,feature selection,2
+L,Security and Communication Networks,ddos,1
+L,IEEE ICC (incl. workshops),rnn/lstm,1
+L,Sensors,feature selection,2
+L,IEEE GLOBECOM (incl. workshops),lightweight models,1
+L,Electronics,industrial iot,2
+L,Electronics,rnn/lstm,1
+R,industrial iot,Saudi Arabia,4
+R,industrial iot,Canada,1
+L,IEEE Transactions on Intelligent Transportation Systems,rnn/lstm,1
+R,false alarm reduction,Canada,1
+R,industrial iot,Pakistan,5
+R,feature selection,Pakistan,1
+L,IEEE Transactions on Industrial Informatics,lightweight models,1
+L,IEEE Transactions on Industrial Informatics,privacy preservation,3
+R,feature selection,Saudi Arabia,3
+L,IEEE Transactions on Industrial Informatics,federated learning,2
+L,IEEE ICC (incl. workshops),lightweight models,4
+L,Sensors,industrial iot,4
+L,Sensors,privacy preservation,2
+L,Sensors,blockchain,1
+L,IEEE Internet of Things Journal,real-time detection,2
+L,IEEE Access,malware,3
+L,IEEE ICC (incl. workshops),real-time detection,1
+L,Sensors,rnn/lstm,1
+L,Sensors,federated learning,3
+R,federated learning,Saudi Arabia,6
+R,blockchain,Pakistan,1
+R,malware,Saudi Arabia,3
+L,IEEE Transactions on Intelligent Transportation Systems,lightweight models,1
+R,lightweight models,Pakistan,1
+L,Electronics,feature selection,3
+L,IEEE GLOBECOM (incl. workshops),blockchain,1
+L,Sensors,real-time detection,1
+L,Security and Communication Networks,federated learning,1
+R,real-time detection,South Korea,1
+L,IEEE GLOBECOM (incl. workshops),industrial iot,1
+R,feature selection,United Arab Emirates,2
+R,malware,Pakistan,1
+R,feature selection,South Korea,1
+L,IEEE Internet of Things Journal,feature selection,1

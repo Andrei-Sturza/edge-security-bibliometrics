@@ -1,0 +1,17 @@
+\documentclass[border=2pt]{standalone}
+\input{common}
+\begin{document}
+\pgfplotstableread{\datadir/authors_top.dat}\at
+\begin{tikzpicture}
+\begin{axis}[width=8.0cm,height=6.0cm, xmin=2015.5, xmax=2024.5, ymin=0.4, ymax=10.6,
+  xtick={2016,...,2024}, x tick label style={/pgf/number format/1000 sep=},
+  ytick={1,...,10}, yticklabels from table={\at}{AU}, y tick label style={font=\scriptsize},
+  xmajorgrids, xlabel={Year (marker area $\propto$ papers; shade $\propto$ citations per year)}]
+\addplot[only marks, scatter, scatter src=explicit, mark=*,
+  colormap={blues}{color(0)=(c1!25) color(1)=(c1)}, point meta min=0, point meta max=60,
+  visualization depends on={sqrt(\thisrow{freq})*2.2 \as \perpointsize},
+  scatter/@pre marker code/.append style={/tikz/mark size=\perpointsize, /tikz/draw=white}]
+  table[x=PY, y=row, meta=TCpY]{\datadir/authors_over_time.dat};
+\end{axis}
+\end{tikzpicture}
+\end{document}

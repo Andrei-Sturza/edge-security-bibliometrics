@@ -1,0 +1,121 @@
+---
+title: "Performance analysis"
+subtitle: "Overview, sources, authors, institutions, countries, documents (biblioshiny: ANALYSIS menus)"
+---
+
+```{python}
+from _common import *
+S = summary()
+mi = S["main_information"]
+```
+
+## Main information
+
+```{python}
+keep = ["Timespan", "Sources", "Documents", "Annual growth rate % 2017-2024", "Document average age",
+        "Average citations per doc", "Median citations per doc", "Total citations", "h-index", "g-index",
+        "i10-index", "References (distinct cited works)", "Keywords (OpenAlex, distinct)", "Authors",
+        "Single-authored docs", "Co-authors per doc", "International co-authorships %", "Article",
+        "Conference Paper", "Review", "With affiliation"]
+md(pd.DataFrame([(k, mi[k]) for k in keep], columns=["Description", "Value"]))
+```
+
+## Annual production and life cycle
+
+![Annual production with the logistic life-cycle model of bibliometrix; the dashed part is a projection, not data.](figures/annual.png){width=80%}
+
+```{python}
+lc = S["life_cycle"]
+md(pd.DataFrame(lc.items(), columns=["Life-cycle parameter", "Value"]))
+```
+
+The model fits well, but with all observations on the rising side of the curve its saturation level is poorly
+constrained. I read it qualitatively: the field has not slowed down, so the search should be repeated before the
+final paper.
+
+![Mean citations per year of the papers of each publication year.](figures/mean_tc.png){width=70%}
+
+## Three-field plot
+
+![Sources (left), cleaned keywords (middle) and countries (right); ribbon width = papers linking the two items.](figures/three_field.png)
+
+The two mega-journals (IEEE Access, IEEE Internet of Things Journal) feed almost every topic. On the country side,
+Indian papers lean towards DDoS detection and false alarm reduction, while Chinese and US papers carry a larger
+share of privacy-preserving and federated learning work.
+
+## Sources
+
+![Bradford's law: cumulative papers against source rank (log scale).](figures/bradford.png){width=75%}
+
+```{python}
+b = S["bradford"]
+```
+
+Zone 1 holds **`{python} b["Zone 1"]`** sources, zone 2 `{python} b["Zone 2"]` and zone 3 `{python} b["Zone 3"]`.
+A core of 45 venues is large for one third of a field's output, which is another sign of fragmentation.
+
+```{python}
+w = table("sources_to_watch")
+w["TC/paper"] = w.TC_per_article.round(1)
+md(w[["SO", "Articles", "TC", "h_index", "TC/paper"]].rename(columns={"SO": "Core source (Bradford zone 1)",
+   "h_index": "h (local)"}), floatfmt=".1f")
+```
+
+## Authors
+
+![Lotka's law: observed share of authors by number of papers vs. the inverse-square law.](figures/lotka.png){width=60%}
+
+Lotka's law expects about 61% single-paper authors; here the share is 87.6% (fitted exponent
+`{python} S["lotka"]["beta"]`). No stable group of experts dominates the topic.
+
+![Authors' production over time (top 10 authors).](figures/authors_time.png){width=80%}
+
+```{python}
+a = table("authors").head(15)
+md(a[["AU", "Articles", "Fractionalized", "TC", "h_index", "PY_start", "PY_end"]]
+   .rename(columns={"AU": "Author", "TC": "Citations", "h_index": "h", "PY_start": "First", "PY_end": "Last"}))
+```
+
+## Institutions and countries
+
+```{python}
+md(table("affiliations").head(12).rename(columns={"AU_UN": "Institution (OpenAlex)", "TC": "Citations"}))
+```
+
+![Corresponding author's countries: single-country (SCP) and multiple-country (MCP) publications.](figures/countries.png){width=70%}
+
+```{python}
+c = table("countries").dropna(subset=["Articles"]).head(12)
+c["MCP %"] = (c.MCP_ratio * 100).round(1)
+c["TC/paper"] = c.TC_per_article.round(1)
+md(c[["Country", "Articles", "SCP", "MCP", "MCP %", "TC/paper"]].astype({"Articles": int, "SCP": int, "MCP": int}),
+   floatfmt=".1f")
+```
+
+## Documents and references
+
+```{python}
+g = table("global_cited_documents").head(10)
+md(g[["SR", "TI", "TC"]].rename(columns={"SR": "Paper", "TI": "Title", "TC": "Citations (global)"}))
+```
+
+Counted only inside the corpus (local citations, LCS), the ranking changes: the field builds on 2016–2020 intrusion
+detection designs for fog nodes.
+
+```{python}
+l = table("local_cited_documents").head(10)
+md(l[["SR", "TI", "LCS", "TC"]].rename(columns={"SR": "Paper", "TI": "Title"}))
+```
+
+![Reference publication year spectroscopy (RPYS): citations to cited works by publication year, with the deviation from the 5-year median.](figures/rpys.png){width=80%}
+
+The roots of the field are visible as peaks: 1997 (LSTM), 2002 (SMOTE) and 2009 (the NSL-KDD analysis, cited by 74
+corpus papers). The 2019–2020 peak and the final drop are edge effects of the median and of recent papers not yet
+being cited.
+
+```{python}
+md(table("local_cited_references").head(12)[["label", "title", "source", "local_citations"]]
+   .rename(columns={"label": "Cited work", "local_citations": "Cited by (corpus)"}))
+```
+
+![Trend topics: median publication year and interquartile range of each cleaned keyword (≥ 5 papers, 3 per year).](figures/trend_topics.png){width=70%}

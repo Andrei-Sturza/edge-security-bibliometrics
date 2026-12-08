@@ -1,0 +1,165 @@
+paperId,title,decision,criterion,note
+0010d984cfb9d9e55a02230f701ac0892cb0cc75,A Hybrid Deep Learning Approach for Bottleneck Detection in IoT,exclude,EC1,not about cyber-security of computing/network systems
+016d6caec3b55fa3706bde7cd4134488200b0982,Context-aware Data Operation Strategies in Edge Systems for High Application Performance,exclude,EC1,not about cyber-security of computing/network systems
+027837300d895ab2f490482085109896b7d016f0,"Federated Reinforcement Learning: Techniques, Applications, and Open Challenges",exclude,EC1,not about cyber-security of computing/network systems
+044bd6dda632376efd0a3e139d7457c0ebaadb84,EdgeBalance: Model-Based Load Balancing for Network Edge Data Planes,exclude,EC1,not about cyber-security of computing/network systems
+0563ddc9352d76998d1bd25236c997a3c88cc488,Real-Time Data Analytics for Enhancing Supply Chain Efficiency,exclude,EC1,not about cyber-security of computing/network systems
+0a6d49d1e14e2280f41ad5a4179e16ca5859e611,A Comprehensive Review on Wireless Communication and Networking Advances,exclude,EC1,not about cyber-security of computing/network systems
+0c08d867fb4f7ce820151fb865c855f2ef99ee99,Advanced Federated Learning-Empowered Edge-Cloud Framework for School Safety Prediction and Emergency Alert System,exclude,EC1,not about cyber-security of computing/network systems
+0c38bbc224344399bd15d2adbc8fa44814375f9e,Machine Learning-Based Offloading Strategy for Lightweight User Mobile Edge Computing Tasks,exclude,EC1,not about cyber-security of computing/network systems
+0c766e41506e03ba4c3331d3e530ca53fee47bac,Perspective on efficiency enhancements in processing streaming data in industrial IoT networks,exclude,EC1,not about cyber-security of computing/network systems
+0d84a32a3846c77e71d31c588989142b2a64180f,Enabling Intelligent Services at the Network Edge,exclude,EC1,not about cyber-security of computing/network systems
+0ee4c8dfa9f2c434588d6826a4c7f72859883ed0,Developing a Smart Health Monitoring and Anomaly Detection by leveraging Internet of Things (IoT) and Artificial Intelligence (AI),exclude,EC1,health monitoring
+135af6869fb7a22af7b3425409193b612d99ce7a,"Real Medical Data Processing and Prediction of Early Disease Using Sensors, Internet of Things (IoT) and R Programming Techniques",exclude,EC1,health monitoring
+15b6b13e388db47b5ca5de65b66e6d85c0eaf92c,An agent-Based self-organizing model for large-scale biosurveillance systems using mobile edge computing,exclude,EC1,video/visual surveillance
+15ea7f0f9946fcf731941de17e0991dfdc7da3ae,Video Anomaly Detection using Pre-Trained Deep Convolutional Neural Nets and Context Mining,exclude,EC1,video/visual surveillance
+17702c77df55b81c5f6719e7aa134b9210843089,"Fuzzy Theory in Fog Computing: Review, Taxonomy, and Open Issues",exclude,EC1,not about cyber-security of computing/network systems
+17eae7bcad8bae72220f23dc60b42b305315fd17,Mesh-IoT Based System For Large-Scale Environment,exclude,EC1,not about cyber-security of computing/network systems
+1d81ca014fc2ab8f1935b0e42ad6b46757c62e19,A Comprehensive Review of Hybrid Graph Neural Networks for Wearable IoT Monitoring Systems with Adaptive Algorithms and Energy-Efficient WSN Integration,exclude,EC1,not about cyber-security of computing/network systems
+1faf17456ae68ca6201e75a11d517a5803c8eb15,EdANo-Vision: An Edge AI-Powered Anomaly Detector using Flask Web-App Framework,exclude,EC1,not about cyber-security of computing/network systems
+2335a086c67594baa10e9fbb23e60af332a06305,An Edge-Cloud Collaboration Framework for Graph Processing in Smart Society,exclude,EC1,not about cyber-security of computing/network systems
+241fa7f455fa8ba76630bae822bb6c6ec567dc45,Innovations in Smart Retail Using Real-Time Analytics,exclude,EC1,not about cyber-security of computing/network systems
+279e4d02280ececcf68fdcc29abd43990fb1aaac,UNDERSTANDING FEDERATED LEARNING AND ITS APPLICATION IN VIDEO ANOMALY DETECTION,exclude,EC1,video/visual surveillance
+3119e1992d836d2017e0f4f37205ca43b5243caa,A Mobile-Edge Computing Bio-Surveillance Framework for Multiple Biological Attacks Detection,exclude,EC1,video/visual surveillance
+312e6cfb08325cc5b2405300d60866ec24242ebd,Wild Animal Intrusion Detection,exclude,EC1,physical intrusion
+342f0f84a1c2205fed747436e37062993adc4b20,INTEGRATION OF IOT AND ARTIFICIAL INTELLIGENCE INTO INTELLIGENT TRANSPORTATION SYSTEMS,exclude,EC1,not about cyber-security of computing/network systems
+36f51a61755c4306644f1f2a84aeb4c349f1078d,Framework for AI-Driven Predictive Maintenance in IoT-Enabled Water Treatment Plants to Minimize Downtime and Improve Efficiency,exclude,EC1,equipment fault / failure
+39479b649e9d8412c82c11217be16ebf9e64673d,A Continuum Approach for Collaborative Task Processing in UAV MEC Networks,exclude,EC1,not about cyber-security of computing/network systems
+3aba0edd3a1eb6739e67ba0c91c95dc4f11cc001,Artificial Intelligence in Vehicles: Enhancing Network Architecture,exclude,EC1,not about cyber-security of computing/network systems
+3dff9b2cd832eea51a91622b07909c20c9f2d0c0,An AI-Driven Architecture for Cross-Domain Data Management in Enterprise Systems,exclude,EC1,not about cyber-security of computing/network systems
+4677c486ed68f797c59f782f908618608a7de659,Edge-Cloud Hybrid Data Pipelines: Architectures for Federated Analytics and Learning,exclude,EC1,not about cyber-security of computing/network systems
+49ea0d1f9818cea8641073edd7758cc6bc2d6fe2,Networking Systems for Video Anomaly Detection: A Tutorial and Survey,exclude,EC1,video/visual surveillance
+4af0ec91dde21c7db41a78169c90d1d69e27b4a2,CaSnLi-YOLO: construction site multi-target detection method based on improved YOLOv5s,exclude,EC1,video/visual surveillance
+4b3d18c516e882db77ef578ea65bfc1b744601bf,ETLSH-YOLO: An Edge-Real-Time Transmission Line Safety Hazard Detection Method,exclude,EC1,video/visual surveillance
+4bf310bb132f902a6d9732d82e110881d0ec23f8,A multi-camera person tracking and re-identification system based on edge computing,exclude,EC1,video/visual surveillance
+4ca6c59584e3379908a1a87ba447811b1f1ccc02,Privacy-Preserving Anomaly Detection in Cloud Manufacturing Via Federated Transformer,exclude,EC1,not about cyber-security of computing/network systems
+4f3701261b3dd7a3eb3ff326a04a5764fb55964b,EDDL: A Distributed Deep Learning System for Resource-limited Edge Computing Environment,exclude,EC1,not about cyber-security of computing/network systems
+502aef4b80dde426f42711fe57bdcea01ab845d9,Advancing Public Premises Surveillance: A YOLO-Based IoT Camera System with CHATBOT Integration,exclude,EC1,video/visual surveillance
+5266d0a4e59bbd5297fdd4b9da60a9cc7ac47bda,VAD-Lite:A LightWeight Video Anomaly Detection Framework Based on Attention Module,exclude,EC1,video/visual surveillance
+52e4355eeed7daedb08c0703fff575f8e9105d07,AI-Enabled Smart Grid Systems for Energy Efficiency and Carbon Footprint Reduction in Urban Energy Networks,exclude,EC1,not about cyber-security of computing/network systems
+53d6e49f10f0ffe5dbbb2f490bf3456acebe2f20,AI-Driven Digital Twin Framework for Smart Industrial Process Optimization,exclude,EC1,not about cyber-security of computing/network systems
+554af14c70bb5d5a04afe1fc34ec84ea2d8d8edb,High-Performance Computing in Edge Computing Networks,exclude,EC1,not about cyber-security of computing/network systems
+55db5b840ac4278fe64391eb92b4527ef51c83bb,Applications of machine learning in pervasive systems,exclude,EC1,not about cyber-security of computing/network systems
+572426e1069a2e156565143ce3d0d9d1eefb9fe2,Recent advances in the emerging technologies for connected vehicles in smart cities,exclude,EC1,not about cyber-security of computing/network systems
+58216e5a2df5dc88d14ade31b3181a08ded56485,Predictive Modeling and Failure Forecasting For AI-Controlled Electrical Systems in Robotics and Autonomous Vehicles,exclude,EC1,equipment fault / failure
+5ac42e487499840371ed748738847abbe7888775,Advances in Integrated Geographic Information Systems and AI Surveillance for Real-Time Transportation Threat Monitoring,exclude,EC1,video/visual surveillance
+5bd0329e8e3a83e10ff06b5000d2d355a998d798,Cloud Computing Management Architecture for Digital Health Remote Patient Monitoring,exclude,EC1,health monitoring
+5dc4a99cb4955ecad3b83f7794fc83cfab6e342c,Edge Computing for Data Anomaly Detection of Multi-Sensors in Underground Mining,exclude,EC1,not about cyber-security of computing/network systems
+605e93c2166f3879318c986f6f1dbb977856b257,Face recognition algorithm and edge computing technology based on deep learning,exclude,EC1,not about cyber-security of computing/network systems
+60dda9083959b5a32d1f7d9cd936f35c4fb93a99,Smart Aircraft Maintenance: A Web-Based Predictive Monitoring and Alert System Using Embedded Systems and IoT,exclude,EC1,equipment fault / failure
+60eb449bb0ac4bc8a045c41edbe0dcfaa04df7f6,"Research on airport baggage anomaly retention detection technology based on machine vision, edge computing, and blockchain",exclude,EC1,not about cyber-security of computing/network systems
+6127e9b389321a09a03d92134e890aaca4829839,Edge computing in the Internet of Things,exclude,EC1,not about cyber-security of computing/network systems
+61e34993baf89a7b7aa9b73979d7d27f146cecf7,Quantized Reservoir Computing on Edge Devices for Communication Applications,exclude,EC1,not about cyber-security of computing/network systems
+624432d8ce518c5e4ec053bcdafc9a90ca4ba051,"Innovative Advancements in Network Topologies: A Comprehensive Investigation of Mesh Network, Tree Topology, and Hypercube Network",exclude,EC1,not about cyber-security of computing/network systems
+63dcb4ce6ee319ac503475eb0290c88a5387ba41,"Unsupervised, Federated and Privacy-Preserving Detection of Anomalous Electricity Consumption in Real-World Scenarios",exclude,EC1,not about cyber-security of computing/network systems
+6496960115e4e198eb30a5dde255320e4158322c,Enhancing IoT edge intelligence: Machine learning-driven visualization for smart cities decision-making,exclude,EC1,not about cyber-security of computing/network systems
+6498f83080e2f2f79ecbbc453866279da9b72db5,Intelligent resource management in cloud computing and networking,exclude,EC1,not about cyber-security of computing/network systems
+66936e9661eaf2d3b9a0829177c41b8d0b19df69,SecurAI: Leveraging Edge Computing and Large Language Models for Intelligent Surveillance,exclude,EC1,video/visual surveillance
+678af99c5390e06087f52977e7222b318f83ade9,Action recognition based on temporal skeleton analysis: a new method for IoT scenarios,exclude,EC1,not about cyber-security of computing/network systems
+67ed647bd0a6398df8fc45fc1dbe52a9d604f734,An Internal Environment Anomaly Detection System for Secondary Water Supply Pump Houses Based on the Improved PatchCore Algorithm,exclude,EC1,not about cyber-security of computing/network systems
+6bf4ad39f28853401ab2f6f5a7adcd99775ef79b,"Intelligent Condition Monitoring for Mission-Critical Electrical Infrastructure: Integrating Sensors, Data Analytics, and Predictive Diagnostics",exclude,EC1,not about cyber-security of computing/network systems
+6cdea5ac5e05cef9a5031c1feee5f65500150a55,Intelligent video surveillance with edge-cloud collaboration based on scheduling policy,exclude,EC1,video/visual surveillance
+6ce3ad5c3c3f9f4184a039fe91800a4910cd8f66,Design of a CNN based autonomous in-seat passenger anomaly detection system,exclude,EC1,not about cyber-security of computing/network systems
+6e660e488e6bc174e1e9ffcae32ebd9eaec0448a,Video Intelligent Analysis Framework for Edge Computing,exclude,EC1,video/visual surveillance
+6f6b514956664b30ad647a2a2bcfe828a5405b61,An Intelligent CMOS Image Sensor System Using Edge Information for Image Classification,exclude,EC1,not about cyber-security of computing/network systems
+70d3dc448295b98b993c5ccf93edb11a26076afc,Model for Advancing Network Automation Through Software-Defined and Data-Driven Engineering Solutions,exclude,EC1,not about cyber-security of computing/network systems
+71ba91146e70e210b99a43be4bcbde2b54b1ab09,Edge AI in Sustainable Farming: Deep Learning-Driven IoT Framework to Safeguard Crops From Wildlife Threats,exclude,EC1,physical intrusion
+721638a9adbbcd6212c7f5ff8ef4cd17dafeeb9f,Advancing Power System Services With Privacy-Preserving Federated Learning Techniques: A Review,exclude,EC1,not about cyber-security of computing/network systems
+72c2a77d0e81754c3da14a72888a34659b3963c0,A Survey of Methods and Architectures for IoT-Based Smart Pharmacies for Optimizing Stock Management with Siamese Heterogeneous Convolutional Neural Networks,exclude,EC1,not about cyber-security of computing/network systems
+73c17da903464ccd5ae14c671527e2410b6990a4,Anomaly Detection in Crowd Surveillance using Edge Computing: A Comprehensive Survey,exclude,EC1,video/visual surveillance
+77a2ef99ca0fc4a083597fa9d5cdb71431b15c7e,Smart Transportation Delay and Resiliency Testbed Based on Information Flow of Things Middleware,exclude,EC1,not about cyber-security of computing/network systems
+7f0ea00570b254076af8e5cc9b8d1dc220874011,Enhancing Smart City Safety and Utilizing AI Expert Systems for Violence Detection,exclude,EC1,not about cyber-security of computing/network systems
+80adec5242dde321429bf041d0b76e90dbcce235,Conceptual Model for Strengthening Cloud and Enterprise Network Integration for Modern Businesses,exclude,EC1,not about cyber-security of computing/network systems
+83e0a8a5e72cfdd00c467721f7aaf3b4ec22e7f7,"Wireless IoT-Based Patient Monitoring in Operating Rooms: Integrating AI, Machine Learning, Cloud Computing, and Smart Manufacturing for Enhanced Healthcare Efficiency",exclude,EC1,health monitoring
+868eeda06deb13dd992840b12d42232a678e15aa,IoT-enabled smart surveillance: Adaptive image processing for security applications,exclude,EC1,video/visual surveillance
+8b5543c68d89692864724f3c22e15c2e7ecd30a3,High Energy-efficient Change Detection Method for Video Surveillance with Approximate Computing,exclude,EC1,video/visual surveillance
+901b5a06a6670d702f6103240edb0598df991a85,Pedestrian Abnormal Behavior Detection System Using Edge–Server Architecture for Large–Scale CCTVEnvironments,exclude,EC1,not about cyber-security of computing/network systems
+90999a95331fcf7ffcb61cf8d32d454677f7a9a3,Surveillance 5.0: Next-Gen Security Powered by Quantum AI Optimization,exclude,EC1,video/visual surveillance
+927335132bafeb4515f3758b3cfff17d0679f439,Analysis of Software Aging Impacts on Plant Anomaly Detection with Edge Computing,exclude,EC1,not about cyber-security of computing/network systems
+93f2f06da350457aa587bf30f25265bafe27c985,Remote sensing: leveraging cloud IoT and AI/ML services,exclude,EC1,not about cyber-security of computing/network systems
+946df75c200973a51903edaedd747912df979f87,Sparse Representation Combined with Edge Computing in Target Recognition of Live Work Using Target Recognition Algorithm,exclude,EC1,not about cyber-security of computing/network systems
+94ef1113b701493483a92c321cbe705c4f174ae2,LogicNets vs. ULEEN : Comparing two novel high throughput edge ML inference techniques on FPGA,exclude,EC1,not about cyber-security of computing/network systems
+995226e0bfeceaed4aefd034581d5f5519bf1002,A Comparison between Single Purpose and Flexible Neuromorphic Processor Designs,exclude,EC1,not about cyber-security of computing/network systems
+9c5a6934bf3bc87c3fe8d5616ef02d23717f52af,AI Revolutionizing 5G and Next-Generation Networks,exclude,EC1,not about cyber-security of computing/network systems
+9cb79ab03a329095c4be21e5265618d83918679a,Fault-Localization in Water Distribution Networks using Hierarchical Anomaly Analysis,exclude,EC1,equipment fault / failure
+9e4721083da36e967d669fd337f0597435fa0b18,Solar Operated Electric Scarecrow,exclude,EC1,not about cyber-security of computing/network systems
+9ec17c4501329d9ca4e56f400f80ef1a10eb1fec,Smart Healthcare Monitoring through Edge Intelligence,exclude,EC1,health monitoring
+9fc854b03751608c25547ac03024d2d34dbaaa25,An Electronic Fence Application in in Mass Rapid Transit Station Scenarios with the Edge-Computing Approach,exclude,EC1,physical intrusion
+a30a66feb2718ba2b6df3addbf082518b9ee5ca6,Edge-enabled anomaly detection and information completion for social network knowledge graphs,exclude,EC1,not about cyber-security of computing/network systems
+aa4fd204010f42273f154c8d1a4a41499ab17895,Online Violent Behavior Recognition Based on Lightweight Temporal Shift Convolutional Neural Network,exclude,EC1,not about cyber-security of computing/network systems
+acdd498fbfa2e0c06554391e082368f98c046d45,Continuous GNN-Based Anomaly Detection on Edge Using Efficient Adaptive Knowledge Graph Learning,exclude,EC1,not about cyber-security of computing/network systems
+ad66d7e72c2376058d44ddd5ca89ecb5a8668dbd,Intelligent Agricultural Systems Using IoT and AI,exclude,EC1,not about cyber-security of computing/network systems
+af26b24d514ecd5a3bb9fc7fc7c1aabe92653b5a,Design of Image Recognition Monitoring System of Hydrological Monitoring Station Based on Edge Intelligence,exclude,EC1,not about cyber-security of computing/network systems
+af35000f4fe4c683c6b47e27f639a19fc3597acc,Dynamic role assignment in Software-Defined Wireless Networks,exclude,EC1,not about cyber-security of computing/network systems
+b0877826130b5400f7d80e9e29d9f68d18d0271d,"Transforming Automotive Telematics with AI/ML: Data Analysis, Predictive Maintenance, and Enhanced Vehicle Performance",exclude,EC1,equipment fault / failure
+b13049be31d5a54033f63fbc4a9b94c55a220070,Lightweight Regularized Multi - Label Indoor Human Activity Recognition with CSI Fingerprints,exclude,EC1,not about cyber-security of computing/network systems
+b196e720e734c39666f7cb64f770d334de357576,Improved Multimedia Object Processing for the Internet of Vehicles,exclude,EC1,not about cyber-security of computing/network systems
+b1f284c2fb68a609e707c93ea0ace48b1d833063,A Decentralized Approach for Real Time Anomaly Detection in Transportation Networks,exclude,EC1,not about cyber-security of computing/network systems
+b45f14f8bc8183c92e01fc7043e57defc5077314,"Future Trends of IoT, 5G Mobile Networks, and AI: Challenges, Opportunities, and Solutions",exclude,EC1,not about cyber-security of computing/network systems
+b4e0b97e9ab17da399c79c2c12335cb5d8430d44,Scalable AI-Assisted Metering Architecture for Continuous Leakage Monitoring and Fault Diagnosis in Urban Water Systems,exclude,EC1,equipment fault / failure
+b4f9f0ad32eb1ef988d6ed18d86a4257a0ae005e,A Foundation for 3D Human Behavior Detection in Privacy-Sensitive Domains,exclude,EC1,not about cyber-security of computing/network systems
+b90224ebd5158b6d85f5a2b4e3b7f5046bdd2c2d,Parallel Golomb-Rice Decoder with 8-bit Unary Decoding for Weight Compression in TinyML Applications,exclude,EC1,not about cyber-security of computing/network systems
+ba9334985447b433160024a2f0857431aceb036a,Intelligent Fog Computing Surveillance System for Crime and Vulnerability Identification and Tracing,exclude,EC1,video/visual surveillance
+ba9b92b695b3082abc4f7010ad06ebb6a949359e,Online Learning Platform for Application-Inspired Cloud and DevOps Curriculum,exclude,EC1,not about cyber-security of computing/network systems
+bb8f1314a189613f8114d51c0a58def79b6fd13b,SecureAD: A Secure Video Anomaly Detection Framework on Convolutional Neural Network in Edge Computing Environment,exclude,EC1,video/visual surveillance
+bc83f20c06701c09bf445dc326fd054abc706a83,An Inexpensive Upgradation of Legacy Cameras Using Software and Hardware Architecture for Monitoring and Tracking of Live Threats,exclude,EC1,video/visual surveillance
+bc9fa0e088e1e11b2cccd2c7b774168cd841e3bb,AI-Driven Predictive Analytics for Carbon Emission Reduction in Industrial Manufacturing: A Machine Learning Approach to Sustainable Production,exclude,EC1,not about cyber-security of computing/network systems
+bca0c47724d633c1241688d7ea8e2935acade600,A three-tier approach to Internet of Things software architecture design,exclude,EC1,not about cyber-security of computing/network systems
+be6d51b4dc9b95236ee7e4744cc263fecc484581,Dairy 4.0: Intelligent Communication Ecosystem for the Cattle Animal Welfare with Blockchain and IoT Enabled Technologies,exclude,EC1,physical intrusion
+c5a2f174f43f41445b671d6ddeebf849910deaa3,Achieving High Availability with Amazon Elastic Kubernetes Service,exclude,EC1,not about cyber-security of computing/network systems
+c6e8e9d8db11b16ccb749038ce3f5a3fd25db0ab,Efficient Lightweight Railway Track Segmentation Network for Resource-Constrained Platforms with TensorRT,exclude,EC1,not about cyber-security of computing/network systems
+c744a781f68f15d3bd5709982ef0f90057a96d0c,C-V2X network slicing framework for 5G-enabled vehicle platooning applications,exclude,EC1,not about cyber-security of computing/network systems
+c8080f1bc03c52435d58193b64967ac49a07a874,Anomaly Detection of Metro Station Tracks Based on Sequential Updatable Anomaly Detection Framework,exclude,EC1,not about cyber-security of computing/network systems
+c93323790c6462f64f527cf30b027e545d1f253b,Human Behavior Recognition Method Based on Edge Intelligence,exclude,EC1,not about cyber-security of computing/network systems
+ca167d4582b4830378df5c9928f018e8a41479a7,Intelligent Embedded Systems for Real-Time Surveillance and Security,exclude,EC1,video/visual surveillance
+cb4040db810e48513d378b9f4600b31e514ee257,AI-powered threat detection in surveillance systems: A real-time data processing framework,exclude,EC1,video/visual surveillance
+cc1c287a40fe745ebd8e26ff7ab1d527920720f7,Edge Computing-Enhanced Machine Learning Framework with Anomaly Detection-Aware Predictive Modelling in IoT Healthcare Systems,exclude,EC1,health monitoring
+cc4c958395cd987de6bddba45bb3c5f847aeb9d4,Photovoltaic inverter anomaly detection method based on LSTM serial depth autoencoder,exclude,EC1,not about cyber-security of computing/network systems
+d0b2cad6e057111336721082149b82ed3a57d398,A Holistic Framework for Autonomous Intelligence,exclude,EC1,not about cyber-security of computing/network systems
+d4341a650d20c550a5e5a15c34d614f47e08fb6a,Cognitive Edge Computing: Machine Learning Strategies for IoT Data Management,exclude,EC1,not about cyber-security of computing/network systems
+d4dc17559c31db3a217a6af5167314691548e504,Thermal Image Super-Resolution Based on Lightweight Dynamic Attention Network for Infrared Sensors,exclude,EC1,not about cyber-security of computing/network systems
+dc2128527f3c80c68e6a44c10f9d57c9bf551e80,Edge AI-Based Autonomous Monitoring System for Smart Manufacturing Environments,exclude,EC1,not about cyber-security of computing/network systems
+dc82bc139c378dda600200f8dd6fcad6909ae3e4,tinyRadar: mmWave Radar based Human Activity Classification for Edge Computing,exclude,EC1,not about cyber-security of computing/network systems
+dde83261a5470a565befc43b773b0dec2468429f,A conceptual model for centralized data platforms to enhance decision-making and optimize cross-functional collaboration,exclude,EC1,not about cyber-security of computing/network systems
+df5bbc87af6cce5d6adb1a77f27819d26dbd0685,Online Self-Service Learning Platform for Application-Inspired Cloud Development and Operations (DevOps) Curriculum,exclude,EC1,not about cyber-security of computing/network systems
+e0b1fd6f52fc1408c608331af4f2e749cc366ba3,From Back-of-the-Envelope to Informed Estimation of Edge Computing Benefits in Minutes Using Castnet,exclude,EC1,not about cyber-security of computing/network systems
+e0f199becd0b006df7cde3bb0842398b29db219a,Anomaly Detection Using Feature Encoding and Trajectory Association on Edge Devices for Residential Video Surveillance,exclude,EC1,video/visual surveillance
+e1f0f66f326f48b02c97736a93e745b98a1476e8,IoT-DMCP: An IoT Data Management and Control Platform for Smart Cities,exclude,EC1,not about cyber-security of computing/network systems
+e40faf49e375cb4e38f880dbf39985a7643b77b7,An end-to-end approach for scalable real time Anomaly detection in smart buildings,exclude,EC1,not about cyber-security of computing/network systems
+e51912d40c05fb2e5cc1a975e5daac3830499577,Technological Trends in Environmental Pollution Detection,exclude,EC1,not about cyber-security of computing/network systems
+e594308aeb9a134e845b5f506a994d877bcaac4d,Application of a real-time flame smoke detection algorithm based on improved YOLOv7,exclude,EC1,video/visual surveillance
+e5b5743b5db79038f867a15ae117f1fa08c45ccb,Reducing Shipping Delays through Automated ETL Processing and Real-Time Data Insights,exclude,EC1,not about cyber-security of computing/network systems
+e5f2542190906cfcc7f62ddb67462befef817acd,Load Balancing at Fog Nodes using Scheduling Algorithms,exclude,EC1,not about cyber-security of computing/network systems
+e6c2628fb6932338487d0f374356a79d0bed406f,"Networking Paradigms for Large-Scale IoT Deployments: A Survey on Reliability, Latency, and Scalability",exclude,EC1,not about cyber-security of computing/network systems
+e9f5dc11c168e36b353f30dfdc058ef580a1f051,Spider: A Multi-Hop Millimeter-Wave Network for Live Video Analytics,exclude,EC1,video/visual surveillance
+ecc267d3c65afe946018fbe15407558224ac9eff,YOLO Based Real-Time Human Detection for Smart Video Surveillance at the Edge,exclude,EC1,video/visual surveillance
+f39f4630d860f4b49e08ed609ce40fcbaac29582,Distributed Collaborative Object Retrieval With Blockchain-Based Edge Computing,exclude,EC1,not about cyber-security of computing/network systems
+f4b6f6a0d52daf18c6dc6ce8732bc95f02fa15ad,Edge-Computing Based Dynamic Anomaly Detection for Transmission Lines,exclude,EC1,not about cyber-security of computing/network systems
+f519a0c2b9d0a76cf03bcab0d4b6059ddffcdf74,HYPOTHETICAL APPROACH FOR ADVANCING AI-ENABLED VIDEO PROCESSING IN CLOUD-BASED SURVEILLANCE SYSTEMS,exclude,EC1,video/visual surveillance
+f6ae362b448367e528c94b53c99d14ce444da85a,Enabling Multicast Slices in Edge Networks,exclude,EC1,not about cyber-security of computing/network systems
+227967f873759980be67c733caaa16243802c1ec,Real-Time Anomaly Detection in IoT Healthcare Devices With LSTM,exclude,EC1,health monitoring
+1f9bbbaa6e46787c36e8c2784adda32feca6bcea,Smart Communications in Network Technologies,exclude,EC2,front matter / book chapter / programme
+45cbdace972359f0ae71b35b3714a6f4ec4a1816,IEEE INFOCOM 2019 Workshops: IEEE INFOCOM 2019 - IEEE Conference on Computer Communications Workshops (INFOCOM WKSHPS) - Program,exclude,EC2,front matter / book chapter / programme
+5186b28a12d51528ed0bcb9a0250d7d782ff3c26,CIFS'19 Workshop Chairs' Welcome & Organization,exclude,EC2,front matter / book chapter / programme
+5e31de52cc50df4d3afb4de136a088b0bbe66288,Recent advances in fog and mobile edge computing,exclude,EC2,front matter / book chapter / programme
+b16d4745d5137442f7c6520f900d5a3660180d18,Fundamentals and Literature Review,exclude,EC2,front matter / book chapter / programme
+05c02b72b8141ba3509f27b2bbbc4c3d4bff00a4,Guest Editorial Trustworthiness in Social Multimedia Analytics and Delivery,exclude,EC2,"editorial, retraction, correction or special-issue notice"
+143037b9d142adc24cd148d4381f95e4e1428638,Retracted: Certificateless Batch Authentication Scheme and Intrusion Detection Model Based on the Mobile Edge Computing Technology NDN-IoT Environment,exclude,EC2,"editorial, retraction, correction or special-issue notice"
+270351e5f243c78264d6b0ca758b13ce7236b1b7,КОНЦЕПЦІЯ ЗАСТОСУВАННЯ РОЗПОДІЛЕНИХ СИСТЕМ ДЛЯ АНАЛІЗУ ПОЛІМОРФНИХ ВІРУСІВ,exclude,EC3,non-English full text
+30750b1071e6a67fa12819482e99bea0d72c0271,Retraction Notice: Securing IoT-Edge Networks: Federated Deep Learning for Botnet Detection,exclude,EC2,"editorial, retraction, correction or special-issue notice"
+3a007143b69a136c67fd8c0075b99872cbd45c84,Պաշտպանական ոլորտում կեղծ ցանցային ենթակառուցվածքում նեյրոնային ցանցի կիրառման մոդելի հետազոտություն / A study of a model of neural network application in the decoy infrastructure in the defense sphere,exclude,EC3,non-English full text
+523c15209d143eaa099a607f2911afadc2556955,Guest Editorial,exclude,EC2,"editorial, retraction, correction or special-issue notice"
+5b5e02a57b48c6f42e82102d159e604dbf117468,Special issue on soft computing for edge-driven applications,exclude,EC2,"editorial, retraction, correction or special-issue notice"
+617aabf9327e09766fb54b75458ac69727b9c5bf,RETRACTED ARTICLE: Security and privacy issue in multi-cloud accommodating Intrusion Detection System,exclude,EC2,"editorial, retraction, correction or special-issue notice"
+7d416aaaa1157805ef9cd8b152353d56a979d6c9,Editorial: Recent Advances in Wireless Internet,exclude,EC2,"editorial, retraction, correction or special-issue notice"
+95103d0562a3edd1008635fe258bcb7295eb1c0c,"Corrigendum to 'Research on Lightweight Anomaly Detection of Multimedia Traffic in Edge Computing' Computer & Security, 111(2021) 102463",exclude,EC2,"editorial, retraction, correction or special-issue notice"
+adf12be9c8c2afe0b8fda5bb9ab9227e258dd462,Editorial: Adversaries and Robustness,exclude,EC2,"editorial, retraction, correction or special-issue notice"
+dd575db7a1d7228fce32ee1e304143eb71036854,"Special Issue on Recent Trends and Future of Fog and Edge Computing, Services and Enabling Technologies Editorial File",exclude,EC2,"editorial, retraction, correction or special-issue notice"
+ea7fbe338b3c3646cbdcba7269a7425b93a3280d,Արհեստական բանականություն. կիրառման նոր ձևերը և ազդեցությունը զորքերի մարտական կառավարման վրա / Artificial intelligence: new uses and impacts on military command and control,exclude,EC3,non-English full text
+efcc950985a54682baa1a2f2da0024c37b2832f8,Editorial: Recent advances of edge computing for smart grid,exclude,EC2,"editorial, retraction, correction or special-issue notice"
+f1cd7e371a16f9529dcc3a158dd0ddbd650bc73a,RETRACTED ARTICLE : Improvement of intrusion detection system in industrial Internet of Things based on deep learning with fog computing capability,exclude,EC2,"editorial, retraction, correction or special-issue notice"
+27ef290b86bd6a73a4312a53f4409cb8c22ab344,A Study on Tiny YOLO for Resource Constrained XRay Threat Detection,exclude,EC1,physical threat detection (X-ray baggage images) [second pass]
+50c751492e186f05ac2dd07f82b5313df1066935,Edge Intelligence-based Obstacle Intrusion Detection in Railway Transportation,exclude,EC1,physical intrusion (rail track obstacles) [second pass]
+e76befcab177180ba7d3dbb0989111b06fb3ca6b,Train-to-Edge Cooperative Intelligence for Obstacle Intrusion Detection in Rail Transit,exclude,EC1,physical intrusion (rail track obstacles) [second pass]
+6bdcf180d6cc0fac6917b35ff701c7b43c5300dc,IETAFusion: An illumination enhancement and target‐aware infrared and visible image fusion network for security system of smart city,exclude,EC1,video/visual surveillance [second pass]
+e57188be2a5e7c67b3a62087e68062656ac5c2c9,Edge Based Intelligent Secured Vehicle Filtering and Tracking System Using YOLO and EasyOCR,exclude,EC1,video/visual surveillance [second pass]

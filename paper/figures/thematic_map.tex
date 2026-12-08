@@ -1,0 +1,27 @@
+\documentclass[border=2pt]{standalone}
+\input{common}
+\begin{document}
+\pgfplotstableread{\datadir/thematic_map.dat}\tm
+\begin{tikzpicture}
+\begin{axis}[width=8.4cm,height=7.0cm, xmin=0, xmax=8, ymin=0, ymax=8,
+  xlabel={Relevance degree (centrality rank)}, ylabel={Development degree (density rank)},
+  xtick={1,...,7}, ytick={1,...,7}]
+\draw[axis, dashed] (axis cs:4,0) -- (axis cs:4,8);
+\draw[axis, dashed] (axis cs:0,4) -- (axis cs:8,4);
+\node[font=\scriptsize\itshape, axis, anchor=north east] at (axis cs:7.95,7.95) {Motor themes};
+\node[font=\scriptsize\itshape, axis, anchor=north west] at (axis cs:0.05,7.95) {Niche themes};
+\node[font=\scriptsize\itshape, axis, anchor=north west] at (axis cs:0.05,3.95) {Emerging or declining};
+\node[font=\scriptsize\itshape, axis, anchor=south east] at (axis cs:7.95,0.05) {Basic themes};
+\addplot[only marks, mark=*, scatter, scatter src=explicit, fill opacity=0.45,
+  colormap={one}{color(0)=(c1) color(1)=(c1)},
+  visualization depends on={sqrt(\thisrow{freq})/2.3 \as \perpointsize},
+  scatter/@pre marker code/.append style={/tikz/mark size=\perpointsize, /tikz/draw=white}]
+  table[x=rcentrality, y=rdensity, meta=freq]{\tm};
+\addplot[only marks, mark=none, point meta=explicit symbolic,
+  visualization depends on={sqrt(\thisrow{freq})/2.3 \as \perpointsize},
+  nodes near coords={\pgfplotspointmeta}, every node near coord/.style={font=\scriptsize, ink, anchor=north,
+  yshift=-\perpointsize-1pt}]
+  table[x=rcentrality, y=rdensity, meta=label]{\tm};
+\end{axis}
+\end{tikzpicture}
+\end{document}

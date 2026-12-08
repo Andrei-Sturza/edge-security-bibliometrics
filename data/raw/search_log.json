@@ -1,0 +1,93 @@
+{
+  "database": "Semantic Scholar Academic Graph API (bulk search endpoint)",
+  "years": "2015-2024",
+  "started_utc": "2026-12-08T11:03:20Z",
+  "queries": {
+    "I0": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet)",
+    "I1": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet) + security",
+    "I2": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet) + (\"intrusion detection\" | \"attack detection\" | \"malware detection\" | \"threat detection\" | \"intrusion prevention\" | \"security monitoring\" | \"DDoS detection\" | \"botnet detection\" | \"anomaly detection\")",
+    "I3": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet) + (\"intrusion detection\" | \"attack detection\" | \"malware detection\" | \"threat detection\" | \"intrusion prevention\" | \"security monitoring\" | \"DDoS detection\" | \"botnet detection\" | (\"anomaly detection\" + (security | attack | intrusion | malicious | cyberattack | cybersecurity | threat | malware | DDoS)))",
+    "core_D": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet) + (\"intrusion detection\" | \"attack detection\" | \"malware detection\" | \"threat detection\" | \"intrusion prevention\" | \"security monitoring\" | \"DDoS detection\" | \"botnet detection\" | (\"anomaly detection\" + (security | attack | intrusion | malicious | cyberattack | cybersecurity | threat | malware | DDoS))) + (container* | docker | kubernetes | k3s | microservice* | \"cloud-native\")",
+    "core_E": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet) + (\"intrusion detection\" | \"attack detection\" | \"malware detection\" | \"threat detection\" | \"intrusion prevention\" | \"security monitoring\" | \"DDoS detection\" | \"botnet detection\" | (\"anomaly detection\" + (security | attack | intrusion | malicious | cyberattack | cybersecurity | threat | malware | DDoS))) + (mitigation | mitigate | countermeasure* | \"incident response\" | \"intrusion response\" | quarantine | \"self-healing\" | \"moving target defense\")",
+    "core_F_lightweight": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet) + (\"intrusion detection\" | \"attack detection\" | \"malware detection\" | \"threat detection\" | \"intrusion prevention\" | \"security monitoring\" | \"DDoS detection\" | \"botnet detection\" | (\"anomaly detection\" + (security | attack | intrusion | malicious | cyberattack | cybersecurity | threat | malware | DDoS))) + (lightweight | \"low-power\" | \"limited resources\" | \"resource-constrained\" | \"energy-efficient\")",
+    "core_F_testbed": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet) + (\"intrusion detection\" | \"attack detection\" | \"malware detection\" | \"threat detection\" | \"intrusion prevention\" | \"security monitoring\" | \"DDoS detection\" | \"botnet detection\" | (\"anomaly detection\" + (security | attack | intrusion | malicious | cyberattack | cybersecurity | threat | malware | DDoS))) + (\"raspberry pi\" | jetson | \"single-board computer\" | testbed | \"test bed\" | prototype)",
+    "core_D_E": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet) + (\"intrusion detection\" | \"attack detection\" | \"malware detection\" | \"threat detection\" | \"intrusion prevention\" | \"security monitoring\" | \"DDoS detection\" | \"botnet detection\" | (\"anomaly detection\" + (security | attack | intrusion | malicious | cyberattack | cybersecurity | threat | malware | DDoS))) + (container* | docker | kubernetes | k3s | microservice* | \"cloud-native\") + (mitigation | mitigate | countermeasure* | \"incident response\" | \"intrusion response\" | quarantine | \"self-healing\" | \"moving target defense\")",
+    "core_D_F_testbed": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet) + (\"intrusion detection\" | \"attack detection\" | \"malware detection\" | \"threat detection\" | \"intrusion prevention\" | \"security monitoring\" | \"DDoS detection\" | \"botnet detection\" | (\"anomaly detection\" + (security | attack | intrusion | malicious | cyberattack | cybersecurity | threat | malware | DDoS))) + (container* | docker | kubernetes | k3s | microservice* | \"cloud-native\") + (\"raspberry pi\" | jetson | \"single-board computer\" | testbed | \"test bed\" | prototype)",
+    "core_D_E_F_testbed": "(\"edge computing\" | \"fog computing\" | \"multi-access edge computing\" | \"mobile edge computing\" | \"edge-of-things\" | \"edge intelligence\" | \"edge device\" | \"edge node\" | \"edge server\" | \"edge network\" | \"edge cluster\" | \"edge environment\" | \"edge layer\" | \"fog node\" | cloudlet) + (\"intrusion detection\" | \"attack detection\" | \"malware detection\" | \"threat detection\" | \"intrusion prevention\" | \"security monitoring\" | \"DDoS detection\" | \"botnet detection\" | (\"anomaly detection\" + (security | attack | intrusion | malicious | cyberattack | cybersecurity | threat | malware | DDoS))) + (container* | docker | kubernetes | k3s | microservice* | \"cloud-native\") + (mitigation | mitigate | countermeasure* | \"incident response\" | \"intrusion response\" | quarantine | \"self-healing\" | \"moving target defense\") + (\"raspberry pi\" | jetson | \"single-board computer\" | testbed | \"test bed\" | prototype)",
+    "D_B_any_environment": "(container* | docker | kubernetes | k3s | microservice* | \"cloud-native\") + (\"intrusion detection\" | \"attack detection\" | \"malware detection\" | \"threat detection\" | \"intrusion prevention\" | \"security monitoring\" | \"DDoS detection\" | \"botnet detection\" | (\"anomaly detection\" + (security | attack | intrusion | malicious | cyberattack | cybersecurity | threat | malware | DDoS)))"
+  },
+  "scopus_query": "TITLE-ABS-KEY ( \"edge computing*\" OR \"fog computing\" OR \"multi-access edge computing\" OR \"mobile edge computing\" OR \"edge-of-things\" OR \"edge intelligence*\" OR \"edge device*\" OR \"edge node*\" OR \"edge server*\" OR \"edge network*\" OR \"edge cluster*\" OR \"edge environment*\" OR \"edge layer*\" OR \"fog node*\" OR cloudlet* )\nAND ( TITLE-ABS-KEY ( \"intrusion detection\" OR \"attack detection\" OR \"malware detection\" OR \"threat detection\" OR \"intrusion prevention\" OR \"security monitoring\" OR \"DDoS detection\" OR \"botnet detection\" )\n  OR ( TITLE-ABS-KEY ( \"anomaly detection\" ) AND TITLE-ABS-KEY ( security OR attack* OR intrusion* OR malicious OR cyberattack* OR cybersecurity OR threat* OR malware OR DDoS ) ) )",
+  "wos_query": "TS=(\"edge computing*\" OR \"fog computing\" OR \"multi-access edge computing\" OR \"mobile edge computing\" OR \"edge-of-things\" OR \"edge intelligence*\" OR \"edge device*\" OR \"edge node*\" OR \"edge server*\" OR \"edge network*\" OR \"edge cluster*\" OR \"edge environment*\" OR \"edge layer*\" OR \"fog node*\" OR cloudlet*)\nAND ( TS=(\"intrusion detection\" OR \"attack detection\" OR \"malware detection\" OR \"threat detection\" OR \"intrusion prevention\" OR \"security monitoring\" OR \"DDoS detection\" OR \"botnet detection\")\n  OR ( TS=(\"anomaly detection\") AND TS=(security OR attack* OR intrusion* OR malicious OR cyberattack* OR cybersecurity OR threat* OR malware OR DDoS)))",
+  "counts": {
+    "I0": {
+      "records": 61175,
+      "utc": "2026-12-08T11:03:49Z"
+    },
+    "I1": {
+      "records": 9278,
+      "utc": "2026-12-08T11:03:51Z"
+    },
+    "I2": {
+      "records": 1760,
+      "utc": "2026-12-08T11:04:24Z"
+    },
+    "I3": {
+      "records": 1338,
+      "utc": "2026-12-08T11:04:37Z"
+    },
+    "I3t": {
+      "records": 1174,
+      "utc": "2026-12-08T11:04:44Z"
+    },
+    "core_D": {
+      "records": 36,
+      "utc": "2026-12-08T11:04:51Z"
+    },
+    "core_E": {
+      "records": 220,
+      "utc": "2026-12-08T11:04:53Z"
+    },
+    "core_F_lightweight": {
+      "records": 300,
+      "utc": "2026-12-08T11:04:55Z"
+    },
+    "core_F_testbed": {
+      "records": 101,
+      "utc": "2026-12-08T11:04:56Z"
+    },
+    "core_D_E": {
+      "records": 10,
+      "utc": "2026-12-08T11:05:03Z"
+    },
+    "core_D_F_testbed": {
+      "records": 6,
+      "utc": "2026-12-08T11:05:10Z"
+    },
+    "core_D_E_F_testbed": {
+      "records": 0,
+      "utc": "2026-12-08T11:05:28Z"
+    },
+    "D_B_any_environment": {
+      "records": 470,
+      "utc": "2026-12-08T11:05:30Z"
+    }
+  },
+  "edge_per_year": {
+    "2015": 562,
+    "2016": 990,
+    "2017": 1993,
+    "2018": 3921,
+    "2019": 5855,
+    "2020": 7307,
+    "2021": 8607,
+    "2022": 9056,
+    "2023": 10350,
+    "2024": 12534
+  },
+  "core_download": {
+    "records": 1338,
+    "file": "data/raw/s2_core.jsonl",
+    "utc": "2026-12-08T11:03:29Z"
+  },
+  "finished_utc": "2026-12-08T11:06:37Z"
+}

@@ -1,0 +1,157 @@
+---
+title: "Methodology"
+---
+
+```{python}
+from _common import *
+import yaml
+from edgebib.queries import load_config, s2_queries, scopus_query, wos_query
+cfg = load_config(ROOT / "config" / "search.yaml")
+q = s2_queries(cfg)
+log = json.loads((ROOT / "data" / "raw" / "search_log.json").read_text())
+enr = json.loads((ROOT / "data" / "raw" / "enrich_log.json").read_text())
+```
+
+The investigation follows the steps of the course guideline (scope, controlled vocabulary, keyword matrix,
+database, iterative search, screening and export, cleaning, analysis) and the Search–Appraisal–Analysis–Synthesis
+workflow of bibliometrix/biblioshiny [@Aria2017; @Aria2026]. The overall approach of a bibliometric study follows
+@Donthu2021.
+
+## Scope
+
+**Quantitative objectives (Assignment 3).** RO1 volume and growth compared with edge computing as a whole;
+RO2 impact (citations, h-, g- and i10-index); RO3 actors (authors, groups, venues); RO4 methods, attacks, domains
+and datasets, and their trends; RO5 positioning of the project (containers, response, physical test bed).
+
+**Structural questions (Assignment 4).** SQ1 conceptual structure (themes, their centrality, development and
+evolution); SQ2 intellectual structure (knowledge base, historical roots, citation backbone); SQ3 social structure
+(groups, institutions, countries); SQ4 selection of the sources for the next stage.
+
+### Boundaries
+
+| Boundary | Setting | Reason |
+|---|---|---|
+| Time span | 2015–2024 (10 years) | excludes the current (2026) and the previous (2025) year; covers edge computing from its start |
+| Document types | journal articles, conference papers, reviews | untyped records are kept when they name a journal or venue |
+| Fields | title and abstract | what the Semantic Scholar bulk index covers |
+| Language | English | checked at screening (EC3) |
+| Subject | cyber-security of computing and network systems | removes physical intrusion, video surveillance, fault and health monitoring (EC1) |
+
+## Controlled vocabulary and keyword matrix
+
+The terms come from the **ACM Computing Classification System 2012** (*Security and privacy → Intrusion/anomaly
+detection and malware mitigation*) and the **IEEE Thesaurus** (2023 version: edge, fog and multi-access edge
+computing, intrusion and anomaly detection, malware, denial-of-service, containers, microservices) [@ACMCCS; @IEEEThesaurus].
+Terms in a column are joined with OR, columns with AND. Columns A–C form the core query; D–F only measure the
+project's niche.
+
+```{python}
+cols = cfg["columns"]
+names = {"A_edge": "A. Edge environment", "B_detection": "B. Detection", "C_security": "C. Security context",
+         "D_containers": "D. Containers", "E_response": "E. Response", "F_lightweight": "F. Lightweight",
+         "F_testbed": "F. Test bed"}
+md(pd.DataFrame([{"Column": names[k], "Terms (Semantic Scholar syntax)": ", ".join(v).replace("|", "\\|").replace("*", "\\*")}
+                 for k, v in cols.items()]))
+```
+
+Because *"anomaly detection"* alone also matches fault, video and sensor-drift studies, it enters the core
+query only together with a column-C term: **A AND (B OR ("anomaly detection" AND C))**.
+
+## Database and queries
+
+**Semantic Scholar** [@Kinney2023] was searched through the bulk-search endpoint of its Academic Graph API. It
+supports a full Boolean query over titles and abstracts, exports complete records with citation counts and author
+identifiers, and is free, so the query and the date reproduce the result. Scopus and Web of Science need an
+institutional login through e-nformation; the mapped strings below are ready for that run.
+
+::: {.panel-tabset}
+
+## Semantic Scholar (executed)
+
+```{python}
+#| output: asis
+print("```text\n" + q["I3"] + "\n```")
+```
+
+## Scopus
+
+```{python}
+#| output: asis
+print("```text\n" + scopus_query(cfg) + "\n```")
+```
+
+## Web of Science
+
+```{python}
+#| output: asis
+print("```text\n" + wos_query(cfg) + "\n```")
+```
+
+:::
+
+### Iterations, positioning queries and reference values
+
+The search was started broad and narrowed step by step. The table gives the counts recorded on
+**31 October 2026** (Assignment 3) as reference values and the counts of the re-run on
+**`{python} log["started_utc"][:10]`** (`{python} log["started_utc"][11:16]`–`{python} log["finished_utc"][11:16]` UTC).
+
+```{python}
+ref = {**{k: v["reference"] for k, v in cfg["iterations"].items()},
+       **{k: v["reference"] for k, v in cfg["positioning"].items()}}
+labels = {"I0": "A (all of edge computing)", "I1": "A AND security", "I2": "A AND (B OR bare anomaly detection)",
+          "I3": "core query (adopted)", "I3t": "core query + type filter (rejected)", "core_D": "core AND D",
+          "core_E": "core AND E", "core_F_lightweight": "core AND F (lightweight)",
+          "core_F_testbed": "core AND F (test bed)", "core_D_E": "core AND D AND E",
+          "core_D_F_testbed": "core AND D AND F (test bed)", "core_D_E_F_testbed": "core AND D AND E AND F (test bed)",
+          "D_B_any_environment": "D AND B, any environment"}
+rows = [{"Id": k, "Query": labels[k], "31 Oct 2026": f"{ref[k]:,}", "Re-run": f"{v['records']:,}"}
+        for k, v in log["counts"].items()]
+md(pd.DataFrame(rows))
+```
+
+## Screening and export
+
+The eligibility rules R1–R3 run as code; the title/abstract screening (EC1–EC3) is stored as a decision file.
+Details and numbers are on the [PRISMA](prisma.qmd) page. The corpus is exported in the **Scopus CSV layout**, which
+biblioshiny and VOSviewer [@vanEck2010] read directly.
+
+## Enrichment with OpenAlex
+
+Semantic Scholar holds affiliations for under 2% of the authors in this field and no reference lists usable by
+bibliometrix. Each included paper was therefore matched to **OpenAlex** [@Priem2022], by DOI or by exact normalised
+title and year: `{python} n(enr["matched"])` of `{python} n(enr["corpus"])` papers matched
+(`{python} n(enr["matched_by_doi"])` by DOI, `{python} n(enr["matched_by_title"])` by title), and
+`{python} n(enr["resolved_refs"])` of the `{python} n(enr["distinct_cited_works"])` distinct cited works were resolved.
+
+## Data preparation
+
+* **Keywords.** OpenAlex keywords are cleaned like the *Synonyms* / *Terms to remove* options of biblioshiny
+  (`config/keyword_cleaning.yaml`): 171 variants merged into 52 canonical terms, 46 terms that repeat the search
+  vocabulary removed.
+* **Controlled tags.** The 71-term dictionary of Assignment 3 (methods, attacks, domains, platform and response,
+  datasets) is applied to titles and abstracts.
+* **Sources.** Conference editions merged into one series, abbreviations expanded, capitalisation unified
+  (the OpenRefine rules of Assignment 3, now in code).
+* **Authors.** OpenAlex author identifiers instead of short names, so that different people with the same short
+  name (e.g. "Wang Y.") are not merged.
+
+## Analyses
+
+```{python}
+md(pd.DataFrame([
+  ["Overview", "main information, annual production, life cycle, three-field plot", "is the field still growing; who publishes what, where"],
+  ["Sources", "Bradford's law, local impact", "the core venues to watch"],
+  ["Authors", "Lotka's law, production over time, affiliations, countries (SCP/MCP)", "who does the research, how international"],
+  ["Documents", "global vs. local citations, local cited references, RPYS, trend topics", "what the field builds on; new and fading topics"],
+  ["SYNTHESIS – conceptual", "co-occurrence network, thematic map, thematic evolution, factorial analysis (MCA)", "themes, their relevance and development, where my topics sit"],
+  ["SYNTHESIS – intellectual", "co-citation network, historiograph", "knowledge base and citation backbone"],
+  ["SYNTHESIS – social", "collaboration networks (authors, institutions, countries)", "groups and how isolated they are"],
+  ["Clustering", "coupling map (documents)", "current research fronts and their impact"],
+], columns=["Menu (biblioshiny)", "Analyses", "Question answered"]))
+```
+
+Settings, the corresponding bibliometrix functions and the output tables are listed in
+[`docs/05_analysis.md`](https://github.com/Andrei-Sturza/edge-security-bibliometrics/blob/main/docs/05_analysis.md).
+The methods behind them are co-word analysis and strategic diagrams [@Callon1991; @Cobo2011], co-citation
+[@Small1973], bibliographic coupling [@Kessler1963], historiographs [@Garfield2004], RPYS [@Marx2014],
+association-strength normalisation [@vanEck2009] and Louvain clustering [@Blondel2008].

@@ -1,0 +1,72 @@
+---
+title: "Attack Detection at the Edge: a Reproducible Bibliometric Investigation"
+subtitle: "Supplementary material for the Methodology of Research course (AIDC, West University of Timișoara)"
+author: "Andrei Sturza"
+date: 2026-12-08
+---
+
+```{python}
+from _common import *
+s = summary()["main_information"]
+p = prisma()
+lc = summary()["life_cycle"]
+```
+
+This site documents the literature study behind my project: a small, physical **Raspberry Pi / Kubernetes edge
+cluster** on which attacks are injected, detected from node, container and network metrics, and mitigated through
+the orchestrator while the nodes keep running realistic workloads (video analytics, network video recording).
+Before building it, I wanted to know what the research on **attack detection in edge and fog computing** looks like:
+how much there is, who does it, what it builds on, and which papers I should read in full.
+
+Everything shown here is produced by the scripts in the [repository](https://github.com/Andrei-Sturza/edge-security-bibliometrics),
+from a documented query on Semantic Scholar run on **8 December 2026**.
+
+```{python}
+#| output: asis
+print(f"""::: {{.kpi}}
+<div><b>{n(p['identified'])}</b><span>records identified (core query)</span></div>
+<div><b>{n(p['included'])}</b><span>papers included after screening</span></div>
+<div><b>{n(s['Total citations'])}</b><span>citations (Semantic Scholar)</span></div>
+<div><b>{s['h-index']}</b><span>h-index of the corpus</span></div>
+<div><b>{s['Annual growth rate % 2017-2024']:.1f}%</b><span>annual growth 2017–2024</span></div>
+<div><b>{n(s['Authors'])}</b><span>authors (OpenAlex ids)</span></div>
+:::""")
+```
+
+## What the investigation found
+
+**Size and growth** ([performance analysis](performance.qmd)). Output grew from 12 papers in 2017 to more than 330 in
+2024. A logistic life-cycle model fits the annual counts well, and by its estimate only about a fifth of the field's
+eventual size had appeared by 2024. The field is still in its growth phase.
+
+**A fragmented community.** About 88% of the authors appear on a single paper, a third of the papers are spread over
+45 core venues, and most research groups are small and national. China, India and the USA produce almost half of
+the papers, with very different shares of international collaboration (12% for the USA against 61% for the UK).
+
+**Three intellectual traditions** ([science mapping](synthesis.qmd)). The co-citation network separates
+(1) benchmark datasets and federated learning, (2) the edge/fog security foundations, and (3) IoT intrusion
+detection surveys. Inside the corpus, the backbone is a compact set of 2016–2020 intrusion detection designs for
+fog nodes.
+
+**Where my project sits.** In the thematic map, IoT detection, 5G/6G access control and the cost of detection
+(latency, overhead, compression) are motor themes. The systems theme that holds Raspberry Pi nodes, host-based
+detection and collaborative IDS is a *niche*. Mitigation does not form a theme of its own: it appears inside a
+small network-defence cluster, next to DDoS, SDN/NFV and reinforcement learning. Only one paper combines containers,
+a response mechanism and a physical test bed.
+
+**Next step** ([reading list](reading-list.qmd)). Four selection rules, each tied to one map, give a reading list
+of 35 documents and ten core sources to keep watching.
+
+## How this site is organised
+
+| Page | Content |
+|---|---|
+| [Methodology](methodology.qmd) | scope, controlled vocabulary, keyword matrix, the full queries (Semantic Scholar, Scopus, Web of Science), boundaries, enrichment and data preparation |
+| [PRISMA](prisma.qmd) | flow diagram, PRISMA 2020 and PRISMA-S checklists |
+| [Performance analysis](performance.qmd) | production, sources, authors, institutions, countries, documents, references |
+| [Science mapping](synthesis.qmd) | the SYNTHESIS menu of bibliometrix: conceptual, intellectual and social structure |
+| [Reading list](reading-list.qmd) | documents and sources selected for the next stage |
+| [Reproducibility](reproducibility.qmd) | environment, how to re-run every step, reference values and how today's run compares |
+
+The work continues my earlier assignments: the research idea (Assignments 1–2), the search methodology and
+quantitative findings (Assignment 3) and the science-mapping study (Assignment 4).

@@ -1,0 +1,127 @@
+{
+  "main_information": {
+    "Timespan": "2015-2024",
+    "Sources": 610,
+    "Documents": 1107,
+    "Annual growth rate % (bibliometrix, first-last year)": 76.53,
+    "Annual growth rate % 2017-2024": 60.76,
+    "Document average age": 3.92,
+    "Average citations per doc": 28.66,
+    "Median citations per doc": 9.0,
+    "Total citations": 31724,
+    "h-index": 88,
+    "g-index": 140,
+    "i10-index": 545,
+    "References (distinct cited works)": 21443,
+    "Keywords (OpenAlex, distinct)": 2746,
+    "Controlled tags used": 70,
+    "Authors": 3477,
+    "Authors of single-authored docs": 81,
+    "Single-authored docs": 86,
+    "Co-authors per doc": 3.89,
+    "International co-authorships %": 28.55,
+    "Article": 702,
+    "Conference Paper": 310,
+    "Review": 95,
+    "Matched in OpenAlex": 1096,
+    "With affiliation": 995
+  },
+  "life_cycle": {
+    "K (saturation, papers)": 5118.2,
+    "peak year": 2027.5,
+    "delta_t (10%->90%, years)": 10.78,
+    "year 10%": 2022.1,
+    "year 90%": 2032.9,
+    "share of K reached by 2024 %": 21.6,
+    "R2 (annual)": 0.985
+  },
+  "bradford": {
+    "Zone 1": 45,
+    "Zone 2": 197,
+    "Zone 3": 367
+  },
+  "bradford_core": [
+    "IEEE Access",
+    "IEEE Internet of Things Journal",
+    "Sensors",
+    "IEEE GLOBECOM (incl. workshops)",
+    "IEEE ICC (incl. workshops)",
+    "Electronics",
+    "IEEE Transactions on Industrial Informatics",
+    "Transactions on Emerging Telecommunications Technologies",
+    "Security and Communication Networks",
+    "IEEE Transactions on Intelligent Transportation Systems",
+    "Applied Sciences",
+    "Cluster Computing",
+    "Computers, Materials & Continua",
+    "IEEE Network",
+    "Concurrency and Computation: Practice and Experience",
+    "Wireless Communications and Mobile Computing",
+    "International Journal of Advanced Computer Science and Applications",
+    "IEEE Consumer Electronics Magazine",
+    "IEEE International Joint Conference on Neural Network",
+    "IEEE Transactions on Network Science and Engineering",
+    "IEEE Transactions on Network and Service Management",
+    "IEEE INFOCOM (incl. workshops)",
+    "IEEE Vehicular Technology Conference",
+    "IEEE Internet of Things Magazine",
+    "EURASIP Journal on Wireless Communications and Networking",
+    "International Conference on Trust, Security and Privacy in Computing and Communications",
+    "Computers & Security",
+    "Information and Communication Technology Convergence",
+    "Journal of Cloud Computing",
+    "BigData Congress",
+    "Software, Practice & Experience",
+    "International Conference on Computing Communication and Networking Technologies",
+    "International Conference on Computer Supported Cooperative Work in Design",
+    "Journal of Parallel and Distributed Computing",
+    "Computers & Electrical Engineering",
+    "Mobile Networks and Applications",
+    "IEEE Transactions on Services Computing",
+    "Scalable Computing : Practice and Experience",
+    "International Conference on Edge Computing",
+    "Journal of Ambient Intelligence and Humanized Computing",
+    "International Journal of Scientific Research in Engineering and Management",
+    "Ubiquitous Computing, Electronics & Mobile Communication Conference",
+    "Conference on Research, Innovation and Vision for the Future in Computing & Communication Technologies",
+    "IEEE International Conference on Smart Grid Communications",
+    "International Conference on Information Networking"
+  ],
+  "lotka": {
+    "beta": 3.763,
+    "C": 1.108
+  },
+  "local_citation_links": 1465,
+  "thematic_map": {
+    "minfreq_used": 5,
+    "themes": 7,
+    "words": 136
+  },
+  "thematic_evolution": {
+    "periods": [
+      "2015-2019",
+      "2020-2022",
+      "2023-2024"
+    ],
+    "docs_per_period": [
+      119,
+      429,
+      559
+    ]
+  },
+  "factorial": {
+    "k": 3,
+    "silhouette": 0.437,
+    "explained_%": [
+      4.64,
+      4.05
+    ],
+    "terms": 53
+  },
+  "reading_list": {
+    "S3 research front": 11,
+    "S1 knowledge base": 9,
+    "S2 local backbone": 8,
+    "S4 project niche": 7
+  }
+}

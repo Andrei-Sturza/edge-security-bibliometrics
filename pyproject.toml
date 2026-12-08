@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edgebib"
+version = "1.0.0"
+description = "Reproducible bibliometric pipeline: attack detection in edge and fog computing (Methodology of Research, AIDC, WUT)"
+authors = [{name = "Andrei Sturza", email = "andrei.sturza04@e-uvt.ro"}]
+requires-python = ">=3.12"
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,26 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# full records from Semantic Scholar / OpenAlex are re-downloaded by the scripts
+# (they contain abstracts whose copyright belongs to the publishers)
+data/raw/*.jsonl
+data/processed/corpus_s2.jsonl
+data/processed/corpus_enriched.jsonl
+data/processed/corpus_bibliometrix_scopus.csv
+data/processed/corpus.bib
+data/search_run.log
+# LaTeX build files
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/figures/*.aux
+paper/figures/*.log
+# Quarto
+site/_site/
+site/.quarto/

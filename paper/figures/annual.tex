@@ -1,0 +1,17 @@
+\documentclass[border=2pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=8.6cm,height=5.0cm, ybar, bar width=7pt, ymin=0, ymax=520,
+  xmin=2014.4, xmax=2030.6, xtick={2015,2017,...,2029}, x tick label style={/pgf/number format/1000 sep=},
+  ylabel={Papers per year}, ymajorgrids, legend style={draw=none,fill=none,at={(0.02,0.98)},anchor=north west,font=\scriptsize},
+  legend cell align=left, enlarge x limits=false]
+\addplot[fill=c1, draw=none, area legend] table[x=PY,y=Articles]{\datadir/annual.dat};
+\addlegendentry{Observed (corpus)}
+\addplot[sharp plot, c2, thick, mark=none] table[x=PY,y=fitted, restrict x to domain=2015:2024]{\datadir/life_cycle.dat};
+\addlegendentry{Logistic life-cycle fit ($R^2=0.985$)}
+\addplot[sharp plot, c2, thick, dashed, mark=none] table[x=PY,y=fitted, restrict x to domain=2024:2030]{\datadir/life_cycle.dat};
+\addlegendentry{Projection (not data)}
+\end{axis}
+\end{tikzpicture}
+\end{document}

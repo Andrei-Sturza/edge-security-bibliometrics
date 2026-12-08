@@ -1,0 +1,948 @@
+from,to,assoc,count
+iot,privacy preservation,0.0008796805370681174,76.0
+iot,lightweight models,0.0011926381698425176,88.0
+iot,federated learning,0.0008448775655872627,58.0
+iot,ddos,0.0010337443697851288,70.0
+iot,feature selection,0.0010580677667212496,42.0
+iot,false alarm reduction,0.0008988288788431543,34.0
+iot,real-time detection,0.0008510404656014934,31.0
+iot,malware,0.0008279800142755175,29.0
+iot,industrial iot,0.00038133231644715615,13.0
+iot,rnn/lstm,0.000995264951593932,33.0
+iot,blockchain,0.0009907635271181566,31.0
+iot,cnn,0.0009733307377846992,30.0
+iot,5g/6g,0.0007817545290778696,23.0
+iot,network traffic classification,0.0011613980328820817,32.0
+iot,latency/overhead,0.0007621674590788662,21.0
+iot,vehicular networks,0.00040611385955844346,11.0
+iot,smart city/home,0.0015402532025996468,41.0
+iot,mitigation/response,0.0006588700378850271,16.0
+iot,sdn/nfv,0.0010916572196330353,26.0
+iot,deep learning,0.001048813529694533,24.0
+iot,distributed learning,0.0011637650125686622,25.0
+iot,energy efficiency,0.0008844614095521832,19.0
+iot,random forest,0.001119330348452404,23.0
+iot,ics/scada,0.0005353319057815846,11.0
+iot,cloud security,0.0006326649795600545,13.0
+iot,healthcare/iomt,0.0005839984426708196,12.0
+iot,botnet,0.0012745997756704395,25.0
+iot,authentication/access control,0.0006423982869379015,12.0
+iot,unsw-nb15,0.0013177400757700543,24.0
+iot,autoencoder,0.0008452609038656599,15.0
+iot,collaborative ids,0.0009016116307900371,16.0
+iot,attack classification,0.0011574743908791018,20.0
+iot,ensemble learning,0.0010996006713351468,19.0
+iot,nsl-kdd,0.0009733307377846992,15.0
+iot,network traffic analysis,0.0010706638115631692,16.0
+iot,cloud computing,0.001003747323340471,15.0
+iot,class imbalance,0.0011375802997858672,17.0
+iot,cloud-edge collaboration,0.0007360813704496788,11.0
+iot,bot-iot,0.0016416845110635262,23.0
+iot,boosting,0.0011471397981033956,15.0
+iot,reinforcement learning,0.0005353319057815846,7.0
+iot,smart grid,0.0007930843048616068,10.0
+iot,adversarial/poisoning,0.0004941525284137704,6.0
+iot,zero-day,0.0011530225662987976,14.0
+iot,svm,0.0010706638115631692,13.0
+iot,metaheuristics,0.001284796573875803,15.0
+iot,edge ai,0.0010278372591006424,12.0
+iot,online learning/concept drift,0.0009814418272662384,11.0
+iot,explainable ai,0.0007448096080439438,8.0
+privacy preservation,lightweight models,0.0005131713992473486,15.0
+privacy preservation,federated learning,0.0032358889501746643,88.0
+privacy preservation,ddos,0.0005219012115563839,14.0
+privacy preservation,feature selection,6.359300476947535e-05,1.0
+privacy preservation,false alarm reduction,0.0002002002002002002,3.0
+privacy preservation,real-time detection,0.0005544005544005544,8.0
+privacy preservation,malware,0.0007207207207207207,10.0
+privacy preservation,industrial iot,0.0013328396890040725,18.0
+privacy preservation,rnn/lstm,0.0008374571754853445,11.0
+privacy preservation,blockchain,0.0022589753933037514,28.0
+privacy preservation,cnn,0.0012285012285012285,15.0
+privacy preservation,5g/6g,0.0010296010296010295,12.0
+privacy preservation,network traffic classification,0.000641319285387082,7.0
+privacy preservation,latency/overhead,0.0018323408153916628,20.0
+privacy preservation,vehicular networks,0.0015843429636533085,17.0
+privacy preservation,smart city/home,0.0012328117591275487,13.0
+privacy preservation,mitigation/response,0.0004158004158004158,4.0
+privacy preservation,sdn/nfv,0.00042395336512983573,4.0
+privacy preservation,deep learning,0.0005515719801434088,5.0
+privacy preservation,distributed learning,0.003055229142185664,26.0
+privacy preservation,energy efficiency,0.0004700352526439483,4.0
+privacy preservation,random forest,0.00036855036855036854,3.0
+privacy preservation,ics/scada,0.0008599508599508599,7.0
+privacy preservation,cloud security,0.0011056511056511057,9.0
+privacy preservation,healthcare/iomt,0.0018427518427518428,15.0
+privacy preservation,botnet,0.0009009009009009009,7.0
+privacy preservation,authentication/access control,0.0022972972972972973,17.0
+privacy preservation,unsw-nb15,0.0004158004158004158,3.0
+privacy preservation,autoencoder,0.0017069701280227596,12.0
+privacy preservation,collaborative ids,0.0012802275960170698,9.0
+privacy preservation,attack classification,0.0007304601899196494,5.0
+privacy preservation,ensemble learning,0.00014609203798392987,1.0
+privacy preservation,nsl-kdd,0.000819000819000819,5.0
+privacy preservation,network traffic analysis,0.0005067567567567568,3.0
+privacy preservation,cloud computing,0.0005067567567567568,3.0
+privacy preservation,class imbalance,0.00016891891891891893,1.0
+privacy preservation,cloud-edge collaboration,0.0015202702702702704,9.0
+privacy preservation,bot-iot,0.0007207207207207207,4.0
+privacy preservation,boosting,0.00019305019305019305,1.0
+privacy preservation,reinforcement learning,0.0005791505791505791,3.0
+privacy preservation,smart grid,0.0014014014014014013,7.0
+privacy preservation,adversarial/poisoning,0.0014553014553014554,7.0
+privacy preservation,zero-day,0.0010395010395010396,5.0
+privacy preservation,svm,0.0010395010395010396,5.0
+privacy preservation,metaheuristics,0.00021621621621621621,1.0
+privacy preservation,edge ai,0.001081081081081081,5.0
+privacy preservation,online learning/concept drift,0.0009009009009009009,4.0
+privacy preservation,explainable ai,0.001410105757931845,6.0
+lightweight models,federated learning,0.0005597175579092397,13.0
+lightweight models,ddos,0.0008293321693583588,19.0
+lightweight models,feature selection,0.0011913626209977663,16.0
+lightweight models,false alarm reduction,0.0010157837162056572,13.0
+lightweight models,real-time detection,0.0010548523206751054,13.0
+lightweight models,malware,0.0012658227848101266,15.0
+lightweight models,industrial iot,0.001127102479625455,13.0
+lightweight models,rnn/lstm,0.0012479942948832234,14.0
+lightweight models,blockchain,0.0001889287738522577,2.0
+lightweight models,cnn,0.001246643651706943,13.0
+lightweight models,5g/6g,0.00020092425155716296,2.0
+lightweight models,network traffic classification,0.0012872774082814847,12.0
+lightweight models,latency/overhead,0.00021454623471358077,2.0
+lightweight models,vehicular networks,0.00010912265386294194,1.0
+lightweight models,mitigation/response,0.0007302823758519961,6.0
+lightweight models,sdn/nfv,0.0002482005460412013,2.0
+lightweight models,deep learning,0.0005166623611469904,4.0
+lightweight models,distributed learning,0.000550357732526142,4.0
+lightweight models,energy efficiency,0.000825536598789213,6.0
+lightweight models,random forest,0.0011507479861910242,8.0
+lightweight models,ics/scada,0.0005753739930955121,4.0
+lightweight models,cloud security,0.00014384349827387802,1.0
+lightweight models,healthcare/iomt,0.00043153049482163404,3.0
+lightweight models,botnet,0.00135623869801085,9.0
+lightweight models,authentication/access control,0.00015822784810126583,1.0
+lightweight models,unsw-nb15,0.0011359948068808828,7.0
+lightweight models,autoencoder,0.000999333777481679,6.0
+lightweight models,collaborative ids,0.0011658894070619586,7.0
+lightweight models,attack classification,0.0008552856654122477,5.0
+lightweight models,ensemble learning,0.0010263427984946972,6.0
+lightweight models,nsl-kdd,0.0011507479861910242,6.0
+lightweight models,network traffic analysis,0.0017800632911392405,9.0
+lightweight models,cloud computing,0.00019778481012658228,1.0
+lightweight models,class imbalance,0.0009889240506329115,5.0
+lightweight models,bot-iot,0.0006329113924050633,3.0
+lightweight models,boosting,0.00135623869801085,6.0
+lightweight models,reinforcement learning,0.000678119349005425,3.0
+lightweight models,adversarial/poisoning,0.00024342745861733204,1.0
+lightweight models,zero-day,0.0012171372930866603,5.0
+lightweight models,svm,0.0009737098344693282,4.0
+lightweight models,metaheuristics,0.0010126582278481013,4.0
+lightweight models,edge ai,0.00025316455696202533,1.0
+lightweight models,online learning/concept drift,0.0018459915611814346,7.0
+lightweight models,explainable ai,0.000825536598789213,3.0
+federated learning,ddos,0.0003753225428102275,8.0
+federated learning,feature selection,0.0001600640256102441,2.0
+federated learning,false alarm reduction,0.0002519526329050139,3.0
+federated learning,real-time detection,0.0005232862375719519,6.0
+federated learning,malware,0.0007256235827664399,8.0
+federated learning,industrial iot,0.0014910073618488492,16.0
+federated learning,rnn/lstm,0.0010539427038421003,11.0
+federated learning,blockchain,0.0019291298608995837,19.0
+federated learning,cnn,0.0018552875695732839,18.0
+federated learning,5g/6g,0.0009718172983479105,9.0
+federated learning,network traffic classification,0.0009224028594488643,8.0
+federated learning,latency/overhead,0.002421307506053269,21.0
+federated learning,vehicular networks,0.0017593244194229415,15.0
+federated learning,smart city/home,0.0005967299200381908,5.0
+federated learning,mitigation/response,0.0005232862375719519,4.0
+federated learning,sdn/nfv,0.000533546752034147,4.0
+federated learning,deep learning,0.00041649312786339027,3.0
+federated learning,distributed learning,0.004288671990535345,29.0
+federated learning,energy efficiency,0.00044365572315882877,3.0
+federated learning,random forest,0.00030921459492888067,2.0
+federated learning,ics/scada,0.0009276437847866419,6.0
+federated learning,cloud security,0.00030921459492888067,2.0
+federated learning,healthcare/iomt,0.0007730364873222016,5.0
+federated learning,botnet,0.0012957563977972141,8.0
+federated learning,authentication/access control,0.0003401360544217687,2.0
+federated learning,unsw-nb15,0.00034885749171463456,2.0
+federated learning,autoencoder,0.0019692087361260296,11.0
+federated learning,collaborative ids,0.0005370569280343716,3.0
+federated learning,attack classification,0.001287001287001287,7.0
+federated learning,ensemble learning,0.00036771465342893915,2.0
+federated learning,nsl-kdd,0.001443001443001443,7.0
+federated learning,network traffic analysis,0.00021258503401360543,1.0
+federated learning,cloud computing,0.00042517006802721087,2.0
+federated learning,class imbalance,0.0010629251700680273,5.0
+federated learning,cloud-edge collaboration,0.0012755102040816326,6.0
+federated learning,bot-iot,0.0013605442176870747,6.0
+federated learning,boosting,0.00048590864917395527,2.0
+federated learning,reinforcement learning,0.00048590864917395527,2.0
+federated learning,smart grid,0.0007558578987150416,3.0
+federated learning,adversarial/poisoning,0.0018315018315018315,7.0
+federated learning,zero-day,0.0013082155939298796,5.0
+federated learning,svm,0.0010465724751439038,4.0
+federated learning,metaheuristics,0.00027210884353741496,1.0
+federated learning,edge ai,0.0016326530612244899,6.0
+federated learning,explainable ai,0.003253475303164744,11.0
+ddos,feature selection,0.000973630831643002,12.0
+ddos,false alarm reduction,0.0008514261387824606,10.0
+ddos,real-time detection,0.001237842617152962,14.0
+ddos,malware,0.0005517241379310345,6.0
+ddos,industrial iot,0.0004723665564478035,5.0
+ddos,rnn/lstm,0.0014570179698882952,15.0
+ddos,blockchain,0.000514668039114771,5.0
+ddos,cnn,0.0007314524555903867,7.0
+ddos,5g/6g,0.0005473453749315818,5.0
+ddos,network traffic classification,0.0007013442431326709,6.0
+ddos,latency/overhead,0.000233781414377557,2.0
+ddos,vehicular networks,0.001070154577883472,9.0
+ddos,smart city/home,0.001088929219600726,9.0
+ddos,mitigation/response,0.0027851458885941646,21.0
+ddos,sdn/nfv,0.002028397565922921,15.0
+ddos,deep learning,0.000422237860661506,3.0
+ddos,distributed learning,0.0002998500749625187,2.0
+ddos,energy efficiency,0.00014992503748125936,1.0
+ddos,random forest,0.0006269592476489029,4.0
+ddos,cloud security,0.0009404388714733542,6.0
+ddos,healthcare/iomt,0.00015673981191222572,1.0
+ddos,botnet,0.0022988505747126436,14.0
+ddos,authentication/access control,0.001206896551724138,7.0
+ddos,unsw-nb15,0.00035366931918656057,2.0
+ddos,autoencoder,0.000544464609800363,3.0
+ddos,collaborative ids,0.0003629764065335753,2.0
+ddos,attack classification,0.0014911463187325257,8.0
+ddos,ensemble learning,0.0011183597390493941,6.0
+ddos,nsl-kdd,0.0008359456635318704,4.0
+ddos,network traffic analysis,0.0017241379310344827,8.0
+ddos,cloud computing,0.0004310344827586207,2.0
+ddos,class imbalance,0.000646551724137931,3.0
+ddos,cloud-edge collaboration,0.000646551724137931,3.0
+ddos,bot-iot,0.0009195402298850574,4.0
+ddos,boosting,0.0007389162561576355,3.0
+ddos,reinforcement learning,0.001477832512315271,6.0
+ddos,smart grid,0.0005108556832694764,2.0
+ddos,adversarial/poisoning,0.0005305039787798408,2.0
+ddos,zero-day,0.0015915119363395225,6.0
+ddos,svm,0.0007957559681697613,3.0
+ddos,metaheuristics,0.0008275862068965517,3.0
+ddos,edge ai,0.00027586206896551725,1.0
+ddos,online learning/concept drift,0.00028735632183908046,1.0
+ddos,explainable ai,0.0011994002998500749,4.0
+feature selection,false alarm reduction,0.0007262164124909223,5.0
+feature selection,real-time detection,0.00045248868778280545,3.0
+feature selection,malware,0.0009411764705882353,6.0
+feature selection,industrial iot,0.00048348106365834006,3.0
+feature selection,rnn/lstm,0.00115990057995029,7.0
+feature selection,cnn,0.00071301247771836,4.0
+feature selection,5g/6g,0.00018674136321195143,1.0
+feature selection,network traffic classification,0.001794616151545364,9.0
+feature selection,smart city/home,0.0006191950464396285,3.0
+feature selection,deep learning,0.0009603841536614646,4.0
+feature selection,energy efficiency,0.0005115089514066496,2.0
+feature selection,random forest,0.0029411764705882353,11.0
+feature selection,ics/scada,0.0008021390374331551,3.0
+feature selection,cloud security,0.0005347593582887701,2.0
+feature selection,healthcare/iomt,0.0005347593582887701,2.0
+feature selection,botnet,0.0014005602240896359,5.0
+feature selection,authentication/access control,0.0002941176470588235,1.0
+feature selection,unsw-nb15,0.0024132730015082957,8.0
+feature selection,autoencoder,0.00030959752321981426,1.0
+feature selection,collaborative ids,0.0006191950464396285,2.0
+feature selection,attack classification,0.001589825119236884,5.0
+feature selection,ensemble learning,0.0022257551669316376,7.0
+feature selection,nsl-kdd,0.0017825311942959,5.0
+feature selection,network traffic analysis,0.0014705882352941176,4.0
+feature selection,cloud computing,0.0007352941176470588,2.0
+feature selection,class imbalance,0.0033088235294117647,9.0
+feature selection,cloud-edge collaboration,0.001838235294117647,5.0
+feature selection,bot-iot,0.0035294117647058825,9.0
+feature selection,boosting,0.0016806722689075631,4.0
+feature selection,reinforcement learning,0.0004201680672268908,1.0
+feature selection,smart grid,0.00043572984749455336,1.0
+feature selection,zero-day,0.0009049773755656109,2.0
+feature selection,svm,0.0027149321266968325,6.0
+feature selection,metaheuristics,0.0037647058823529413,8.0
+feature selection,edge ai,0.00047058823529411766,1.0
+feature selection,online learning/concept drift,0.0014705882352941176,3.0
+feature selection,explainable ai,0.0005115089514066496,1.0
+false alarm reduction,real-time detection,0.0011079455523899967,7.0
+false alarm reduction,malware,0.0003292181069958848,2.0
+false alarm reduction,industrial iot,0.00033823778116015557,2.0
+false alarm reduction,rnn/lstm,0.001564945226917058,9.0
+false alarm reduction,blockchain,0.00018426386585590566,1.0
+false alarm reduction,cnn,0.0016835016835016834,9.0
+false alarm reduction,5g/6g,0.0007838526357044876,4.0
+false alarm reduction,network traffic classification,0.0010462439840970914,5.0
+false alarm reduction,latency/overhead,0.0010462439840970914,5.0
+false alarm reduction,vehicular networks,0.001277139208173691,6.0
+false alarm reduction,smart city/home,0.0008663634394628547,4.0
+false alarm reduction,mitigation/response,0.00023741690408357076,1.0
+false alarm reduction,sdn/nfv,0.0007262164124909223,3.0
+false alarm reduction,deep learning,0.0012597631645250692,5.0
+false alarm reduction,distributed learning,0.0005367686527106817,2.0
+false alarm reduction,energy efficiency,0.0013419216317767043,5.0
+false alarm reduction,random forest,0.001122334455667789,4.0
+false alarm reduction,ics/scada,0.0008417508417508417,3.0
+false alarm reduction,cloud security,0.001122334455667789,4.0
+false alarm reduction,healthcare/iomt,0.0005611672278338945,2.0
+false alarm reduction,botnet,0.0011757789535567313,4.0
+false alarm reduction,unsw-nb15,0.0012662234884457107,4.0
+false alarm reduction,autoencoder,0.000649772579597141,2.0
+false alarm reduction,collaborative ids,0.0016244314489928524,5.0
+false alarm reduction,attack classification,0.000667334000667334,2.0
+false alarm reduction,ensemble learning,0.001668335001668335,5.0
+false alarm reduction,nsl-kdd,0.0014964459408903852,4.0
+false alarm reduction,network traffic analysis,0.0011574074074074073,3.0
+false alarm reduction,cloud computing,0.00038580246913580245,1.0
+false alarm reduction,class imbalance,0.00038580246913580245,1.0
+false alarm reduction,bot-iot,0.00041152263374485596,1.0
+false alarm reduction,boosting,0.0008818342151675485,2.0
+false alarm reduction,reinforcement learning,0.001763668430335097,4.0
+false alarm reduction,zero-day,0.0023741690408357074,5.0
+false alarm reduction,svm,0.0004748338081671415,1.0
+false alarm reduction,metaheuristics,0.0014814814814814814,3.0
+false alarm reduction,edge ai,0.0004938271604938272,1.0
+false alarm reduction,online learning/concept drift,0.00051440329218107,1.0
+real-time detection,malware,0.0011965811965811966,7.0
+real-time detection,industrial iot,0.0005268703898840885,3.0
+real-time detection,rnn/lstm,0.0018057060310581437,10.0
+real-time detection,blockchain,0.0007654037504783774,4.0
+real-time detection,cnn,0.0019425019425019425,10.0
+real-time detection,5g/6g,0.0006105006105006105,3.0
+real-time detection,network traffic classification,0.0010864841373315949,5.0
+real-time detection,latency/overhead,0.000434593654932638,2.0
+real-time detection,vehicular networks,0.0008841732979664014,4.0
+real-time detection,smart city/home,0.000449842555105713,2.0
+real-time detection,mitigation/response,0.0002465483234714004,1.0
+real-time detection,sdn/nfv,0.0007541478129713424,3.0
+real-time detection,deep learning,0.0018315018315018315,7.0
+real-time detection,distributed learning,0.0002787068004459309,1.0
+real-time detection,energy efficiency,0.0005574136008918618,2.0
+real-time detection,random forest,0.0011655011655011655,4.0
+real-time detection,ics/scada,0.0017482517482517483,6.0
+real-time detection,cloud security,0.0005827505827505828,2.0
+real-time detection,healthcare/iomt,0.0011655011655011655,4.0
+real-time detection,botnet,0.0009157509157509158,3.0
+real-time detection,authentication/access control,0.0003205128205128205,1.0
+real-time detection,unsw-nb15,0.0009861932938856016,3.0
+real-time detection,autoencoder,0.0016869095816464238,5.0
+real-time detection,collaborative ids,0.00033738191632928474,1.0
+real-time detection,ensemble learning,0.002079002079002079,6.0
+real-time detection,nsl-kdd,0.000777000777000777,2.0
+real-time detection,network traffic analysis,0.002403846153846154,6.0
+real-time detection,cloud computing,0.0008012820512820513,2.0
+real-time detection,class imbalance,0.00040064102564102563,1.0
+real-time detection,cloud-edge collaboration,0.0008012820512820513,2.0
+real-time detection,bot-iot,0.0008547008547008547,2.0
+real-time detection,boosting,0.0013736263736263737,3.0
+real-time detection,reinforcement learning,0.0013736263736263737,3.0
+real-time detection,smart grid,0.001899335232668566,4.0
+real-time detection,adversarial/poisoning,0.0004930966469428008,1.0
+real-time detection,zero-day,0.0009861932938856016,2.0
+real-time detection,svm,0.0009861932938856016,2.0
+real-time detection,metaheuristics,0.0010256410256410256,2.0
+real-time detection,edge ai,0.0015384615384615385,3.0
+real-time detection,online learning/concept drift,0.0010683760683760685,2.0
+real-time detection,explainable ai,0.0005574136008918618,1.0
+malware,industrial iot,0.0018264840182648401,10.0
+malware,rnn/lstm,0.0009389671361502347,5.0
+malware,blockchain,0.0011940298507462687,6.0
+malware,cnn,0.0018181818181818182,9.0
+malware,5g/6g,0.0016931216931216932,8.0
+malware,network traffic classification,0.0004519774011299435,2.0
+malware,latency/overhead,0.0004519774011299435,2.0
+malware,vehicular networks,0.0004597701149425287,2.0
+malware,smart city/home,0.00046783625730994154,2.0
+malware,mitigation/response,0.0002564102564102564,1.0
+malware,sdn/nfv,0.00026143790849673205,1.0
+malware,deep learning,0.0008163265306122449,3.0
+malware,distributed learning,0.0008695652173913044,3.0
+malware,energy efficiency,0.0008695652173913044,3.0
+malware,random forest,0.0006060606060606061,2.0
+malware,ics/scada,0.0006060606060606061,2.0
+malware,cloud security,0.0009090909090909091,3.0
+malware,healthcare/iomt,0.00030303030303030303,1.0
+malware,botnet,0.0009523809523809524,3.0
+malware,authentication/access control,0.0006666666666666666,2.0
+malware,unsw-nb15,0.0003418803418803419,1.0
+malware,autoencoder,0.0007017543859649122,2.0
+malware,collaborative ids,0.0003508771929824561,1.0
+malware,ensemble learning,0.00036036036036036037,1.0
+malware,network traffic analysis,0.0016666666666666668,4.0
+malware,cloud computing,0.00125,3.0
+malware,class imbalance,0.0020833333333333333,5.0
+malware,cloud-edge collaboration,0.0020833333333333333,5.0
+malware,bot-iot,0.00044444444444444447,1.0
+malware,boosting,0.0004761904761904762,1.0
+malware,smart grid,0.0004938271604938272,1.0
+malware,adversarial/poisoning,0.0020512820512820513,4.0
+malware,zero-day,0.0010256410256410256,2.0
+malware,svm,0.0020512820512820513,4.0
+malware,metaheuristics,0.0005333333333333334,1.0
+malware,edge ai,0.0016,3.0
+malware,online learning/concept drift,0.0016666666666666668,3.0
+malware,explainable ai,0.0017391304347826088,3.0
+industrial iot,rnn/lstm,0.0013505691684352692,7.0
+industrial iot,blockchain,0.0022490288284604375,11.0
+industrial iot,cnn,0.0016604400166044002,8.0
+industrial iot,5g/6g,0.0008697542944118286,4.0
+industrial iot,network traffic classification,0.0013930810308799629,6.0
+industrial iot,latency/overhead,0.0009287206872533086,4.0
+industrial iot,vehicular networks,0.0004723665564478035,2.0
+industrial iot,smart city/home,0.0009613073780341264,4.0
+industrial iot,mitigation/response,0.0005268703898840885,2.0
+industrial iot,deep learning,0.0016773832820799553,6.0
+industrial iot,distributed learning,0.0014889815366289458,5.0
+industrial iot,energy efficiency,0.0008933889219773674,3.0
+industrial iot,random forest,0.001556662515566625,5.0
+industrial iot,ics/scada,0.0024906600249066002,8.0
+industrial iot,cloud security,0.0006226650062266501,2.0
+industrial iot,healthcare/iomt,0.00031133250311332503,1.0
+industrial iot,botnet,0.00228310502283105,7.0
+industrial iot,authentication/access control,0.0006849315068493151,2.0
+industrial iot,unsw-nb15,0.0007024938531787847,2.0
+industrial iot,autoencoder,0.0025234318673395817,7.0
+industrial iot,collaborative ids,0.0007209805335255948,2.0
+industrial iot,attack classification,0.0011106997408367272,3.0
+industrial iot,ensemble learning,0.0007404664938911515,2.0
+industrial iot,nsl-kdd,0.0008302200083022001,2.0
+industrial iot,network traffic analysis,0.0021404109589041095,5.0
+industrial iot,cloud computing,0.0004280821917808219,1.0
+industrial iot,class imbalance,0.0021404109589041095,5.0
+industrial iot,cloud-edge collaboration,0.0021404109589041095,5.0
+industrial iot,bot-iot,0.0009132420091324201,2.0
+industrial iot,boosting,0.0009784735812133072,2.0
+industrial iot,reinforcement learning,0.0004892367906066536,1.0
+industrial iot,smart grid,0.0005073566717402334,1.0
+industrial iot,adversarial/poisoning,0.0005268703898840885,1.0
+industrial iot,svm,0.001053740779768177,2.0
+industrial iot,metaheuristics,0.000547945205479452,1.0
+industrial iot,edge ai,0.001095890410958904,2.0
+rnn/lstm,blockchain,0.0010510826150935463,5.0
+rnn/lstm,cnn,0.002774221084080239,13.0
+rnn/lstm,5g/6g,0.0006706908115358819,3.0
+rnn/lstm,network traffic classification,0.0016710432084029601,7.0
+rnn/lstm,latency/overhead,0.00023872045834328001,1.0
+rnn/lstm,vehicular networks,0.0009713453132588635,4.0
+rnn/lstm,smart city/home,0.0004941932295527551,2.0
+rnn/lstm,mitigation/response,0.0005417118093174431,2.0
+rnn/lstm,sdn/nfv,0.00027616680475006904,1.0
+rnn/lstm,deep learning,0.0014371945961483186,5.0
+rnn/lstm,distributed learning,0.000612369871402327,2.0
+rnn/lstm,energy efficiency,0.0003061849357011635,1.0
+rnn/lstm,random forest,0.0009603072983354673,3.0
+rnn/lstm,ics/scada,0.0006402048655569782,2.0
+rnn/lstm,cloud security,0.0003201024327784891,1.0
+rnn/lstm,healthcare/iomt,0.0012804097311139564,4.0
+rnn/lstm,botnet,0.00033534540576794097,1.0
+rnn/lstm,authentication/access control,0.00035211267605633805,1.0
+rnn/lstm,unsw-nb15,0.0018057060310581437,5.0
+rnn/lstm,autoencoder,0.0037064492216456633,10.0
+rnn/lstm,collaborative ids,0.00037064492216456633,1.0
+rnn/lstm,attack classification,0.00038066235249333843,1.0
+rnn/lstm,nsl-kdd,0.002134016218523261,5.0
+rnn/lstm,network traffic analysis,0.00044014084507042255,1.0
+rnn/lstm,cloud computing,0.00044014084507042255,1.0
+rnn/lstm,class imbalance,0.00044014084507042255,1.0
+rnn/lstm,bot-iot,0.002347417840375587,5.0
+rnn/lstm,boosting,0.0005030181086519115,1.0
+rnn/lstm,reinforcement learning,0.001006036217303823,2.0
+rnn/lstm,smart grid,0.001564945226917058,3.0
+rnn/lstm,adversarial/poisoning,0.0010834236186348862,2.0
+rnn/lstm,zero-day,0.0016251354279523294,3.0
+rnn/lstm,svm,0.0021668472372697724,4.0
+rnn/lstm,metaheuristics,0.0005633802816901409,1.0
+rnn/lstm,edge ai,0.0005633802816901409,1.0
+rnn/lstm,explainable ai,0.003061849357011635,5.0
+blockchain,cnn,0.0011307100859339666,5.0
+blockchain,5g/6g,0.0014214641080312722,6.0
+blockchain,latency/overhead,0.0015178345560333923,6.0
+blockchain,vehicular networks,0.0033453422542460112,13.0
+blockchain,smart city/home,0.002094789211835559,8.0
+blockchain,mitigation/response,0.000574052812858783,2.0
+blockchain,sdn/nfv,0.0014632718759145448,5.0
+blockchain,deep learning,0.0012183978068839476,4.0
+blockchain,distributed learning,0.0016223231667748216,5.0
+blockchain,energy efficiency,0.000973393900064893,3.0
+blockchain,ics/scada,0.0016960651289009499,5.0
+blockchain,cloud security,0.00033921302578018993,1.0
+blockchain,healthcare/iomt,0.0037313432835820895,11.0
+blockchain,botnet,0.0007107320540156361,2.0
+blockchain,authentication/access control,0.0026119402985074628,7.0
+blockchain,autoencoder,0.0007855459544383347,2.0
+blockchain,collaborative ids,0.0015710919088766694,4.0
+blockchain,attack classification,0.0012101653892698668,3.0
+blockchain,ensemble learning,0.0004033884630899556,1.0
+blockchain,network traffic analysis,0.0009328358208955224,2.0
+blockchain,cloud computing,0.0018656716417910447,4.0
+blockchain,cloud-edge collaboration,0.0013992537313432835,3.0
+blockchain,bot-iot,0.0014925373134328358,3.0
+blockchain,boosting,0.0005330490405117271,1.0
+blockchain,smart grid,0.002763957987838585,5.0
+blockchain,adversarial/poisoning,0.001148105625717566,2.0
+blockchain,zero-day,0.000574052812858783,1.0
+blockchain,edge ai,0.0011940298507462687,2.0
+blockchain,explainable ai,0.0006489292667099286,1.0
+cnn,5g/6g,0.0007215007215007215,3.0
+cnn,network traffic classification,0.0012840267077555213,5.0
+cnn,latency/overhead,0.0005136106831022085,2.0
+cnn,vehicular networks,0.0013061650992685476,5.0
+cnn,smart city/home,0.001063264221158958,4.0
+cnn,mitigation/response,0.0002913752913752914,1.0
+cnn,sdn/nfv,0.00029708853238265005,1.0
+cnn,deep learning,0.0012368583797155227,4.0
+cnn,distributed learning,0.0006587615283267457,2.0
+cnn,energy efficiency,0.0006587615283267457,2.0
+cnn,random forest,0.0010330578512396695,3.0
+cnn,ics/scada,0.0003443526170798898,1.0
+cnn,cloud security,0.0006887052341597796,2.0
+cnn,healthcare/iomt,0.0010330578512396695,3.0
+cnn,botnet,0.0010822510822510823,3.0
+cnn,authentication/access control,0.0007575757575757576,2.0
+cnn,unsw-nb15,0.002331002331002331,6.0
+cnn,autoencoder,0.0007974481658692185,2.0
+cnn,attack classification,0.001638001638001638,4.0
+cnn,ensemble learning,0.0012285012285012285,3.0
+cnn,nsl-kdd,0.0027548209366391185,6.0
+cnn,network traffic analysis,0.0014204545454545455,3.0
+cnn,class imbalance,0.0014204545454545455,3.0
+cnn,cloud-edge collaboration,0.0014204545454545455,3.0
+cnn,bot-iot,0.0015151515151515152,3.0
+cnn,boosting,0.0016233766233766235,3.0
+cnn,reinforcement learning,0.0005411255411255411,1.0
+cnn,adversarial/poisoning,0.0011655011655011655,2.0
+cnn,zero-day,0.0011655011655011655,2.0
+cnn,edge ai,0.0012121212121212121,2.0
+cnn,online learning/concept drift,0.0012626262626262627,2.0
+cnn,explainable ai,0.002635046113306983,4.0
+5g/6g,latency/overhead,0.0010761366693570083,4.0
+5g/6g,vehicular networks,0.0016420361247947454,6.0
+5g/6g,smart city/home,0.001392369813422445,5.0
+5g/6g,mitigation/response,0.0030525030525030525,10.0
+5g/6g,sdn/nfv,0.0018674136321195146,6.0
+5g/6g,deep learning,0.0012957563977972141,4.0
+5g/6g,distributed learning,0.0003450655624568668,1.0
+5g/6g,energy efficiency,0.0006901311249137336,2.0
+5g/6g,random forest,0.0007215007215007215,2.0
+5g/6g,ics/scada,0.001443001443001443,4.0
+5g/6g,healthcare/iomt,0.00036075036075036075,1.0
+5g/6g,botnet,0.0003779289493575208,1.0
+5g/6g,authentication/access control,0.0015873015873015873,4.0
+5g/6g,unsw-nb15,0.000407000407000407,1.0
+5g/6g,autoencoder,0.0004177109440267335,1.0
+5g/6g,collaborative ids,0.0012531328320802004,3.0
+5g/6g,attack classification,0.000858000858000858,2.0
+5g/6g,network traffic analysis,0.000496031746031746,1.0
+5g/6g,class imbalance,0.000992063492063492,2.0
+5g/6g,cloud-edge collaboration,0.000992063492063492,2.0
+5g/6g,reinforcement learning,0.0011337868480725624,2.0
+5g/6g,adversarial/poisoning,0.001221001221001221,2.0
+5g/6g,zero-day,0.0006105006105006105,1.0
+5g/6g,edge ai,0.0025396825396825397,4.0
+5g/6g,online learning/concept drift,0.001984126984126984,3.0
+5g/6g,explainable ai,0.0013802622498274672,2.0
+network traffic classification,latency/overhead,0.0002872737719046251,1.0
+network traffic classification,smart city/home,0.0008920606601248885,3.0
+network traffic classification,sdn/nfv,0.0009970089730807576,3.0
+network traffic classification,distributed learning,0.0014738393515106854,4.0
+network traffic classification,random forest,0.0015408320493066256,4.0
+network traffic classification,ics/scada,0.0007704160246533128,2.0
+network traffic classification,botnet,0.0020177562550443904,5.0
+network traffic classification,unsw-nb15,0.003042155584528466,7.0
+network traffic classification,autoencoder,0.001784121320249777,4.0
+network traffic classification,collaborative ids,0.0008920606601248885,2.0
+network traffic classification,attack classification,0.0004580852038479157,1.0
+network traffic classification,ensemble learning,0.002748511223087494,6.0
+network traffic classification,nsl-kdd,0.002054442732408834,4.0
+network traffic classification,class imbalance,0.0015889830508474577,3.0
+network traffic classification,cloud-edge collaboration,0.0005296610169491525,1.0
+network traffic classification,bot-iot,0.0022598870056497176,4.0
+network traffic classification,boosting,0.0012106537530266344,2.0
+network traffic classification,reinforcement learning,0.0012106537530266344,2.0
+network traffic classification,smart grid,0.0006277463904582549,1.0
+network traffic classification,zero-day,0.000651890482398957,1.0
+network traffic classification,svm,0.000651890482398957,1.0
+network traffic classification,metaheuristics,0.0006779661016949153,1.0
+network traffic classification,online learning/concept drift,0.00211864406779661,3.0
+network traffic classification,explainable ai,0.0007369196757553427,1.0
+latency/overhead,vehicular networks,0.0011689070718877848,4.0
+latency/overhead,smart city/home,0.0005947071067499256,2.0
+latency/overhead,mitigation/response,0.000651890482398957,2.0
+latency/overhead,sdn/nfv,0.001661681621801263,5.0
+latency/overhead,deep learning,0.0006918021445866483,2.0
+latency/overhead,distributed learning,0.002210759027266028,6.0
+latency/overhead,energy efficiency,0.003316138540899042,9.0
+latency/overhead,ics/scada,0.0015408320493066256,4.0
+latency/overhead,cloud security,0.0007704160246533128,2.0
+latency/overhead,healthcare/iomt,0.001926040061633282,5.0
+latency/overhead,botnet,0.0004035512510088781,1.0
+latency/overhead,authentication/access control,0.001271186440677966,3.0
+latency/overhead,collaborative ids,0.0022301516503122213,5.0
+latency/overhead,attack classification,0.0004580852038479157,1.0
+latency/overhead,ensemble learning,0.0004580852038479157,1.0
+latency/overhead,cloud computing,0.0015889830508474577,3.0
+latency/overhead,class imbalance,0.0005296610169491525,1.0
+latency/overhead,cloud-edge collaboration,0.001059322033898305,2.0
+latency/overhead,bot-iot,0.0011299435028248588,2.0
+latency/overhead,reinforcement learning,0.0012106537530266344,2.0
+latency/overhead,adversarial/poisoning,0.000651890482398957,1.0
+latency/overhead,zero-day,0.000651890482398957,1.0
+latency/overhead,metaheuristics,0.0006779661016949153,1.0
+latency/overhead,edge ai,0.0006779661016949153,1.0
+vehicular networks,smart city/home,0.0018148820326678765,6.0
+vehicular networks,mitigation/response,0.001326259946949602,4.0
+vehicular networks,sdn/nfv,0.0003380662609871535,1.0
+vehicular networks,deep learning,0.0003518648838845883,1.0
+vehicular networks,distributed learning,0.0014992503748125937,4.0
+vehicular networks,energy efficiency,0.0003748125937031484,1.0
+vehicular networks,random forest,0.0007836990595611285,2.0
+vehicular networks,ics/scada,0.0007836990595611285,2.0
+vehicular networks,healthcare/iomt,0.0007836990595611285,2.0
+vehicular networks,authentication/access control,0.0008620689655172414,2.0
+vehicular networks,autoencoder,0.00045372050816696913,1.0
+vehicular networks,collaborative ids,0.00045372050816696913,1.0
+vehicular networks,attack classification,0.00046598322460391424,1.0
+vehicular networks,ensemble learning,0.0009319664492078285,2.0
+vehicular networks,nsl-kdd,0.0010449320794148381,2.0
+vehicular networks,network traffic analysis,0.0005387931034482759,1.0
+vehicular networks,cloud computing,0.0010775862068965517,2.0
+vehicular networks,class imbalance,0.0005387931034482759,1.0
+vehicular networks,cloud-edge collaboration,0.0016163793103448276,3.0
+vehicular networks,bot-iot,0.0011494252873563218,2.0
+vehicular networks,reinforcement learning,0.0018472906403940886,3.0
+vehicular networks,smart grid,0.0006385696040868455,1.0
+vehicular networks,adversarial/poisoning,0.000663129973474801,1.0
+vehicular networks,zero-day,0.000663129973474801,1.0
+vehicular networks,metaheuristics,0.000689655172413793,1.0
+vehicular networks,edge ai,0.000689655172413793,1.0
+vehicular networks,online learning/concept drift,0.0007183908045977011,1.0
+smart city/home,mitigation/response,0.0006747638326585695,2.0
+smart city/home,sdn/nfv,0.0017199862401100791,5.0
+smart city/home,deep learning,0.0007160759040458289,2.0
+smart city/home,distributed learning,0.00038138825324180017,1.0
+smart city/home,energy efficiency,0.0007627765064836003,2.0
+smart city/home,random forest,0.001594896331738437,4.0
+smart city/home,ics/scada,0.00039872408293460925,1.0
+smart city/home,cloud security,0.0011961722488038277,3.0
+smart city/home,healthcare/iomt,0.0023923444976076554,6.0
+smart city/home,botnet,0.0012531328320802004,3.0
+smart city/home,authentication/access control,0.0021929824561403508,5.0
+smart city/home,unsw-nb15,0.001799370220422852,4.0
+smart city/home,collaborative ids,0.0009233610341643582,2.0
+smart city/home,attack classification,0.000948316737790422,2.0
+smart city/home,ensemble learning,0.000474158368895211,1.0
+smart city/home,network traffic analysis,0.0005482456140350877,1.0
+smart city/home,cloud computing,0.0027412280701754384,5.0
+smart city/home,class imbalance,0.0005482456140350877,1.0
+smart city/home,bot-iot,0.0005847953216374269,1.0
+smart city/home,boosting,0.0012531328320802004,2.0
+smart city/home,reinforcement learning,0.0006265664160401002,1.0
+smart city/home,smart grid,0.002599090318388564,4.0
+smart city/home,zero-day,0.0020242914979757085,3.0
+smart city/home,svm,0.001349527665317139,2.0
+smart city/home,metaheuristics,0.0007017543859649122,1.0
+smart city/home,edge ai,0.002105263157894737,3.0
+smart city/home,explainable ai,0.0007627765064836003,1.0
+mitigation/response,sdn/nfv,0.003393665158371041,9.0
+mitigation/response,deep learning,0.0003924646781789639,1.0
+mitigation/response,energy efficiency,0.0004180602006688963,1.0
+mitigation/response,random forest,0.00043706293706293706,1.0
+mitigation/response,ics/scada,0.0008741258741258741,2.0
+mitigation/response,cloud security,0.0017482517482517483,4.0
+mitigation/response,healthcare/iomt,0.00043706293706293706,1.0
+mitigation/response,botnet,0.0013736263736263737,3.0
+mitigation/response,authentication/access control,0.0019230769230769232,4.0
+mitigation/response,autoencoder,0.0010121457489878543,2.0
+mitigation/response,collaborative ids,0.0005060728744939271,1.0
+mitigation/response,attack classification,0.0005197505197505198,1.0
+mitigation/response,nsl-kdd,0.0005827505827505828,1.0
+mitigation/response,network traffic analysis,0.0006009615384615385,1.0
+mitigation/response,cloud computing,0.0006009615384615385,1.0
+mitigation/response,class imbalance,0.0006009615384615385,1.0
+mitigation/response,cloud-edge collaboration,0.0006009615384615385,1.0
+mitigation/response,boosting,0.0006868131868131869,1.0
+mitigation/response,reinforcement learning,0.0013736263736263737,2.0
+mitigation/response,adversarial/poisoning,0.0014792899408284023,2.0
+mitigation/response,zero-day,0.0022189349112426036,3.0
+mitigation/response,svm,0.0007396449704142012,1.0
+mitigation/response,edge ai,0.0007692307692307692,1.0
+mitigation/response,online learning/concept drift,0.0008012820512820513,1.0
+mitigation/response,explainable ai,0.0016722408026755853,2.0
+sdn/nfv,energy efficiency,0.0008525149190110827,2.0
+sdn/nfv,random forest,0.00089126559714795,2.0
+sdn/nfv,cloud security,0.000445632798573975,1.0
+sdn/nfv,healthcare/iomt,0.000445632798573975,1.0
+sdn/nfv,botnet,0.0014005602240896359,3.0
+sdn/nfv,authentication/access control,0.00196078431372549,4.0
+sdn/nfv,unsw-nb15,0.001005530417295123,2.0
+sdn/nfv,autoencoder,0.0005159958720330237,1.0
+sdn/nfv,collaborative ids,0.0010319917440660474,2.0
+sdn/nfv,attack classification,0.0005299417064122947,1.0
+sdn/nfv,ensemble learning,0.001589825119236884,3.0
+sdn/nfv,cloud computing,0.0006127450980392157,1.0
+sdn/nfv,class imbalance,0.0006127450980392157,1.0
+sdn/nfv,cloud-edge collaboration,0.0006127450980392157,1.0
+sdn/nfv,bot-iot,0.00130718954248366,2.0
+sdn/nfv,boosting,0.0007002801120448179,1.0
+sdn/nfv,reinforcement learning,0.0007002801120448179,1.0
+sdn/nfv,adversarial/poisoning,0.0007541478129713424,1.0
+deep learning,distributed learning,0.001774622892635315,4.0
+deep learning,energy efficiency,0.0013309671694764862,3.0
+deep learning,random forest,0.00046382189239332097,1.0
+deep learning,ics/scada,0.0027829313543599257,6.0
+deep learning,cloud security,0.00046382189239332097,1.0
+deep learning,healthcare/iomt,0.0009276437847866419,2.0
+deep learning,authentication/access control,0.0005102040816326531,1.0
+deep learning,unsw-nb15,0.0010465724751439038,2.0
+deep learning,autoencoder,0.0005370569280343716,1.0
+deep learning,attack classification,0.0011031439602868175,2.0
+deep learning,network traffic analysis,0.0012755102040816326,2.0
+deep learning,cloud computing,0.001913265306122449,3.0
+deep learning,class imbalance,0.0006377551020408163,1.0
+deep learning,cloud-edge collaboration,0.001913265306122449,3.0
+deep learning,bot-iot,0.0006802721088435374,1.0
+deep learning,boosting,0.0007288629737609329,1.0
+deep learning,smart grid,0.0015117157974300832,2.0
+deep learning,zero-day,0.002354788069073783,3.0
+deep learning,svm,0.0007849293563579278,1.0
+deep learning,metaheuristics,0.0008163265306122449,1.0
+distributed learning,energy efficiency,0.0004725897920604915,1.0
+distributed learning,random forest,0.0004940711462450593,1.0
+distributed learning,botnet,0.0005175983436853002,1.0
+distributed learning,authentication/access control,0.0005434782608695652,1.0
+distributed learning,unsw-nb15,0.0011148272017837235,2.0
+distributed learning,autoencoder,0.0017162471395881006,3.0
+distributed learning,attack classification,0.0017626321974148062,3.0
+distributed learning,ensemble learning,0.0011750881316098707,2.0
+distributed learning,nsl-kdd,0.0013175230566534915,2.0
+distributed learning,network traffic analysis,0.001358695652173913,2.0
+distributed learning,bot-iot,0.002173913043478261,3.0
+distributed learning,reinforcement learning,0.0015527950310559005,2.0
+distributed learning,smart grid,0.0008051529790660225,1.0
+distributed learning,zero-day,0.002508361204013378,3.0
+distributed learning,svm,0.0016722408026755853,2.0
+distributed learning,online learning/concept drift,0.0009057971014492754,1.0
+energy efficiency,ics/scada,0.0014822134387351778,3.0
+energy efficiency,healthcare/iomt,0.001976284584980237,4.0
+energy efficiency,botnet,0.0005175983436853002,1.0
+energy efficiency,authentication/access control,0.0010869565217391304,2.0
+energy efficiency,autoencoder,0.0005720823798627002,1.0
+energy efficiency,collaborative ids,0.002860411899313501,5.0
+energy efficiency,nsl-kdd,0.0006587615283267457,1.0
+energy efficiency,network traffic analysis,0.0006793478260869565,1.0
+energy efficiency,cloud computing,0.0020380434782608695,3.0
+energy efficiency,class imbalance,0.0006793478260869565,1.0
+energy efficiency,cloud-edge collaboration,0.0006793478260869565,1.0
+energy efficiency,boosting,0.0007763975155279503,1.0
+energy efficiency,reinforcement learning,0.0007763975155279503,1.0
+energy efficiency,zero-day,0.0008361204013377926,1.0
+energy efficiency,metaheuristics,0.0008695652173913044,1.0
+energy efficiency,edge ai,0.0017391304347826088,2.0
+energy efficiency,online learning/concept drift,0.0009057971014492754,1.0
+random forest,ics/scada,0.0005165289256198347,1.0
+random forest,cloud security,0.0005165289256198347,1.0
+random forest,healthcare/iomt,0.0005165289256198347,1.0
+random forest,botnet,0.0005411255411255411,1.0
+random forest,unsw-nb15,0.0034965034965034965,6.0
+random forest,autoencoder,0.0005980861244019139,1.0
+random forest,collaborative ids,0.0005980861244019139,1.0
+random forest,attack classification,0.0036855036855036856,6.0
+random forest,ensemble learning,0.004914004914004914,8.0
+random forest,nsl-kdd,0.002066115702479339,3.0
+random forest,network traffic analysis,0.002130681818181818,3.0
+random forest,class imbalance,0.002840909090909091,4.0
+random forest,cloud-edge collaboration,0.0007102272727272727,1.0
+random forest,bot-iot,0.0030303030303030303,4.0
+random forest,boosting,0.008116883116883116,10.0
+random forest,reinforcement learning,0.0008116883116883117,1.0
+random forest,smart grid,0.0016835016835016834,2.0
+random forest,adversarial/poisoning,0.0008741258741258741,1.0
+random forest,zero-day,0.0008741258741258741,1.0
+random forest,svm,0.006993006993006993,8.0
+random forest,metaheuristics,0.0009090909090909091,1.0
+ics/scada,cloud security,0.0010330578512396695,2.0
+ics/scada,botnet,0.0005411255411255411,1.0
+ics/scada,authentication/access control,0.0005681818181818182,1.0
+ics/scada,autoencoder,0.0017942583732057417,3.0
+ics/scada,collaborative ids,0.0005980861244019139,1.0
+ics/scada,attack classification,0.0012285012285012285,2.0
+ics/scada,ensemble learning,0.0006142506142506142,1.0
+ics/scada,network traffic analysis,0.0007102272727272727,1.0
+ics/scada,cloud computing,0.002840909090909091,4.0
+ics/scada,class imbalance,0.0007102272727272727,1.0
+ics/scada,cloud-edge collaboration,0.0014204545454545455,2.0
+ics/scada,bot-iot,0.0007575757575757576,1.0
+ics/scada,boosting,0.0008116883116883117,1.0
+ics/scada,smart grid,0.0016835016835016834,2.0
+ics/scada,metaheuristics,0.0009090909090909091,1.0
+ics/scada,online learning/concept drift,0.000946969696969697,1.0
+ics/scada,explainable ai,0.001976284584980237,2.0
+cloud security,healthcare/iomt,0.0030991735537190084,6.0
+cloud security,botnet,0.0005411255411255411,1.0
+cloud security,authentication/access control,0.003977272727272727,7.0
+cloud security,unsw-nb15,0.0005827505827505828,1.0
+cloud security,collaborative ids,0.0011961722488038277,2.0
+cloud security,attack classification,0.0012285012285012285,2.0
+cloud security,nsl-kdd,0.0006887052341597796,1.0
+cloud security,network traffic analysis,0.0007102272727272727,1.0
+cloud security,cloud computing,0.0007102272727272727,1.0
+cloud security,reinforcement learning,0.0008116883116883117,1.0
+cloud security,metaheuristics,0.0009090909090909091,1.0
+cloud security,explainable ai,0.0009881422924901185,1.0
+healthcare/iomt,authentication/access control,0.003409090909090909,6.0
+healthcare/iomt,unsw-nb15,0.0005827505827505828,1.0
+healthcare/iomt,autoencoder,0.0005980861244019139,1.0
+healthcare/iomt,collaborative ids,0.0023923444976076554,4.0
+healthcare/iomt,ensemble learning,0.0018427518427518428,3.0
+healthcare/iomt,nsl-kdd,0.0006887052341597796,1.0
+healthcare/iomt,network traffic analysis,0.0007102272727272727,1.0
+healthcare/iomt,cloud computing,0.0014204545454545455,2.0
+healthcare/iomt,bot-iot,0.0015151515151515152,2.0
+healthcare/iomt,boosting,0.0008116883116883117,1.0
+healthcare/iomt,reinforcement learning,0.0016233766233766235,2.0
+healthcare/iomt,smart grid,0.0016835016835016834,2.0
+healthcare/iomt,adversarial/poisoning,0.0026223776223776225,3.0
+healthcare/iomt,zero-day,0.0008741258741258741,1.0
+healthcare/iomt,online learning/concept drift,0.001893939393939394,2.0
+healthcare/iomt,explainable ai,0.001976284584980237,2.0
+botnet,autoencoder,0.0012531328320802004,2.0
+botnet,collaborative ids,0.0018796992481203006,3.0
+botnet,attack classification,0.0019305019305019305,3.0
+botnet,ensemble learning,0.002574002574002574,4.0
+botnet,nsl-kdd,0.0007215007215007215,1.0
+botnet,network traffic analysis,0.002232142857142857,3.0
+botnet,class imbalance,0.001488095238095238,2.0
+botnet,cloud-edge collaboration,0.000744047619047619,1.0
+botnet,bot-iot,0.0031746031746031746,4.0
+botnet,boosting,0.002551020408163265,3.0
+botnet,reinforcement learning,0.0008503401360544217,1.0
+botnet,adversarial/poisoning,0.0009157509157509158,1.0
+botnet,svm,0.0018315018315018315,2.0
+botnet,metaheuristics,0.0009523809523809524,1.0
+botnet,edge ai,0.0009523809523809524,1.0
+authentication/access control,attack classification,0.0006756756756756757,1.0
+authentication/access control,cloud computing,0.0015625,2.0
+authentication/access control,cloud-edge collaboration,0.003125,4.0
+authentication/access control,edge ai,0.002,2.0
+unsw-nb15,autoencoder,0.001349527665317139,2.0
+unsw-nb15,attack classification,0.001386001386001386,2.0
+unsw-nb15,ensemble learning,0.003465003465003465,5.0
+unsw-nb15,nsl-kdd,0.002331002331002331,3.0
+unsw-nb15,cloud computing,0.0008012820512820513,1.0
+unsw-nb15,class imbalance,0.004006410256410256,5.0
+unsw-nb15,bot-iot,0.003418803418803419,4.0
+unsw-nb15,boosting,0.00641025641025641,7.0
+unsw-nb15,reinforcement learning,0.0018315018315018315,2.0
+unsw-nb15,adversarial/poisoning,0.0009861932938856016,1.0
+unsw-nb15,zero-day,0.0019723865877712033,2.0
+unsw-nb15,edge ai,0.0010256410256410256,1.0
+autoencoder,nsl-kdd,0.003189792663476874,4.0
+autoencoder,cloud computing,0.0008223684210526315,1.0
+autoencoder,class imbalance,0.0008223684210526315,1.0
+autoencoder,bot-iot,0.002631578947368421,3.0
+autoencoder,boosting,0.0009398496240601503,1.0
+autoencoder,adversarial/poisoning,0.0010121457489878543,1.0
+autoencoder,zero-day,0.003036437246963563,3.0
+autoencoder,svm,0.0010121457489878543,1.0
+autoencoder,metaheuristics,0.0010526315789473684,1.0
+autoencoder,edge ai,0.0010526315789473684,1.0
+autoencoder,online learning/concept drift,0.0010964912280701754,1.0
+autoencoder,explainable ai,0.0011441647597254005,1.0
+collaborative ids,attack classification,0.0007112375533428165,1.0
+collaborative ids,ensemble learning,0.0007112375533428165,1.0
+collaborative ids,class imbalance,0.0008223684210526315,1.0
+collaborative ids,boosting,0.0009398496240601503,1.0
+collaborative ids,smart grid,0.001949317738791423,2.0
+collaborative ids,svm,0.0020242914979757085,2.0
+collaborative ids,edge ai,0.002105263157894737,2.0
+attack classification,ensemble learning,0.002191380569758948,3.0
+attack classification,nsl-kdd,0.001638001638001638,2.0
+attack classification,network traffic analysis,0.0016891891891891893,2.0
+attack classification,cloud computing,0.0008445945945945946,1.0
+attack classification,class imbalance,0.0008445945945945946,1.0
+attack classification,cloud-edge collaboration,0.0008445945945945946,1.0
+attack classification,bot-iot,0.0036036036036036037,4.0
+attack classification,boosting,0.0028957528957528956,3.0
+attack classification,svm,0.0010395010395010396,1.0
+attack classification,online learning/concept drift,0.0011261261261261261,1.0
+attack classification,explainable ai,0.0023501762632197414,2.0
+ensemble learning,nsl-kdd,0.001638001638001638,2.0
+ensemble learning,network traffic analysis,0.002533783783783784,3.0
+ensemble learning,class imbalance,0.0016891891891891893,2.0
+ensemble learning,bot-iot,0.002702702702702703,3.0
+ensemble learning,boosting,0.0028957528957528956,3.0
+ensemble learning,smart grid,0.001001001001001001,1.0
+ensemble learning,zero-day,0.0010395010395010396,1.0
+ensemble learning,svm,0.0010395010395010396,1.0
+ensemble learning,metaheuristics,0.001081081081081081,1.0
+ensemble learning,online learning/concept drift,0.0011261261261261261,1.0
+nsl-kdd,network traffic analysis,0.001893939393939394,2.0
+nsl-kdd,bot-iot,0.0030303030303030303,3.0
+nsl-kdd,boosting,0.0010822510822510823,1.0
+nsl-kdd,smart grid,0.001122334455667789,1.0
+nsl-kdd,svm,0.0034965034965034965,3.0
+nsl-kdd,metaheuristics,0.0012121212121212121,1.0
+nsl-kdd,online learning/concept drift,0.0012626262626262627,1.0
+network traffic analysis,cloud-edge collaboration,0.001953125,2.0
+network traffic analysis,bot-iot,0.0010416666666666667,1.0
+network traffic analysis,boosting,0.0011160714285714285,1.0
+network traffic analysis,reinforcement learning,0.0011160714285714285,1.0
+network traffic analysis,adversarial/poisoning,0.001201923076923077,1.0
+network traffic analysis,zero-day,0.001201923076923077,1.0
+network traffic analysis,svm,0.001201923076923077,1.0
+network traffic analysis,online learning/concept drift,0.0013020833333333333,1.0
+cloud computing,cloud-edge collaboration,0.0009765625,1.0
+cloud computing,reinforcement learning,0.0011160714285714285,1.0
+cloud computing,smart grid,0.0023148148148148147,2.0
+cloud computing,adversarial/poisoning,0.001201923076923077,1.0
+cloud computing,zero-day,0.002403846153846154,2.0
+cloud computing,edge ai,0.00125,1.0
+cloud computing,explainable ai,0.001358695652173913,1.0
+class imbalance,bot-iot,0.003125,3.0
+class imbalance,boosting,0.004464285714285714,4.0
+class imbalance,smart grid,0.0011574074074074073,1.0
+class imbalance,adversarial/poisoning,0.001201923076923077,1.0
+class imbalance,zero-day,0.002403846153846154,2.0
+class imbalance,edge ai,0.0025,2.0
+class imbalance,online learning/concept drift,0.0013020833333333333,1.0
+class imbalance,explainable ai,0.002717391304347826,2.0
+cloud-edge collaboration,bot-iot,0.0020833333333333333,2.0
+cloud-edge collaboration,boosting,0.0011160714285714285,1.0
+cloud-edge collaboration,reinforcement learning,0.0011160714285714285,1.0
+cloud-edge collaboration,svm,0.001201923076923077,1.0
+cloud-edge collaboration,metaheuristics,0.00125,1.0
+cloud-edge collaboration,edge ai,0.005,4.0
+cloud-edge collaboration,online learning/concept drift,0.0013020833333333333,1.0
+cloud-edge collaboration,explainable ai,0.001358695652173913,1.0
+bot-iot,boosting,0.0011904761904761906,1.0
+bot-iot,adversarial/poisoning,0.002564102564102564,2.0
+bot-iot,zero-day,0.005128205128205128,4.0
+bot-iot,svm,0.001282051282051282,1.0
+bot-iot,online learning/concept drift,0.001388888888888889,1.0
+boosting,reinforcement learning,0.0012755102040816326,1.0
+boosting,smart grid,0.0013227513227513227,1.0
+boosting,adversarial/poisoning,0.0027472527472527475,2.0
+boosting,zero-day,0.0013736263736263737,1.0
+boosting,svm,0.005494505494505495,4.0
+boosting,online learning/concept drift,0.001488095238095238,1.0
+reinforcement learning,smart grid,0.0013227513227513227,1.0
+reinforcement learning,zero-day,0.0027472527472527475,2.0
+reinforcement learning,metaheuristics,0.0014285714285714286,1.0
+reinforcement learning,edge ai,0.002857142857142857,2.0
+reinforcement learning,online learning/concept drift,0.002976190476190476,2.0
+reinforcement learning,explainable ai,0.003105590062111801,2.0
+smart grid,svm,0.002849002849002849,2.0
+adversarial/poisoning,zero-day,0.004437869822485207,3.0
+adversarial/poisoning,edge ai,0.0015384615384615385,1.0
+adversarial/poisoning,online learning/concept drift,0.0016025641025641025,1.0
+adversarial/poisoning,explainable ai,0.005016722408026756,3.0
+zero-day,online learning/concept drift,0.0016025641025641025,1.0
+zero-day,explainable ai,0.0016722408026755853,1.0
+svm,metaheuristics,0.003076923076923077,2.0
+svm,edge ai,0.0015384615384615385,1.0
+svm,online learning/concept drift,0.0016025641025641025,1.0
+metaheuristics,online learning/concept drift,0.0016666666666666668,1.0
+edge ai,online learning/concept drift,0.0016666666666666668,1.0
+edge ai,explainable ai,0.0017391304347826088,1.0
+online learning/concept drift,explainable ai,0.007246376811594203,4.0

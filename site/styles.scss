@@ -1,0 +1,9 @@
+/*-- scss:defaults --*/
+$primary: #257de0;
+$font-size-root: 16px;
+/*-- scss:rules --*/
+.kpi { display: grid; grid-template-columns: repeat(auto-fit, minmax(115px, 1fr)); gap: .8rem; margin: 1rem 0 1.5rem; }
+.kpi div { border: 1px solid #e3e3e3; border-radius: 6px; padding: .7rem .9rem; }
+.kpi b { display: block; font-size: 1.55rem; line-height: 1.2; color: #191919; }
+.kpi span { font-size: .85rem; color: #666; }
+table { font-size: .9rem; }

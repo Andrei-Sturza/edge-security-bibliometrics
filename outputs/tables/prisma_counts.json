@@ -1,0 +1,16 @@
+{
+  "identified": 1338,
+  "after_R1": 1298,
+  "after_R2": 1273,
+  "after_R3": 1271,
+  "excluded_R1_type_or_venue": 40,
+  "excluded_R2_arxiv_only": 25,
+  "excluded_R3_duplicates": 2,
+  "screened": 1271,
+  "checked_against_abstract": 350,
+  "excluded_EC1_off_topic": 144,
+  "excluded_EC2_not_research": 17,
+  "excluded_EC3_non_english": 3,
+  "included": 1107,
+  "kept_by_venue_rule": 116
+}

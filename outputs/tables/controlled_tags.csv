@@ -1,0 +1,71 @@
+term,freq
+iot,606
+overhead/latency measured,290
+privacy preservation,259
+deep learning,244
+lightweight,239
+mitigation/response,206
+federated learning,179
+collaborative/hierarchical ids,171
+ddos/dos,150
+5g/6g/mec,146
+industrial iot,129
+cnn,113
+healthcare,105
+malware/ransomware,99
+trust,95
+rnn/lstm/gru,95
+smart city/home,94
+vehicular networks,86
+blockchain,84
+feature selection,72
+decision tree/boosting,60
+testbed/prototype,56
+sdn/nfv,55
+ensemble learning,54
+random forest,52
+autoencoder,51
+smart grid,46
+botnet,43
+ics/scada,43
+svm,42
+unsw-nb15,39
+zero-day,37
+virtualization,37
+nsl-kdd,37
+metaheuristics,36
+poisoning/adversarial ml,35
+rule/signature/statistical,34
+host-based telemetry,34
+k-nn,33
+cicids2017/cse-cic-ids2018,32
+reinforcement learning,32
+transformer/attention,31
+explainable ai,30
+model compression,28
+insider/selective forwarding,27
+mitm/spoofing,27
+wsn,27
+agriculture,25
+clustering,24
+bot-iot,24
+ton_iot,23
+raspberry pi/jetson,22
+containers/kubernetes,22
+fuzzy logic,17
+gan,16
+naive bayes,14
+graph neural network,14
+edge-iiotset,14
+transfer learning,13
+kdd cup 99,12
+digital twin,12
+iot-23,12
+uav/drones,12
+extreme learning machine,11
+game theory,11
+false data injection,10
+honeypot/deception,10
+tinyml,9
+isolation forest,8
+programmable data plane,6

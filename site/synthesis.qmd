@@ -1,0 +1,127 @@
+---
+title: "Science mapping"
+subtitle: "The SYNTHESIS menu of bibliometrix: conceptual, intellectual and social structure"
+---
+
+```{python}
+from _common import *
+S = summary()
+```
+
+## Conceptual structure
+
+### Co-occurrence network
+
+![50 most frequent cleaned OpenAlex keywords, association strength, Louvain clusters; edges with fewer than three co-occurrences hidden.](figures/cooccurrence_network.png)
+
+```{python}
+nodes = table("cooccurrence_nodes")
+md(nodes.groupby("cluster").apply(lambda g: pd.Series({
+    "Terms": len(g), "Most frequent": ", ".join(g.sort_values("freq", ascending=False)["item"].head(10))}))
+   .reset_index().assign(cluster=lambda d: "C" + (d.cluster + 1).astype(str)).rename(columns={"cluster": "Cluster"}))
+```
+
+The third cluster is a **network-defence** cluster: *mitigation/response* sits with DDoS, 5G/6G, SDN/NFV,
+reinforcement learning and adversarial attacks. When papers respond to attacks, they mostly do it at the network
+level (SDN rules, 5G functions), not at the level of hosts or containers.
+
+### Thematic map
+
+![Strategic diagram: relevance (centrality rank) against development (density rank); bubble area = keyword occurrences.](figures/thematic_map.png){width=75%}
+
+```{python}
+th = table("thematic_map_themes")
+md(th[["label", "quadrant", "n_words", "freq", "words"]].rename(columns={
+   "label": "Theme", "quadrant": "Quadrant", "n_words": "Terms", "freq": "Occurrences", "words": "Main terms"}))
+```
+
+The terms that describe my platform, **Raspberry Pi**, **host-based intrusion detection**, **edge gateway** and
+**collaborative IDS**, form their own theme, labelled *SDN/NFV*. It is well defined but peripheral (*niche*). Containers appear only as
+*microservices* inside the 5G/6G motor theme, and *mitigation/response* belongs to the emerging-or-declining
+deep-learning theme.
+
+### Thematic evolution
+
+![Themes per period (2015–2019, 2020–2022, 2023–2024) and the retained links between them (weighted inclusion).](figures/thematic_evolution.png)
+
+```{python}
+L = table("thematic_evolution_links")
+L = L[L.retained].sort_values("weighted_inclusion", ascending=False).head(15)
+md(L[["from_period", "from", "to", "weighted_inclusion", "shared_words"]].rename(columns={
+   "from_period": "From period", "from": "Theme", "to": "Becomes", "weighted_inclusion": "Weighted inclusion",
+   "shared_words": "Shared words"}))
+```
+
+IoT, privacy preservation, lightweight models and real-time detection persist across all three periods. The
+*collaborative IDS* theme closest to my project exists until 2022. In 2023–2024 its words (collaborative IDS,
+Raspberry Pi, host-based detection) move into *lightweight models*, next to TinyML and model compression.
+
+### Factorial analysis (MCA)
+
+![Multiple correspondence analysis of the 53 controlled-dictionary tags used by at least 20 papers.](figures/factorial_map.png)
+
+```{python}
+fa = S["factorial"]
+```
+
+Dimension 1 (`{python} fa["explained_%"][0]`% of inertia) separates benchmark-style papers (classical learners
+and public datasets) from architecture papers (containers/Kubernetes, trust, blockchain, virtualisation).
+Dimension 2 (`{python} fa["explained_%"][1]`%) separates recent learning paradigms (federated learning,
+transformers, explainable AI) from classical machine learning. Ward clustering gives `{python} fa["k"]` clusters
+(silhouette `{python} fa["silhouette"]`).
+
+## Intellectual structure
+
+### Co-citation network
+
+![Co-citation network of the 50 most co-cited works; labels are first author and year (OpenAlex).](figures/cocitation_network.png)
+
+```{python}
+cc = table("cocitation_nodes")
+md(cc.groupby("cluster").apply(lambda g: pd.Series({
+    "Works": len(g), "Median year": int(g.year.median()),
+    "Most co-cited": "; ".join(g.sort_values("freq", ascending=False).label.head(6))}))
+   .reset_index().assign(cluster=lambda d: "C" + (d.cluster + 1).astype(str)).rename(columns={"cluster": "Cluster"}))
+```
+
+Three traditions: **benchmark datasets and federated learning** (UNSW-NB15, NSL-KDD, CICIDS2017, BoT-IoT,
+FedAvg), the **edge and fog security foundations** with the first fog IDS designs, and the **IoT intrusion detection
+surveys**.
+
+### Historiograph
+
+![Direct citations among the 30 most locally cited papers (local citations in brackets).](figures/historiograph.png)
+
+The backbone of the corpus is a compact 2016–2020 literature on intrusion detection at fog nodes, with
+Khater et al. (2019) as its most cited hub.
+
+### Research fronts: coupling map
+
+![Clusters of bibliographically coupled documents (300 most cited), by centrality and normalised impact.](figures/coupling_map.png){width=70%}
+
+```{python}
+cp = table("coupling_clusters")
+md(cp.assign(cluster=lambda d: "C" + (d.cluster + 1).astype(str))[["cluster", "docs", "label", "centrality", "impact", "top_docs"]]
+   .rename(columns={"cluster": "Cluster", "docs": "Docs", "label": "Distinctive keywords", "centrality": "Centrality",
+                    "impact": "Impact (NGCS)", "top_docs": "Most impactful documents"}))
+```
+
+## Social structure
+
+![Country collaboration network (30 countries with at least three papers, Louvain clusters).](figures/collaboration_countries.png){width=70%}
+
+```{python}
+md(table("country_pairs").head(10))
+```
+
+```{python}
+nodes = table("collab_authors_nodes")
+md(nodes.groupby("cluster").apply(lambda g: pd.Series({
+    "Members": len(g), "Authors (papers)": ", ".join(f"{r['item']} ({int(r['freq'])})" for _, r in
+                                                     g.sort_values("freq", ascending=False).head(5).iterrows())}))
+   .reset_index().assign(cluster=lambda d: "G" + (d.cluster + 1).astype(str)).rename(columns={"cluster": "Group"}).head(10))
+```
+
+Collaboration is fragmented into small groups, most of them national. 28.6% of the papers are international, but
+the US share is only 12%, while smaller producers (UK, Australia, Canada, Malaysia) collaborate more and are
+cited more per paper.

@@ -1,0 +1,18 @@
+\documentclass[border=2pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=8.6cm,height=4.6cm, xmin=1989.5, xmax=2024.5, ymin=-1100, ymax=5000,
+  x tick label style={/pgf/number format/1000 sep=}, xtick={1990,1995,...,2020,2024},
+  ylabel={Citations to cited works}, ymajorgrids,
+  legend style={draw=none,fill=none,font=\scriptsize,at={(0.02,0.98)},anchor=north west}, legend cell align=left]
+\addplot[ybar, bar width=4pt, fill=c1!55, draw=none, area legend] table[x=year,y=citations]{\datadir/rpys.dat};
+\addlegendentry{Citations by publication year of the cited work}
+\addplot[c2, thick, mark=*, mark size=1.1pt] table[x=year,y=diff_median5]{\datadir/rpys.dat};
+\addlegendentry{Deviation from the 5-year median}
+\node[font=\scriptsize, anchor=south] at (axis cs:2009,520) {2009};
+\node[font=\scriptsize, anchor=south] at (axis cs:2002,300) {2002};
+\node[font=\scriptsize, anchor=south] at (axis cs:1997,180) {1997};
+\end{axis}
+\end{tikzpicture}
+\end{document}

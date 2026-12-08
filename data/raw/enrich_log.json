@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-08T11:41:10Z",
+  "corpus": 1107,
+  "with_doi": 1085,
+  "matched": 1096,
+  "matched_by_doi": 1072,
+  "matched_by_title": 24,
+  "distinct_cited_works": 21443,
+  "cited_ge_2": 21443,
+  "resolved_refs": 21254
+}

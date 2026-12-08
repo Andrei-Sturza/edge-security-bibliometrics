@@ -1,0 +1,610 @@
+SO,Freq,Rank,cumFreq,Zone
+IEEE Access,46,1,46,Zone 1
+IEEE Internet of Things Journal,34,2,80,Zone 1
+Sensors,18,3,98,Zone 1
+IEEE GLOBECOM (incl. workshops),16,4,114,Zone 1
+IEEE ICC (incl. workshops),16,5,130,Zone 1
+Electronics,13,6,143,Zone 1
+IEEE Transactions on Industrial Informatics,12,7,155,Zone 1
+Transactions on Emerging Telecommunications Technologies,10,8,165,Zone 1
+Security and Communication Networks,10,9,175,Zone 1
+IEEE Transactions on Intelligent Transportation Systems,9,10,184,Zone 1
+Applied Sciences,9,11,193,Zone 1
+Cluster Computing,8,12,201,Zone 1
+"Computers, Materials & Continua",8,13,209,Zone 1
+IEEE Network,8,14,217,Zone 1
+Concurrency and Computation: Practice and Experience,8,15,225,Zone 1
+Wireless Communications and Mobile Computing,8,16,233,Zone 1
+International Journal of Advanced Computer Science and Applications,7,17,240,Zone 1
+IEEE Consumer Electronics Magazine,6,18,246,Zone 1
+IEEE International Joint Conference on Neural Network,6,19,252,Zone 1
+IEEE Transactions on Network Science and Engineering,6,20,258,Zone 1
+IEEE Transactions on Network and Service Management,6,21,264,Zone 1
+IEEE INFOCOM (incl. workshops),5,22,269,Zone 1
+IEEE Vehicular Technology Conference,5,23,274,Zone 1
+IEEE Internet of Things Magazine,5,24,279,Zone 1
+EURASIP Journal on Wireless Communications and Networking,5,25,284,Zone 1
+"International Conference on Trust, Security and Privacy in Computing and Communications",5,26,289,Zone 1
+Computers & Security,5,27,294,Zone 1
+Information and Communication Technology Convergence,5,28,299,Zone 1
+Journal of Cloud Computing,5,29,304,Zone 1
+BigData Congress,4,30,308,Zone 1
+"Software, Practice & Experience",4,31,312,Zone 1
+International Conference on Computing Communication and Networking Technologies,4,32,316,Zone 1
+International Conference on Computer Supported Cooperative Work in Design,4,33,320,Zone 1
+Journal of Parallel and Distributed Computing,4,34,324,Zone 1
+Computers & Electrical Engineering,4,35,328,Zone 1
+Mobile Networks and Applications,4,36,332,Zone 1
+IEEE Transactions on Services Computing,4,37,336,Zone 1
+Scalable Computing : Practice and Experience,4,38,340,Zone 1
+International Conference on Edge Computing,4,39,344,Zone 1
+Journal of Ambient Intelligence and Humanized Computing,4,40,348,Zone 1
+International Journal of Scientific Research in Engineering and Management,4,41,352,Zone 1
+"Ubiquitous Computing, Electronics & Mobile Communication Conference",4,42,356,Zone 1
+"Conference on Research, Innovation and Vision for the Future in Computing & Communication Technologies",3,43,359,Zone 1
+IEEE International Conference on Smart Grid Communications,3,44,362,Zone 1
+International Conference on Information Networking,3,45,365,Zone 1
+International Conference on Mobile Ad-hoc and Sensor Networks,3,46,368,Zone 2
+Energies,3,47,371,Zone 2
+Computer Networks,3,48,374,Zone 2
+International Telecommunication Networks and Applications Conference,3,49,377,Zone 2
+Ad Hoc Networks,3,50,380,Zone 2
+Cybersecurity,3,51,383,Zone 2
+Expert Systems,3,52,386,Zone 2
+Mobile Information Systems,3,53,389,Zone 2
+International Journal of Wireless and Ad Hoc Communication,3,54,392,Zone 2
+International Journal of Information Security,3,55,395,Zone 2
+IEEE Transactions on Vehicular Technology,3,56,398,Zone 2
+IEEE/IFIP Network Operations and Management Symposium,3,57,401,Zone 2
+IFIP International Information Security Conference,3,58,404,Zone 2
+"International Conference on Identification, Information, and Knowledge in the Internet of Things",3,59,407,Zone 2
+Simulation Modelling Practice and Theory,3,60,410,Zone 2
+IFIP Networking Conference,3,61,413,Zone 2
+Computer Communications,3,62,416,Zone 2
+Journal of Network and Systems Management,3,63,419,Zone 2
+IEEE International Workshop on Computer Aided Modeling and Design of Communication Links and Networks,3,64,422,Zone 2
+International Conference on Fog and Mobile Edge Computing,3,65,425,Zone 2
+International Journal of Computer Networks & Communications,3,66,428,Zone 2
+"International Journal of Advanced Research in Science, Communication and Technology",3,67,431,Zone 2
+Journal of Grid Computing,3,68,434,Zone 2
+Confluence,3,69,437,Zone 2
+International Journal for Research in Applied Science and Engineering Technology,3,70,440,Zone 2
+International Journal Of Engineering And Computer Science,3,71,443,Zone 2
+Journal of Supercomputing,3,72,446,Zone 2
+SN Computer Science,3,73,449,Zone 2
+IEEE Transactions on Dependable and Secure Computing,3,74,452,Zone 2
+The Arabian Journal for Science and Engineering,3,75,455,Zone 2
+International Conference on Machine Learning and Applications,3,76,458,Zone 2
+International Conference on Autonomic and Trusted Computing,3,77,461,Zone 2
+IEEE Military Communications Conference,3,78,464,Zone 2
+Procedia Computer Science,3,79,467,Zone 2
+Spin,3,80,470,Zone 2
+Industrial Cyber-Physical Systems,3,81,473,Zone 2
+International Journal of Multidisciplinary Research and Growth Evaluation,2,82,475,Zone 2
+World Journal of Advanced Research and Reviews,2,83,477,Zone 2
+European Conference on Artificial Intelligence,2,84,479,Zone 2
+International Journal For Multidisciplinary Research,2,85,481,Zone 2
+IEEE World AI IoT Congress,2,86,483,Zone 2
+IEEE Journal on Emerging and Selected Topics in Circuits and Systems,2,87,485,Zone 2
+International Journal on Recent and Innovation Trends in Computing and Communication,2,88,487,Zone 2
+Q2S and Security for Wireless and Mobile Networks,2,89,489,Zone 2
+Computer Systems Science and Engineering,2,90,491,Zone 2
+"International Symposium on Networks, Computers and Communications",2,91,493,Zone 2
+International Journal of Information Technology,2,92,495,Zone 2
+OITS International Conference on Information Technology,2,93,497,Zone 2
+IEEE International Conference on Mobile Adhoc and Sensor Systems,2,94,499,Zone 2
+Indian Journal of Computer Science and Engineering,2,95,501,Zone 2
+Intelligent Automation and Soft Computing,2,96,503,Zone 2
+Sustainability,2,97,505,Zone 2
+CPS-IoT Week Workshops,2,98,507,Zone 2
+IEEE Transactions on Information Forensics and Security,2,99,509,Zone 2
+Journal of Computer Virology and Hacking Techniques,2,100,511,Zone 2
+International Journal of Computer Network and Information Security,2,101,513,Zone 2
+Internet of Things,2,102,515,Zone 2
+Communications on Applied Nonlinear Analysis,2,103,517,Zone 2
+International Journal of Innovative Technology and Exploring Engineering,2,104,519,Zone 2
+Journal of Electrical Systems,2,105,521,Zone 2
+IEEE Transactions on Emerging Topics in Computing,2,106,523,Zone 2
+IEEE Communications Magazine,2,107,525,Zone 2
+IEEE Wireless Communications,2,108,527,Zone 2
+Sustainable Cities and Society,2,109,529,Zone 2
+Journal of Engineering Research and Reports,2,110,531,Zone 2
+International Journal of Network Management,2,111,533,Zone 2
+Advances in Intelligent Systems and Computing,2,112,535,Zone 2
+Journal of Network and Computer Applications,2,113,537,Zone 2
+Internet Technology Letters,2,114,539,Zone 2
+International Conference on Cryptography and Security Systems,2,115,541,Zone 2
+Future Generations Computer Systems,2,116,543,Zone 2
+Other Conferences,2,117,545,Zone 2
+International Journal of Communication Systems,2,118,547,Zone 2
+"International Conference on Wireless and Mobile Computing, Networking and Communications",2,119,549,Zone 2
+Iconic Research and Engineering Journals,2,120,551,Zone 2
+IEEE International Conference on Big Data,2,121,553,Zone 2
+International Journal of Computers Communications & Control,2,122,555,Zone 2
+"IEEE International Performance, Computing, and Communications Conference",2,123,557,Zone 2
+Proceedings of the International Conference on Artificial Intelligence for Internet of Things: Accelerating Innovation in Industry and Consumer Electronics,2,124,559,Zone 2
+"International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud)",2,125,561,Zone 2
+International Journal of Computer Applications,2,126,563,Zone 2
+Digital Communications and Networks,2,127,565,Zone 2
+International Journal of Cloud Computing,2,128,567,Zone 2
+International Conference on Applied Machine Learning,2,129,569,Zone 2
+International Conference on Wirtschaftsinformatik,2,130,571,Zone 2
+IEEE Wireless Communications and Networking Conference,2,131,573,Zone 2
+Consumer Communications and Networking Conference,2,132,575,Zone 2
+GSC Advanced Research and Reviews,2,133,577,Zone 2
+Future Internet,2,134,579,Zone 2
+Knowledge-Based Systems,2,135,581,Zone 2
+Applied Soft Computing,2,136,583,Zone 2
+IEEE International Workshops on Foundations and Applications of Self* Systems,2,137,585,Zone 2
+PeerJ Computer Science,2,138,587,Zone 2
+International Workshop on Intelligent Networking and Collaborative Systems,2,139,589,Zone 2
+IEEE International Conference on ICT in Business Industry & Government,2,140,591,Zone 2
+Journal of Frontiers in Multidisciplinary Research,2,141,593,Zone 2
+PLoS ONE,2,142,595,Zone 2
+ACM Trans. Design Autom. Electr. Syst.,2,143,597,Zone 2
+De Computis,2,144,599,Zone 2
+Annual International Computer Software and Applications Conference,2,145,601,Zone 2
+International Journal of Scientific Research in Computer Science Engineering and Information Technology,2,146,603,Zone 2
+ACS/IEEE International Conference on Computer Systems and Applications,2,147,605,Zone 2
+IEEE Transactions on Engineering Management,2,148,607,Zone 2
+Journal of Optical Communications,2,149,609,Zone 2
+International Conference on Fourth Industrial Revolution Based Technology and Practices,2,150,611,Zone 2
+International Conference on Communication and Network Security,2,151,613,Zone 2
+Ieee Africon,2,152,615,Zone 2
+IEEE/CAA Journal of Automatica Sinica,2,153,617,Zone 2
+ACM Transactions on Embedded Computing Systems,2,154,619,Zone 2
+IoT,2,155,621,Zone 2
+International Conference on Edge Computing and Applications,2,156,623,Zone 2
+Global Congress on Emerging Technologies,2,157,625,Zone 2
+Journal of Information Security and Applications,2,158,627,Zone 2
+IEEE Transactions on Cognitive Communications and Networking,2,159,629,Zone 2
+"International Conference on Electronics, Communication and Aerospace Technology",2,160,631,Zone 2
+International Conference on Intelligent Algorithms for Computational Intelligence Systems,2,161,633,Zone 2
+IEEE Open Journal of Vehicular Technology,2,162,635,Zone 2
+"Soft Computing - A Fusion of Foundations, Methodologies and Applications",2,163,637,Zone 2
+China Communications,2,164,639,Zone 2
+International Journal of Grid and Utility Computing,2,165,641,Zone 2
+ACM Transactions on Sensor Networks,2,166,643,Zone 2
+International Congress on Information and Communication Technology,2,167,645,Zone 2
+International Conference on Communication and Electronics Systems,2,168,647,Zone 2
+International Journal of Distributed Sensor Networks,2,169,649,Zone 2
+International Workshop on Ant Colony Optimization and Swarm Intelligence,2,170,651,Zone 2
+Smart Science,2,171,653,Zone 2
+Wireless Personal Communications,2,172,655,Zone 2
+Multimedia Tools and Applications,2,173,657,Zone 2
+IEEE Open Journal of Intelligent Transportation Systems,2,174,659,Zone 2
+International Conference on Data Science and Network Security,2,175,661,Zone 2
+International Conference on Data Science and Information Technology,2,176,663,Zone 2
+IEEE Transactions on Mobile Computing,2,177,665,Zone 2
+Knowledge and Information Systems,2,178,667,Zone 2
+Computing and Communication Workshop and Conference,2,179,669,Zone 2
+Mathematical Problems in Engineering,2,180,671,Zone 2
+"Fifth International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud)",1,181,672,Zone 2
+Petra,1,182,673,Zone 2
+"International Conference on Communication, Security and Artificial Intelligence",1,183,674,Zone 2
+Digitus : Journal of Computer Science Applications,1,184,675,Zone 2
+IEEE Transactions on Sustainable Computing,1,185,676,Zone 2
+North American Power Symposium,1,186,677,Zone 2
+Symmetry,1,187,678,Zone 2
+International Conference on Fog and Edge Computing,1,188,679,Zone 2
+International Conference on Information Systems and Computer Networks,1,189,680,Zone 2
+IEEE International Conference on Electro-Computing Technologies for Humanity,1,190,681,Zone 2
+"International Conferences on Internet of Things, Embedded Systems and Communications",1,191,682,Zone 2
+International Computer Society of Iran Computer Conference,1,192,683,Zone 2
+Healthcare,1,193,684,Zone 2
+Inverge Journal of Social Sciences,1,194,685,Zone 2
+PROCEEDINGS OF THE INTERNATIONAL CONFERENCE ON RESEARCH ADVANCES IN ENGINEERING AND TECHNOLOGY - ITechCET 2021,1,195,686,Zone 2
+Electrical Engineering,1,196,687,Zone 2
+"IEEE SmartWorld, Ubiquitous Intelligence & Computing, Advanced & Trusted Computing, Scalable Computing & Communications, Cloud & Big Data Computing, Internet of People and Smart City Innovation (SmartWorld/SCALCOM/UIC/ATC/CBDCom/IOP/SCI)",1,197,688,Zone 2
+"International Conference on Electrical, Communication, and Computer Engineering",1,198,689,Zone 2
+IEEE Future Networks World Forum,1,199,690,Zone 2
+Applied Intelligence,1,200,691,Zone 2
+World Electric Vehicle Journal,1,201,692,Zone 2
+Journal of Trends in Computer Science and Smart Technology,1,202,693,Zone 2
+Network and Distributed System Security Symposium,1,203,694,Zone 2
+SenSys-ML,1,204,695,Zone 2
+International Conference on Artificial Intelligence and Computer Information Technology,1,205,696,Zone 2
+Second International Conference on Emerging Trends in Information Technology and Engineering,1,206,697,Zone 2
+Sigmetrics Performance Evaluation Review,1,207,698,Zone 2
+Acta Scientiarum: Technology,1,208,699,Zone 2
+International Journal of Software Innovation,1,209,700,Zone 2
+International Journal OF Scientific Research IN Engineering AND Management,1,210,701,Zone 2
+International Research Journal on Advanced Science Hub,1,211,702,Zone 2
+International Workshop on Quality of Service,1,212,703,Zone 2
+International Conference on Embedded Software,1,213,704,Zone 2
+International Journal of Engineering and Technology,1,214,705,Zone 2
+IEEE Transactions on Machine Learning in Communications and Networking,1,215,706,Zone 2
+IEEE Journal on Selected Areas in Communications,1,216,707,Zone 2
+Journal of Communications and Networks,1,217,708,Zone 2
+"International Conference on Intelligent and Innovative Technologies in Computing, Electrical and Electronics",1,218,709,Zone 2
+"Seventh International Conference on Parallel, Distributed and Grid Computing",1,219,710,Zone 2
+International Journal of Education Humanities and Social Science,1,220,711,Zone 2
+International Conference on Computational Intelligence and Sustainable Engineering Solutions,1,221,712,Zone 2
+International Research Journal of Computer Science,1,222,713,Zone 2
+Mediterranean Conference on Embedded Computing,1,223,714,Zone 2
+Australasian Conference on Information Security and Privacy,1,224,715,Zone 2
+"Handbook of Research on New Investigations in Artificial Life, AI, and Machine Learning",1,225,716,Zone 2
+International Journal of Innovative Research in Science Engineering and Technology,1,226,717,Zone 2
+Journal of Science and Technique,1,227,718,Zone 2
+"IEEE International Conference on Applied Electromagnetics, Signal Processing, & Communication",1,228,719,Zone 2
+World Wide Web,1,229,720,Zone 2
+Journal of Function Spaces,1,230,721,Zone 2
+"International Conference on Advances in Computing, Communication and Materials",1,231,722,Zone 2
+IEEE CyberPELS,1,232,723,Zone 2
+"International Conference on the Internet, Cyber Security and Information Systems",1,233,724,Zone 2
+"International Conference on Artificial Intelligence, Big Data, Computing and Data Communication Systems",1,234,725,Zone 2
+International Journal of Computer Networks And Applications,1,235,726,Zone 2
+IEEE Transactions on Green Communications and Networking,1,236,727,Zone 2
+Malaysian Journal of Computer Science,1,237,728,Zone 2
+International Conference on Recent Advances in Science and Engineering Technology,1,238,729,Zone 2
+International Conference on Computer Communication and Network Security,1,239,730,Zone 2
+The Journal of Korean Institute of Communications and Information Sciences,1,240,731,Zone 2
+International Conference on Smart Systems and Inventive Technology,1,241,732,Zone 2
+Information Security Journal,1,242,733,Zone 2
+Journal of High Speed Networks,1,243,734,Zone 3
+International Journal of Advanced Research in Electrical Electronics and Instrumentation Engineering,1,244,735,Zone 3
+International Journal for Electronic Crime Investigation,1,245,736,Zone 3
+Journal of Smart Internet of Things,1,246,737,Zone 3
+Innovations in Power and Advanced Computing Technologies,1,247,738,Zone 3
+CCF Transactions on Networking,1,248,739,Zone 3
+International Conference on Sustainable Computing and Smart Systems,1,249,740,Zone 3
+"Conference on Innovation in Clouds, Internet and Networks",1,250,741,Zone 3
+International Journal of Computer Science & Information Technology,1,251,742,Zone 3
+UCC Companion,1,252,743,Zone 3
+Euro Vantage Journal of Artificial Intelligence,1,253,744,Zone 3
+IEEE/ACM International Conference On Computer Aided Design,1,254,745,Zone 3
+IEEE-NPSS Real-Time Conference,1,255,746,Zone 3
+Wireless Networks,1,256,747,Zone 3
+International Journal on Advanced Computer Theory and Engineering,1,257,748,Zone 3
+Design Automation Conference,1,258,749,Zone 3
+Journal of Propulsion Technology,1,259,750,Zone 3
+"International Journal of Sustainable Development Through AI, ML and IoT",1,260,751,Zone 3
+Journal of Computer Science,1,261,752,Zone 3
+International Conference on Artificial Intelligence of Things and Systems,1,262,753,Zone 3
+Iscsitr-international Journal OF Scientific Research IN Artificial Intelligence AND Machine Learning,1,263,754,Zone 3
+IEEE International Conference on Consumer Electronics,1,264,755,Zone 3
+"Design, Automation and Test in Europe",1,265,756,Zone 3
+Journal of Systems Architecture,1,266,757,Zone 3
+International Journal of All Research Education & Scientific Methods,1,267,758,Zone 3
+International Journal of Scientific Research and Modern Technology,1,268,759,Zone 3
+International Conference on Industrial Informatics,1,269,760,Zone 3
+IEEE Sensors Journal,1,270,761,Zone 3
+Repository Antis Publisher,1,271,762,Zone 3
+International Conference on Smart Computing and Communications,1,272,763,Zone 3
+International Conference on Security for Information Technology and Communications,1,273,764,Zone 3
+ASSS@AsiaCCS,1,274,765,Zone 3
+Journal of Networking and Network Applications,1,275,766,Zone 3
+Defense + Commercial Sensing,1,276,767,Zone 3
+Telecom,1,277,768,Zone 3
+Iccsie,1,278,769,Zone 3
+Frontiers in Energy Research,1,279,770,Zone 3
+Journal of Intelligent Systems and Internet of Things,1,280,771,Zone 3
+"First International Conference on Data, Computation and Communication",1,281,772,Zone 3
+Photonics,1,282,773,Zone 3
+Revue D'Intelligence Artificielle,1,283,774,Zone 3
+International Journal of Innovative Research in Engineering & Multidisciplinary Physical Sciences,1,284,775,Zone 3
+Universal Library of Engineering Technology,1,285,776,Zone 3
+Journal of Ubiquitous Computing and Communication Technologies,1,286,777,Zone 3
+International Conference on Artificial Intelligence and Emerging Technology,1,287,778,Zone 3
+International Journal of Innovations in Science Engineering And Management,1,288,779,Zone 3
+Journal of Sensor and Actuator Networks,1,289,780,Zone 3
+AIMS Mathematics,1,290,781,Zone 3
+Big Data and Cognitive Computing,1,291,782,Zone 3
+"International Journal of Information Technology, Research and Applications",1,292,783,Zone 3
+Asian Internet Engineering Conference,1,293,784,Zone 3
+Design Automation for Embedded Systems,1,294,785,Zone 3
+Data in Brief,1,295,786,Zone 3
+Revue Roumaine Des Sciences Techniques - Serie Electrotechnique Et Energetique,1,296,787,Zone 3
+International Conference on Big Data Computing Service and Applications,1,297,788,Zone 3
+Preprints.org,1,298,789,Zone 3
+IEEE International Conference on E-Business Engineering,1,299,790,Zone 3
+International Conference on Wireless Communications and Mobile Computing,1,300,791,Zone 3
+Journal of Information Systems Engineering & Management,1,301,792,Zone 3
+International Journal of Intelligent Computing and Information Sciences,1,302,793,Zone 3
+Sādhanā,1,303,794,Zone 3
+International Journal of Computational Intelligence and Applications,1,304,795,Zone 3
+Ares,1,305,796,Zone 3
+"IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing",1,306,797,Zone 3
+Peai,1,307,798,Zone 3
+International Journal of Future Innovative Science and Technology,1,308,799,Zone 3
+IEEE Transactions on Automation Science and Engineering,1,309,800,Zone 3
+International Conference for Emerging Technology,1,310,801,Zone 3
+International Conference on Embedded Systems and Artificial Intelligence,1,311,802,Zone 3
+"CAA Symposium on Fault Detection, Supervision and Safety for Technical Processes",1,312,803,Zone 3
+IEEE Transactions on Instrumentation and Measurement,1,313,804,Zone 3
+International Conference on Utility and Cloud Computing,1,314,805,Zone 3
+International Conference on Information Technology,1,315,806,Zone 3
+International Journal on Advanced Computer Engineering and Communication Technology,1,316,807,Zone 3
+IEEE Intelligent Vehicles Symposium,1,317,808,Zone 3
+Cloud Computing and Data Science,1,318,809,Zone 3
+Applied Mathematics and Nonlinear Sciences,1,319,810,Zone 3
+"IEEE International Students' Conference on Electrical, Electronics and Computer Science",1,320,811,Zone 3
+Digital Signal Processing and Signal Processing Education Workshop,1,321,812,Zone 3
+Evolutionary Systematics,1,322,813,Zone 3
+"IEEE International Conference on Information, Communication and Networks",1,323,814,Zone 3
+IEEE International Conference on Electronics Information and Emergency Communication,1,324,815,Zone 3
+Frontiers in Signal Processing,1,325,816,Zone 3
+Midwest Symposium on Circuits and Systems,1,326,817,Zone 3
+International Symposium on INnovations in Intelligent SysTems and Applications,1,327,818,Zone 3
+International Conference on Sustainable Technologies for Industry 5.0,1,328,819,Zone 3
+International Conference on Blockchain Technology and Information Security,1,329,820,Zone 3
+Artificial Intelligence and Applications,1,330,821,Zone 3
+Conference on Electronic Information Engineering and Data Processing,1,331,822,Zone 3
+IEEE International Conference for Convergence in Technology,1,332,823,Zone 3
+International Conference on Pattern Analysis and Intelligent Systems,1,333,824,Zone 3
+International Conference on Sustainability and Technological Advancements in Engineering Domain,1,334,825,Zone 3
+Smart Moves Journal Ijoscience,1,335,826,Zone 3
+MethodsX,1,336,827,Zone 3
+"International Conference on Computational Intelligence, Networks and Security",1,337,828,Zone 3
+Horizons of Information Technology and Engineering,1,338,829,Zone 3
+Artificial Intelligence in Cybersecurity,1,339,830,Zone 3
+International Journal of Intelligent Automation & Robotics Engineering,1,340,831,Zone 3
+"International Conference on Computing, Networking and Communications",1,341,832,Zone 3
+"International Conference on Automation, Computing and Renewable Systems",1,342,833,Zone 3
+International Conference on Communications in Computing,1,343,834,Zone 3
+Complex & Intelligent Systems,1,344,835,Zone 3
+Snsfait,1,345,836,Zone 3
+International Journal of Advanced Research in Computer Science & Technology,1,346,837,Zone 3
+International Scientific Journal of Engineering and Management,1,347,838,Zone 3
+International Conference on Cyber Security and Cloud Computing,1,348,839,Zone 3
+Global Journal of Engineering and Technology Advances,1,349,840,Zone 3
+International Journal of Science and Research Archive,1,350,841,Zone 3
+International Journal of Computer Science and Engineering,1,351,842,Zone 3
+Journal of Advances in Information Technology,1,352,843,Zone 3
+JURIHUM : Jurnal Inovasi Dan Humaniora,1,353,844,Zone 3
+eScience,1,354,845,Zone 3
+MATEC Web of Conferences,1,355,846,Zone 3
+Journal of Information Hiding and Privacy Protection,1,356,847,Zone 3
+IFIP/IEEE Symposium on Integrated Network Management,1,357,848,Zone 3
+"International Conference on Smart Generation Computing, Communication and Networking",1,358,849,Zone 3
+Computers in Industry,1,359,850,Zone 3
+Asian Conference on Intelligent Technologies,1,360,851,Zone 3
+IST-Africa Conference,1,361,852,Zone 3
+Nanotechnology Perceptions,1,362,853,Zone 3
+Cyber Research Conference - Ireland,1,363,854,Zone 3
+International Conference on Automation and Computing,1,364,855,Zone 3
+International Journal of Safety and Security Engineering,1,365,856,Zone 3
+"International Conference on Machine Learning, Optimization, and Data Science",1,366,857,Zone 3
+Optima,1,367,858,Zone 3
+International Conference on Intelligent Engineering Systems,1,368,859,Zone 3
+"IEEE Smartworld, Ubiquitous Intelligence & Computing, Scalable Computing & Communications, Digital Twin, Privacy Computing, Metaverse, Autonomous & Trusted Vehicles (SmartWorld/UIC/ScalCom/DigitalTwin/PriComp/Meta)",1,369,860,Zone 3
+"International Conference on Quantum Technologies, Communications, Computing, Hardware and Embedded Systems Security",1,370,861,Zone 3
+Learning and Technology Conference,1,371,862,Zone 3
+IEEE Transactions on Cloud Computing,1,372,863,Zone 3
+"IEEE Intl Conf on Dependable, Autonomic and Secure Computing, Intl Conf on Pervasive Intelligence and Computing, Intl Conf on Cloud and Big Data Computing, Intl Conf on Cyber Science and Technology Congress (DASC/PiCom/CBDCom/CyberSciTech)",1,373,864,Zone 3
+Scientific Research Journal of Engineering and Computer Sciences,1,374,865,Zone 3
+Telecommunications Systems,1,375,866,Zone 3
+IEEE International Conference on Cloud Computing and Big Data Analytics,1,376,867,Zone 3
+"International Conference on Trust, Privacy and Security in Intelligent Systems and Applications",1,377,868,Zone 3
+Applied Artificial Intelligence,1,378,869,Zone 3
+International Conference on High Performance Switching and Routing,1,379,870,Zone 3
+Iccbn,1,380,871,Zone 3
+International Conference Intelligent Computing and Control Systems,1,381,872,Zone 3
+"International Conference on Humanoid, Nanotechnology, Information Technology,Communication and Control, Environment and Management",1,382,873,Zone 3
+"International Conference on Big Data, Artificial Intelligence and Internet of Things Engineering",1,383,874,Zone 3
+International Journal of Pattern Recognition and Artificial Intelligence,1,384,875,Zone 3
+Acta Montanistica Slovaca,1,385,876,Zone 3
+Electrical Engineering in Japan,1,386,877,Zone 3
+International Conference on Secure Cyber Computing and Communications,1,387,878,Zone 3
+Advanced Sciences and Technologies for Security Applications,1,388,879,Zone 3
+"IEEE International Conference on Power, Intelligent Computing and Systems",1,389,880,Zone 3
+IEEE/PES Transmission and Distribution Conference and Exposition,1,390,881,Zone 3
+Proceedings of the International Conference on Cognitive & Cloud Computing,1,391,882,Zone 3
+Journal of Intelligent & Fuzzy Systems,1,392,883,Zone 3
+Strad Research,1,393,884,Zone 3
+"International Conference on Electrical, Mechanical and Computer Engineering",1,394,885,Zone 3
+Security and Privacy,1,395,886,Zone 3
+Multidisciplinary Journal of Research in Engineering and Technology,1,396,887,Zone 3
+International Conference on Advance Computing and Innovative Technologies in Engineering,1,397,888,Zone 3
+Academic Journal of Computing & Information Science,1,398,889,Zone 3
+Scientific Programming,1,399,890,Zone 3
+Asia Joint Conference on Information Security,1,400,891,Zone 3
+Panamerican Mathematical Journal,1,401,892,Zone 3
+International Conference on Adaptive and Intelligent Systems,1,402,893,Zone 3
+Cyber Security in Networking Conference,1,403,894,Zone 3
+International Journal of Emerging Trends in Engineering Research,1,404,895,Zone 3
+Cyber ..,1,405,896,Zone 3
+International Conference on Computer and Knowledge Engineering,1,406,897,Zone 3
+IEEE Asia-Pacific Conference on Antennas and Propagation,1,407,898,Zone 3
+Journal of Artificial Intelligence General Science (JAIGS) ISSN:3006-4023,1,408,899,Zone 3
+Decision Science Letters,1,409,900,Zone 3
+IEEE International Conference on Computer and Communication Engineering Technology,1,410,901,Zone 3
+KES International Conference on Intelligent Decision Technologies,1,411,902,Zone 3
+IEEE European Test Symposium,1,412,903,Zone 3
+Emerging Trends in Industry 4.0,1,413,904,Zone 3
+International Conference on Computational Intelligence and Knowledge Economy,1,414,905,Zone 3
+ACM Trans. Multim. Comput. Commun. Appl.,1,415,906,Zone 3
+disP - The Planning Review,1,416,907,Zone 3
+International Conference on Computational Photography,1,417,908,Zone 3
+Anais Do XXI Simpósio Brasileiro De Segurança Da Informação E De Sistemas Computacionais,1,418,909,Zone 3
+Complex,1,419,910,Zone 3
+Open Access Research Journal of Science and Technology,1,420,911,Zone 3
+International Conference on Emerging Technologies,1,421,912,Zone 3
+International Journal of Advanced Trends in Computer Science and Engineering,1,422,913,Zone 3
+Advances in Science and Engineering Technology International Conferences,1,423,914,Zone 3
+IEEE International Workshop on Factory Communication Systems,1,424,915,Zone 3
+Optical and Quantum Electronics,1,425,916,Zone 3
+International Conference on Emerging Trends in Engineering & Technology - Signal and Information Processing,1,426,917,Zone 3
+Mechanical Systems and Signal Processing,1,427,918,Zone 3
+Expert Systems with Applications,1,428,919,Zone 3
+FNC/MobiSPC,1,429,920,Zone 3
+International Conference on Distributed Computing in Smart Systems and the Internet of Things,1,430,921,Zone 3
+International Journal of Intelligent Systems and Applications in Engineering,1,431,922,Zone 3
+IEEE Open Journal of the Solid-State Circuits Society,1,432,923,Zone 3
+Electronic Research Archive,1,433,924,Zone 3
+"International Conference on Information, Communications and Signal Processing",1,434,925,Zone 3
+IEEE International Conference on Pervasive Computing and Communications Workshops and Other Affiliated Events,1,435,926,Zone 3
+International Journal of Data Informatics and Intelligent Computing,1,436,927,Zone 3
+International Journal of Scientific Research in Science Engineering and Technology,1,437,928,Zone 3
+International Journal of Security and Networks,1,438,929,Zone 3
+IEEE Transactions on Emerging Topics in Computational Intelligence,1,439,930,Zone 3
+IEEE Cloud Summit,1,440,931,Zone 3
+Advanced Control for Applications,1,441,932,Zone 3
+IET Communications,1,442,933,Zone 3
+International Journal of Knowledge and Systems Science,1,443,934,Zone 3
+International Symposium on Antennas and Propagation,1,444,935,Zone 3
+Asia-Pacific Network Operations and Management Symposium,1,445,936,Zone 3
+Computer Vision and Pattern Recognition,1,446,937,Zone 3
+International Journal of Advanced Technology and Engineering Exploration,1,447,938,Zone 3
+IEEE International Symposium on Defect and Fault Tolerance in VLSI and Nanotechnology Systems,1,448,939,Zone 3
+Journal of Emerging Technologies and Innovative Research,1,449,940,Zone 3
+"International Conference on Communication, Computer Sciences and Engineering",1,450,941,Zone 3
+"Conference on Privacy, Security and Trust",1,451,942,Zone 3
+International Conference on Wireless Communications and Signal Processing,1,452,943,Zone 3
+Journal of Engineering and Computational Intelligence Review,1,453,944,Zone 3
+"International Conference on Systems, Signals, and Image Processing",1,454,945,Zone 3
+International Journal of Electrical and Computer Engineering,1,455,946,Zone 3
+Journal of Ambient Intelligence and Smart Environments,1,456,947,Zone 3
+International Conference on Soft Computing for Security Applications,1,457,948,Zone 3
+Journal of Emergency Medicine Trauma and Acute Care,1,458,949,Zone 3
+IEEE Global Conference for Advancement in Technology,1,459,950,Zone 3
+International Conference on Data Science in Cyberspace,1,460,951,Zone 3
+IEEE International Conference on Ubiquitous Computing and Communications (IUCC/CIT/DSCI/SmartCNS),1,461,952,Zone 3
+"International Conferences on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData) and IEEE Congress on Cybermatics",1,462,953,Zone 3
+Icpcsee,1,463,954,Zone 3
+Icimmi,1,464,955,Zone 3
+Journal of Science & Technology,1,465,956,Zone 3
+"Journal of Sensors, IoT & Health Sciences",1,466,957,Zone 3
+IEEE Transactions on Computational Social Systems,1,467,958,Zone 3
+Advances in Computer Science and Ubiquitous Computing,1,468,959,Zone 3
+Universal Research Reports,1,469,960,Zone 3
+International Journal of Emerging Technologies and Advanced Applications,1,470,961,Zone 3
+Telecommunications Forum,1,471,962,Zone 3
+International Symposium on Digital Forensics and Security,1,472,963,Zone 3
+International Conference on Computer and Information Technology,1,473,964,Zone 3
+IEEE European Symposium on Security and Privacy Workshops,1,474,965,Zone 3
+Brazilian Archives of Biology and Technology,1,475,966,Zone 3
+International Workshop on Applied Reconfigurable Computing,1,476,967,Zone 3
+Communication Systems and Applications,1,477,968,Zone 3
+International Conference on Ubiquitous Computing and Communications (IUCC/CIT/DSCI/SmartCNS),1,478,969,Zone 3
+International Conference on Sustainable Communication Networks and Application,1,479,970,Zone 3
+Journal of Physics: Complexity,1,480,971,Zone 3
+Journal of Lightwave Technology,1,481,972,Zone 3
+International Symposium on Computer and Information Processing Technology,1,482,973,Zone 3
+International Conference on Artificial Intelligence and Computer Applications,1,483,974,Zone 3
+Computational Intelligence and Neuroscience,1,484,975,Zone 3
+NTU Journal of Engineering and Technology,1,485,976,Zone 3
+ACM Symposium on Cloud Computing,1,486,977,Zone 3
+"International Conference ""Information Technology and Interactions""",1,487,978,Zone 3
+Euspn/icth,1,488,979,Zone 3
+Mathematical Biosciences and Engineering : MBE,1,489,980,Zone 3
+International Journal of Forensic Engineering,1,490,981,Zone 3
+IEEE International Workshops on Enabling Technologies: Infrastracture for Collaborative Enterprises,1,491,982,Zone 3
+Proceedings of the 2024 International Conference on Cyber Security and Information Engineering,1,492,983,Zone 3
+Workshop Communication Networks and Power Systems,1,493,984,Zone 3
+Inf.,1,494,985,Zone 3
+Applied Bionics and Biomechanics,1,495,986,Zone 3
+Asia-Pacific Conference on Communications,1,496,987,Zone 3
+Mobile Edge Computing,1,497,988,Zone 3
+International Conference On Smart Technologies For Smart Nation,1,498,989,Zone 3
+IEEE International Conference on Blockchain and Distributed Systems Security,1,499,990,Zone 3
+ICST Transactions on Scalable Information Systems,1,500,991,Zone 3
+IEEE Conference on Information Technology and Data Science,1,501,992,Zone 3
+International Conference on Advances in Electronics Computers and Communications,1,502,993,Zone 3
+International Conference on Electronic Systems and Intelligent Computing,1,503,994,Zone 3
+Pccnt,1,504,995,Zone 3
+Australasian Computer Science Week,1,505,996,Zone 3
+Zanco Journal of Pure and Applied Sciences,1,506,997,Zone 3
+International Black Sea Conference on Communications and Networking,1,507,998,Zone 3
+International Journal of Advanced Research in Computer Science,1,508,999,Zone 3
+"International Conference on Computing, Communication, Security and Intelligent Systems",1,509,1000,Zone 3
+June-July 2024,1,510,1001,Zone 3
+Symposium on Field Programmable Gate Arrays,1,511,1002,Zone 3
+IEEE International Conference on Mobile Ad Hoc and Sensor Systems Workshops,1,512,1003,Zone 3
+World Forum on Internet of Things,1,513,1004,Zone 3
+ECS Transactions,1,514,1005,Zone 3
+International Interdisciplinary Humanitarian Conference for Sustainability,1,515,1006,Zone 3
+Innovations in Intelligent Systems and Applications Conference,1,516,1007,Zone 3
+IEEE International Symposium on Quality Electronic Design,1,517,1008,Zone 3
+IEEE Conference on Communications and Network Security,1,518,1009,Zone 3
+International Conference on Smart Communications and Networking,1,519,1010,Zone 3
+International Conference on Emerging Trends in Networks and Computer Communications,1,520,1011,Zone 3
+Annual Conference of the IEEE Industrial Electronics Society,1,521,1012,Zone 3
+Safety in Extreme Environments,1,522,1013,Zone 3
+"Research Anthology on Architectures, Frameworks, and Integration Strategies for Distributed and Cloud Computing",1,523,1014,Zone 3
+"AI, Machine Learning and Applications",1,524,1015,Zone 3
+Journal of Applied Research and Technology,1,525,1016,Zone 3
+"IEEE International Symposium on Parallel & Distributed Processing, Workshops and Phd Forum",1,526,1017,Zone 3
+International Conference on Network and System Security,1,527,1018,Zone 3
+Delta University Scientific Journal,1,528,1019,Zone 3
+International Conference on Computational Intelligence in Data Science,1,529,1020,Zone 3
+IEEE International Conference on Network Protocols,1,530,1021,Zone 3
+Bulletin of Electrical Engineering and Informatics,1,531,1022,Zone 3
+Andalas Journal of Electrical and Electronic Engineering Technology,1,532,1023,Zone 3
+IEEE Asia-Pacific Conference on Computer Science and Data Engineering,1,533,1024,Zone 3
+AI-Cybersec@SGAI,1,534,1025,Zone 3
+Journal of Cybersecurity and Information Management,1,535,1026,Zone 3
+"International Conference on Engineering, Technology and Innovation",1,536,1027,Zone 3
+International Seminar on Computer Science and Engineering Technology,1,537,1028,Zone 3
+International Conference on Artificial Intelligence and Computer Engineering,1,538,1029,Zone 3
+Annual IEEE/IFIP International Conference on Dependable Systems and Networks Workshops,1,539,1030,Zone 3
+"IEEE International Conference on Control, Measurement and Instrumentation",1,540,1031,Zone 3
+ShodhKosh Journal of Visual and Performing Arts,1,541,1032,Zone 3
+Turkish Journal of Engineering,1,542,1033,Zone 3
+Wireless Network Security,1,543,1034,Zone 3
+International Latin American Networking Conference,1,544,1035,Zone 3
+International Conference on Cyber-Physical Systems,1,545,1036,Zone 3
+"IEEE/ACM International Symposium on Modeling, Analysis, and Simulation On Computer and Telecommunication Systems",1,546,1037,Zone 3
+Journal of Information & Knowledge Management,1,547,1038,Zone 3
+"Engineering, Technology & Applied Science Research",1,548,1039,Zone 3
+Discover,1,549,1040,Zone 3
+IEEE PES Innovative Smart Grid Technologies Conference,1,550,1041,Zone 3
+International Conference on VLSI Design,1,551,1042,Zone 3
+International Conference on Theoretical and Applicative Aspects of Computer Science,1,552,1043,Zone 3
+International Conference on Sustainable Technology for Power and Energy Systems,1,553,1044,Zone 3
+"IEEE International IOT, Electronics and Mechatronics Conference",1,554,1045,Zone 3
+ITU Journal on Future and Evolving Technologies,1,555,1046,Zone 3
+Journal of King Saud University: Computer and Information Sciences,1,556,1047,Zone 3
+Human-Computer Interaction,1,557,1048,Zone 3
+International Conference on Electrical and Control Engineering,1,558,1049,Zone 3
+ACM Great Lakes Symposium on VLSI,1,559,1050,Zone 3
+IEEE Conference on Local Computer Networks,1,560,1051,Zone 3
+International Conference on Computer and Communication Engineering,1,561,1052,Zone 3
+CoCoLe,1,562,1053,Zone 3
+Computer/law Journal,1,563,1054,Zone 3
+Bdcat,1,564,1055,Zone 3
+Journal of Applied Biotechnology & Bioengineering,1,565,1056,Zone 3
+International Journal of Digital Content Technology and Its Applications,1,566,1057,Zone 3
+OPJU International Technology Conference (OTCON) on Smart Computing for Innovation and Advancement in Industry 4.0,1,567,1058,Zone 3
+IEEE Karachi Section Humanitarian Technology Conference,1,568,1059,Zone 3
+Journal of Applied Data Sciences,1,569,1060,Zone 3
+International Conference on Big Data Science and Engineering,1,570,1061,Zone 3
+International Conference on Computer Science and Engineering,1,571,1062,Zone 3
+Babylonian Journal of Internet of Things,1,572,1063,Zone 3
+"Annual IEEE Communications Society Conference on Sensor, Mesh and Ad Hoc Communications and Networks",1,573,1064,Zone 3
+Anusandhanvallari,1,574,1065,Zone 3
+"International Journal of AI, BigData, Computational and Management Studies",1,575,1066,Zone 3
+Intelligent Systems Reference Library,1,576,1067,Zone 3
+Acr,1,577,1068,Zone 3
+International Conference on Ubiquitous Computing and Communications,1,578,1069,Zone 3
+Cyber-Physical Systems,1,579,1070,Zone 3
+ACM Transactions on Internet of Things,1,580,1071,Zone 3
+International Journal of Advanced IT Research and Development,1,581,1072,Zone 3
+International Conference on Industrial Internet,1,582,1073,Zone 3
+International Conference on Artificial Intelligence and Soft Computing,1,583,1074,Zone 3
+International Conferences on Information Technologies and Electrical Engineering,1,584,1075,Zone 3
+National Foundation for Science and Technology Development Conference on Information and Computer Science,1,585,1076,Zone 3
+Computing,1,586,1077,Zone 3
+Global Conference on Consumer Electronics,1,587,1078,Zone 3
+CSCW Companion,1,588,1079,Zone 3
+Global Conference on Communications and Information Technologies,1,589,1080,Zone 3
+IEEE Communications Letters,1,590,1081,Zone 3
+Social Science Research Network,1,591,1082,Zone 3
+International Conference on Computer Communications and Networks,1,592,1083,Zone 3
+"International Symposium on Parallel Architectures, Algorithms and Programming",1,593,1084,Zone 3
+Internet of Things in Smart Technologies for Sustainable Urban Development,1,594,1085,Zone 3
+International Journal of Computational Intelligence Systems,1,595,1086,Zone 3
+Eighth International Conference on Science Technology Engineering and Mathematics,1,596,1087,Zone 3
+Advanced International Journal of Multidisciplinary Research,1,597,1088,Zone 3
+Machine-mediated Learning,1,598,1089,Zone 3
+Automatic Control and Computer Sciences,1,599,1090,Zone 3
+Journal of Applied Automation Technologies,1,600,1091,Zone 3
+IEEE International Conference on Innovations in High Speed Communication and Signal Processing,1,601,1092,Zone 3
+IEEE International Conference on Electrical Engineering and Mechatronics Technology,1,602,1093,Zone 3
+International Conference on Advances in Cybersecurity,1,603,1094,Zone 3
+International Research Journal of Modernization in Engineering Technology and Science,1,604,1095,Zone 3
+Second International Conference On Smart Technologies For Smart Nation,1,605,1096,Zone 3
+International Journal of Ambient Computing and Intelligence,1,606,1097,Zone 3
+IEEE Smart World Congress,1,607,1098,Zone 3
+IEEE/CIC International Conference on Communications in China,1,608,1099,Zone 3
+IEEE Conference on Network Softwarization,1,609,1100,Zone 3

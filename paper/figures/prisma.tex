@@ -1,0 +1,32 @@
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\input{../generated/prisma}
+\definecolor{c1}{HTML}{257DE0}
+\begin{document}
+\begin{tikzpicture}[font=\small, node distance=6mm and 12mm,
+  box/.style={draw=black!60, rounded corners=1.5pt, align=left, text width=60mm, inner sep=5pt, fill=white},
+  ex/.style={box, text width=66mm, fill=black!3},
+  phase/.style={fill=c1!85, text=white, font=\small\bfseries, minimum width=24mm, minimum height=7mm, align=center, rotate=90},
+  arr/.style={-{Stealth[length=2.4mm]}, line width=0.6pt, black!70}]
+\node[box] (id) {Records identified from \textbf{Semantic Scholar}\\ (bulk search API, core query I3,\\ 2015--2024; 8 Dec 2026)\\ $n=$~\prismaidentified};
+\node[ex, right=of id] (rm) {Records removed before screening:\\
+\quad R1 other document type / no venue $n=$~\prismaexcludedRonetypeorvenue\\
+\quad R2 arXiv-only (not peer reviewed) $n=$~\prismaexcludedRtwoarxivonly\\
+\quad R3 duplicates $n=$~\prismaexcludedRthreeduplicates};
+\node[box, below=14mm of id] (sc) {Records screened (title; abstract\\ for flagged titles, $n=$~\prismacheckedagainstabstract)\\ $n=$~\prismascreened};
+\node[ex, right=of sc] (ex) {Records excluded:\\
+\quad EC1 off-topic $n=$~\prismaexcludedEConeofftopic\\
+\quad EC2 not a research contribution $n=$~\prismaexcludedECtwonotresearch\\
+\quad EC3 non-English $n=$~\prismaexcludedECthreenonenglish};
+\node[box, below=14mm of sc] (in) {Studies included in the bibliometric\\ analysis $n=$~\prismaincluded\\ (enriched with OpenAlex: \oamatched\ matched)};
+\node[ex, right=of in] (nt) {Full-text retrieval and assessment:\\ not applicable to a bibliometric study;\\ planned for the 35 documents of the\\ reading list (next step)};
+\draw[arr] (id) -- (sc); \draw[arr] (sc) -- (in);
+\draw[arr] (id) -- (rm); \draw[arr] (sc) -- (ex); \draw[arr, dashed] (in) -- (nt);
+\node[phase, left=4mm of id, anchor=south] {Identification};
+\node[phase, left=4mm of sc, anchor=south] {Screening};
+\node[phase, left=4mm of in, anchor=south] {Included};
+\end{tikzpicture}
+\end{document}

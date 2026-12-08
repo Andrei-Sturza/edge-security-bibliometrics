@@ -1,0 +1,18 @@
+% Shared pgfplots style for the standalone figures (palette = fixed categorical order)
+\usepackage{pgfplots,pgfplotstable}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{patterns,calc}
+\definecolor{c1}{HTML}{257DE0}\definecolor{c2}{HTML}{F47230}\definecolor{c3}{HTML}{00B894}
+\definecolor{c4}{HTML}{F2A600}\definecolor{c5}{HTML}{EE7FAC}\definecolor{c6}{HTML}{008A17}
+\definecolor{c7}{HTML}{6A4CE2}\definecolor{c8}{HTML}{EC4647}\definecolor{ink}{HTML}{191919}
+\definecolor{grid}{HTML}{E4E4E4}\definecolor{axis}{HTML}{777777}
+\pgfplotsset{
+  every axis/.append style={font=\footnotesize, axis line style={axis}, tick style={axis},
+    major grid style={grid}, label style={ink}, tick label style={ink}},
+}
+\pgfplotstableset{col sep=tab}
+\pgfplotsset{table/col sep=tab,
+}
+\newcommand{\datadir}{../../outputs/figdata}

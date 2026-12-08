@@ -1,0 +1,17 @@
+item	freq	year_q1	year_med	year_q3	idx
+traffic monitoring	5	2019	2019	2021	0
+hidden markov models	6	2019	2019	2020	1
+computational efficiency	5	2019	2020	2021	2
+semi-supervised learning	8	2018	2020	2022	3
+offloading	23	2019	2021	2023	4
+collaborative ids	38	2019	2021	2023	5
+sdn/nfv	51	2020	2021	2023	6
+mitigation/response	52	2020	2022	2024	7
+smart city/home	57	2021	2022	2023	8
+false alarm reduction	81	2020	2022	2024	9
+lightweight models	158	2022	2023	2024	10
+privacy preservation	185	2021	2023	2024	11
+iot	467	2021	2023	2024	12
+non-iid data	17	2022	2024	2024	13
+scalability	17	2022	2024	2024	14
+zero trust	18	2023	2024	2024	15

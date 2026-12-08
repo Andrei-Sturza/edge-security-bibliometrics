@@ -1,0 +1,8 @@
+label	rcentrality	rdensity	freq	quadrant	centrality	density
+iot	7.0000	5.0000	1800	Motor	2.2423	3.4365
+privacy preservation	6.0000	2.0000	955	Basic	1.5054	1.8910
+5g/6g	5.0000	7.0000	309	Motor	1.1421	3.7996
+rnn/lstm	2.0000	3.0000	278	Emerging or declining	0.9142	2.4332
+latency/overhead	4.0000	6.0000	270	Motor	1.1364	3.5425
+sdn/nfv	3.0000	4.0000	205	Niche	1.0201	2.6436
+energy efficiency	1.0000	1.0000	141	Emerging or declining	0.5550	1.6517

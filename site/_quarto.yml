@@ -1,0 +1,53 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Edge Security Bibliometrics"
+  description: "Reproducible bibliometric investigation: attack detection in edge and fog computing (2015–2024)"
+  repo-url: "https://github.com/Andrei-Sturza/edge-security-bibliometrics"
+  repo-actions: [source, issue]
+  page-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: methodology.qmd
+        text: Methodology
+      - href: prisma.qmd
+        text: PRISMA
+      - href: performance.qmd
+        text: Performance analysis
+      - href: synthesis.qmd
+        text: Science mapping
+      - href: reading-list.qmd
+        text: Reading list
+      - href: reproducibility.qmd
+        text: Reproducibility
+    right:
+      - icon: github
+        href: "https://github.com/Andrei-Sturza/edge-security-bibliometrics"
+  page-footer:
+    left: "Andrei Sturza · Methodology of Research, AIDC, West University of Timișoara · 2026"
+    right: "Code MIT · data: Semantic Scholar, OpenAlex (CC0)"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    fig-align: center
+    lightbox: true
+    df-print: kable
+    code-overflow: wrap
+
+bibliography: references.bib
+link-citations: true
+
+execute:
+  echo: false
+  warning: false
+  freeze: auto
+
+jupyter: python3

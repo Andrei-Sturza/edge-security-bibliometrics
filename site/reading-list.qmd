@@ -1,0 +1,42 @@
+---
+title: "From the maps to the next step"
+subtitle: "Documents to read in full and sources to keep watching"
+---
+
+```{python}
+from _common import *
+rl = table("reading_list")
+```
+
+The purpose of the science mapping was to decide what to read next. Each selection rule takes its candidates from
+one map, so every entry can be traced back to a figure:
+
+| Rule | Candidates | Map |
+|---|---|---|
+| **S1 knowledge base** | the 3 most co-cited works of each co-citation cluster | [co-citation network](synthesis.qmd#co-citation-network) |
+| **S2 local backbone** | the 8 papers with the most citations from inside the corpus | [historiograph](synthesis.qmd#historiograph) |
+| **S3 research fronts** | the 2 papers with the highest normalised impact in each coupling cluster (≥ 5 papers) | [coupling map](synthesis.qmd#research-fronts-coupling-map) |
+| **S4 project niche** | empirical papers combining at least two of: containers/orchestration, physical test bed, response mechanism | positioning (RO5) |
+
+The rules give **`{python} len(rl)` documents** after removing duplicates. They are mechanical, so a short abstract
+check comes before the full-text reading (for example, one S4 entry is about large cloud Kubernetes clusters rather
+than the edge).
+
+```{python}
+out = rl.copy()
+out["Year"] = out.year.astype("Int64")
+out["ref"] = [r.ref if not r.in_corpus else f"{r.ref.split(',')[0].strip().title()} ({r.ref.split(',')[1].strip()})" for r in out.itertuples()]
+md(out[["n", "rule", "group", "ref", "Year", "title", "evidence"]].rename(columns={
+   "n": "#", "rule": "Rule", "group": "From", "ref": "Paper", "title": "Title", "evidence": "Evidence"}))
+```
+
+## Sources to keep watching
+
+The ten Bradford core sources with the highest local h-index. Papers in my exact niche appear in very different
+places (IEEE Access, ACM Transactions on Sensor Networks, ICC, SEC, UEMCON), so a saved query works better for them
+than following particular journals.
+
+```{python}
+w = table("sources_to_watch")
+md(w[["SO", "Articles", "TC", "h_index"]].rename(columns={"SO": "Source", "TC": "Citations", "h_index": "h (local)"}))
+```

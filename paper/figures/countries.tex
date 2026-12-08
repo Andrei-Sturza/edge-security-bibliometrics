@@ -1,0 +1,15 @@
+\documentclass[border=2pt]{standalone}
+\input{common}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=7.4cm,height=6.0cm, xbar stacked, bar width=7pt, xmin=0, xmax=230,
+  ytick=data, yticklabels from table={\datadir/countries.dat}{Country}, y tick label style={font=\scriptsize},
+  xlabel={Papers (corresponding author's country)}, xmajorgrids, enlarge y limits=0.06,
+  legend style={draw=none,fill=none,font=\scriptsize,at={(0.98,0.03)},anchor=south east}, legend cell align=left]
+\addplot[fill=c1, draw=white, line width=0.8pt] table[x=SCP, y expr=\coordindex]{\datadir/countries.dat};
+\addlegendentry{SCP (single country)}
+\addplot[fill=c2, draw=white, line width=0.8pt] table[x=MCP, y expr=\coordindex]{\datadir/countries.dat};
+\addlegendentry{MCP (multiple countries)}
+\end{axis}
+\end{tikzpicture}
+\end{document}
