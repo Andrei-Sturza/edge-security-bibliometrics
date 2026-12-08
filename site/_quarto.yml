@@ -6,6 +6,7 @@ website:
   title: "Edge Security Bibliometrics"
   description: "Reproducible bibliometric investigation: attack detection in edge and fog computing (2015–2024)"
   repo-url: "https://github.com/Andrei-Sturza/edge-security-bibliometrics"
+  repo-subdir: site
   repo-actions: [source, issue]
   page-navigation: true
   navbar:
