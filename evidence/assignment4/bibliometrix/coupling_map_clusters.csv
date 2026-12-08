@@ -1,0 +1,49 @@
+"group","freq","centrality","impact","label_cluster","color","label","items","rcentrality","rimpact"
+1,95,0.344282211439262,3.66164252719994,1,"#E41A1C80","iot - conf 30.5%
+lightweight models - conf 42.6%
+unsw-nb15 - conf 69%","moustafa n, 2021, sustainable cities and society 18.27
+javeed d, 2024, ieee internet of things journal 8.15
+sharmila b, 2023, cybersecurity 7.52
+alrashdi i, 2019, computing and communication workshop and conference 7.24
+almiani m, 2020, simulation modelling practice and theory 6.99
+kareem ss, 2022, sensors 6.82
+saiyedand mf, 2024, ieee transactions on machine learning in communications and networking 5.61
+tawfik m, 2024, plos one 4.8
+adjewa f, 2024, international conference on wireless and mobile computing, networking and communications 4.71
+deng x, 2023, ieee transactions on network and service management 4.52",4,2
+2,70,0.323069982757399,3.92558729991302,2,"#377EB880","federated learning - conf 82.1%
+privacy preservation - conf 62.3%
+iot - conf 19.8%","bhavsar m, 2024, ieee access 15.03
+jithish j, 2023, ieee access 11.52
+agrawal s, 2021, computer communications 10.81
+sáez-de-cámara x, 2023, computers & security 8.36
+popoola si, 2021, ieee internet of things journal 7.3
+zhao r, 2023, ieee internet of things journal 7.26
+tariq n, 2024, journal of cloud computing 6.79
+ferrag ma, 2021, ieee access 6.62
+xiang h, 2024, acm trans. multim. comput. commun. appl. 5.98
+liu h, 2021, ieee transactions on vehicular technology 5.78",2,4
+3,99,0.334704727425137,2.82265272269472,3,"#4DAF4A80","iot - conf 36.2%
+lightweight models - conf 27.9%
+feature selection - conf 35%","abdullahi m, 2022, electronics 11.3
+arisdakessian s, 2023, ieee internet of things journal 9.78
+rathore s, 2019, journal of network and computer applications 7.01
+rathore s, 2018, applied soft computing 4.59
+alzubi oa, 2022, electronics 4.51
+sha k, 2020, digital communications and networks 4.13
+chang vic, 2022, future internet 3.99
+mohamed d, 2023, journal of cloud computing 3.95
+mahadevappa p, 2024, methodsx 3.89
+araujo-filho pfd, 2023, ieee transactions on network and service management 3.89",3,1
+4,36,0.320625641810098,3.6737098170537,4,"#984EA380","iot - conf 13.6%
+lightweight models - conf 16.4%
+botnet - conf 60%","yang xk, 2021, ieee/caa journal of automatica sinica 7.72
+eskandari m, 2020, ieee internet of things journal 6.59
+gyamfi e, 2022, sensors 6.3
+hasan t, 2023, ieee transactions on network science and engineering 5.79
+li y, 2022, ieee internet of things journal 5.7
+tekin n, 2022, internet of things 4.69
+jia y, 2020, ieee internet of things journal 4.47
+alshehri ms, 2024, ieee access 4.35
+nie l, 2022, ieee transactions on computational social systems 4.3
+wu y, 2023, ieee internet of things journal 4.26",1,3

@@ -1,0 +1,66 @@
+"groups","words","name_full","n","centrality","density","rcentrality","rdensity","name","color","freq","fuzzy_cardinality"
+1,"iot 13.4
+lightweight models 4.8
+ddos 4.4
+feature selection 2.7
+false alarm reduction 2.6
+real-time detection 2.5
+network traffic classification 2
+random forest 1.7
+botnet 1.6
+unsw-nb15 1.5","iot
+lightweight models
+ddos",47,1.29549176180631,11.2667979947519,5,2,"iot","#E41A1C80",1792,351.497489753472
+2,"privacy preservation 8.7
+federated learning 7
+industrial iot 3.6
+rnn/lstm 3.6
+cnn 3.4
+blockchain 3.4
+vehicular networks 3
+mitigation/response 2.6
+deep learning 2.5
+healthcare/iomt 2.4","privacy preservation
+federated learning
+industrial iot",27,1.33457593311522,8.53013693611313,6,1,"privacy preservation","#377EB880",1121,265.376714082164
+3,"malware 9.1
+smart city/home 7.1
+sdn/nfv 6.3
+energy efficiency 5.8
+collaborative ids 4.8
+cloud computing 4.1
+edge ai 3.3
+offloading 3
+raspberry pi 2.2
+model aggregation 1.5","malware
+smart city/home
+sdn/nfv",20,0.550877701189261,13.560947552022,4,4,"malware","#4DAF4A80",427,178.466562890377
+4,"5g/6g 10.6
+cloud security 7.4
+authentication/access control 6.9
+reinforcement learning 4.9
+online learning/concept drift 4.3
+zero trust 3.2
+encryption 2.9
+resource allocation 1.6
+real-time processing 1.6
+quality of service 1.5","5g/6g
+cloud security
+authentication/access control",20,0.333089097148337,16.3835064076136,2,6,"5g/6g","#984EA380",309,143.914987994761
+5,"latency/overhead 11.4
+autoencoder 7.5
+zero-day 5.2
+non-iid data 3.5
+unsupervised learning 3.4
+generative adversarial networks 2.8
+model compression 2.6
+attention mechanism 2.3
+transfer learning 2.2
+smart agriculture 2.2","latency/overhead
+autoencoder
+zero-day",19,0.367421312528394,14.4646514080331,3,5,"latency/overhead","#FF7F0080",270,120.683426005975
+6,"ton_iot 22.2
+scalability 22.2
+detection accuracy 6.6","ton_iot
+scalability
+detection accuracy",3,0.0924136321195145,11.603229527105,1,3,"ton_iot","#A6562880",39,36.06081927325

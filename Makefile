@@ -1,8 +1,9 @@
 # Reproduce the whole investigation:  make all
 # Individual steps can be run on their own (they read the previous step's output).
 PY ?= python
+LATEXMK ?= latexmk -pdf -interaction=nonstopmode -halt-on-error
 
-.PHONY: all data search screen enrich corpus analysis figures tables site test clean
+.PHONY: all data search screen enrich corpus analysis figures tables bibliometrix paper site test clean
 
 all: data analysis tables figures
 
@@ -24,6 +25,10 @@ figures: tables     ## 6  networks / flows (matplotlib) + pgfplots figures (LaTe
 	  pdflatex -interaction=nonstopmode -halt-on-error $$f.tex > /dev/null || exit 1; done; rm -f *.aux *.log
 tables:            ## 7  LaTeX tables and PRISMA numbers
 	$(PY) scripts/07_paper_tables.py
+bibliometrix:      ## Assignment 4 figures (R, bibliometrix) -> evidence/assignment4/bibliometrix
+	Rscript r/bibliometrix_analysis.R
+paper:             ## Assignment 4 paper (IEEEtran)
+	cd paper && $(LATEXMK) main.tex
 site:              ## Assignment 5 website (Quarto)
 	$(PY) scripts/08_site_assets.py
 	cd site && quarto render

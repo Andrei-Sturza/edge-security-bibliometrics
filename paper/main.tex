@@ -1,0 +1,510 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,multirow,array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\input{generated/prisma}
+\makeatletter\newcommand{\inputtab}[1]{\@@input #1 }\makeatother
+
+\definecolor{c1}{HTML}{257DE0}\definecolor{c2}{HTML}{F47230}\definecolor{c3}{HTML}{00B894}
+\definecolor{c4}{HTML}{F2A600}\definecolor{c7}{HTML}{6A4CE2}\colorlet{gr}{black!60}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+% float placement tuned for a figure-heavy two-column paper
+\renewcommand{\topfraction}{0.92}\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.06}\renewcommand{\floatpagefraction}{0.75}
+\renewcommand{\dbltopfraction}{0.92}\renewcommand{\dblfloatpagefraction}{0.75}
+\setcounter{topnumber}{3}\setcounter{bottomnumber}{2}\setcounter{totalnumber}{5}\setcounter{dbltopnumber}{3}
+
+\begin{document}
+
+\title{Science Mapping of Attack Detection at the Edge:\\ Selecting the Sources for a Raspberry Pi/Kubernetes Test Bed}
+
+\author{\IEEEauthorblockN{Andrei Sturza}
+\IEEEauthorblockA{AIDC, West University of Timi\c{s}oara, Romania\\
+Email: andrei.sturza04@e-uvt.ro}}
+
+\maketitle
+
+\begin{abstract}
+My previous report measured the volume of the literature on attack detection in edge and fog computing. This one studies its structure, in order to decide which sources my Raspberry Pi/Kubernetes test bed should build on. I re-ran the documented Semantic Scholar query on 8 December 2026 (1,338 records, 1,107 papers after screening), enriched the corpus with OpenAlex affiliations, references and keywords, and ran the analyses of the bibliometrix workflow, with the emphasis on its \textsc{Synthesis} menu. The field is young and still in its growth phase (logistic fit: about a fifth of its projected size reached by 2024). Its knowledge base has three traditions, benchmark datasets with federated learning, fog/edge security foundations, and IoT intrusion detection surveys, and its local backbone is a set of 2016--2020 fog IDS papers. The thematic map shows privacy preservation with federated learning as a basic theme, 5G/6G security and detection overhead as dense, specialised themes, and IoT detection as the largest theme. The systems topics of my project (Raspberry Pi, host-based detection, collaborative IDS) stay together in a medium-sized theme near the centre of the map, and mitigation has no theme of its own. Production is concentrated in China, India and the USA, while collaboration is fragmented into small groups. Four traceable selection rules turn these maps into a 35-entry reading list and ten core sources to watch for the next, full-text stage.
+\end{abstract}
+
+\begin{IEEEkeywords}
+science mapping, bibliometrix, thematic map, co-citation, edge computing, intrusion detection, Kubernetes
+\end{IEEEkeywords}
+
+%=====================================================================
+\section{Introduction}
+%=====================================================================
+
+Edge computing moves processing from distant data centres to the devices that produce the data \cite{Shi2016,Bonomi2012}. For workloads such as video analytics or industrial monitoring this cuts latency and keeps a service running when the cloud link degrades, but it also replaces a few protected servers with many small, exposed nodes. A single compromised node can become the entry point to the rest of the infrastructure \cite{Roman2016}. My project for this semester is a small, physical test bed for exactly this problem: a bare-metal cluster of Raspberry Pi nodes, orchestrated by Kubernetes, on which attacks are injected on purpose, detected from node, container and network metrics, and mitigated through the orchestrator, while the nodes keep running realistic workloads \cite{Sturza2026a}. The difficulty is that monitoring and defence compete for the same scarce resources as the applications they protect, and that heavy legitimate workloads can look like attacks.
+
+In Assignment 3 \cite{Sturza2026b} I built a reproducible search and measured the literature quantitatively: how much is published, by whom, where, and with what impact. Those numbers answered \emph{how big} the field is, not \emph{how it is organised}. They also left open the question that matters for my next step: out of more than a thousand papers, which ones should I actually read in full, and which journals and conferences should I keep watching? Science mapping answers this kind of question. Co-word analysis shows the themes of a field and how they relate \cite{Callon1991,Cobo2011}, co-citation and the historiograph show its intellectual roots \cite{Small1973,Garfield2004}, and collaboration networks show its social structure \cite{Zupic2015,Donthu2021}. The bibliometrix package and its web interface biblioshiny group these techniques in the \textsc{Synthesis} part of their Search--Appraisal--Analysis--Synthesis (SAAS) workflow \cite{Aria2017,Aria2026}.
+
+This report is still documentation, not research on the test bed itself. Its purpose is to understand the qualities of my dataset and to pick the most relevant sources. I formulated four questions:
+\begin{IEEEdescription}[\IEEEsetlabelwidth{SQ4}]
+\item[SQ1] \emph{Conceptual structure.} Which themes structure research on attack detection at the edge, how central and developed are they, and how did they change between 2015 and 2024? Where do the topics of my project (containers and orchestration, physical test beds, mitigation) sit?
+\item[SQ2] \emph{Intellectual structure.} Which works form the knowledge base of the field, which research traditions do they represent, and how did the corpus build on itself over time?
+\item[SQ3] \emph{Social structure.} Which research groups, institutions and countries produce this research, and how do they collaborate?
+\item[SQ4] \emph{Selection.} Which sources form the core of the field, and which documents should be read in full in the next step?
+\end{IEEEdescription}
+
+Compared with Assignment 3, this report adds three things: a corpus enriched with affiliations, countries and complete reference lists, which removes the two main limitations of my earlier report; a systematic pass over the bibliometrix analyses, each kept or rejected for a stated reason; and a reading list in which every entry can be traced back to a figure or a table.
+
+%=====================================================================
+\section{Methodology}
+%=====================================================================
+
+\subsection{Organisation of the Investigation}
+
+Fig.~\ref{fig:workflow} shows the pipeline. It follows the SAAS workflow of biblioshiny \cite{Aria2026} and the steps of the course guideline: scope and search terms, refined query, database, screening and export, cleaning, and analysis. Two steps are new compared with Assignment 3: the enrichment of the corpus with OpenAlex, and a final selection step that turns the maps into a reading list. Every step is a script, so the whole chain can be re-run with one command (the repository is the subject of Assignment 5).
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=4mm and 3.5mm, font=\footnotesize,
+  stage/.style={rectangle, rounded corners=2pt, draw=#1, fill=#1!8, line width=0.7pt, align=center,
+    minimum height=13mm, text width=26mm, inner sep=2pt},
+  outbox/.style={rectangle, draw=black!35, fill=white, align=center, text width=26mm, inner sep=2pt, font=\scriptsize},
+  arr/.style={-{Stealth[length=2.2mm]}, line width=0.7pt, black!60},
+  lab/.style={font=\scriptsize\bfseries, text=black!55}]
+\node[stage=c1] (s1) {\textbf{1 Search}\\ keyword matrix (ACM CCS, IEEE Thesaurus) $\to$ core query};
+\node[stage=c1, right=of s1] (s2) {\textbf{2 Appraisal}\\ rules R1--R3, title/abstract screening EC1--EC3};
+\node[stage=c3, right=of s2] (s3) {\textbf{3 Enrichment}\\ OpenAlex: affiliations, countries, references, keywords};
+\node[stage=c3, right=of s3] (s4) {\textbf{4 Preparation}\\ keyword synonyms, venue series, author IDs, 71-term tags};
+\node[stage=c2, right=of s4] (s5) {\textbf{5 Analysis}\\ overview, sources, authors, documents (performance)};
+\node[stage=c2, below=15mm of s5] (s6) {\textbf{6 Synthesis}\\ conceptual, intellectual and social structure};
+\node[stage=c7, left=of s6] (s7) {\textbf{7 Selection}\\ rules S1--S4 $\to$ reading list, sources to watch};
+\node[stage=gr, left=of s7, text width=26mm] (s8) {\textbf{Next step}\\ full-text reading, then the virtual test bed (O1)};
+\node[outbox, below=2mm of s1] (o1) {Semantic Scholar bulk API, 8 Dec 2026: \prismaidentified\ records};
+\node[outbox, below=2mm of s2] (o2) {\prismaincluded\ papers, every decision stored};
+\node[outbox, below=2mm of s3] (o3) {\oamatched\ matched (99.0\%), \oacited\ cited works};
+\node[outbox, below=2mm of s4] (o4) {Scopus-layout CSV for biblioshiny / VOSviewer};
+\draw[arr] (s1) -- (s2); \draw[arr] (s2) -- (s3); \draw[arr] (s3) -- (s4); \draw[arr] (s4) -- (s5);
+\draw[arr] (s5) -- (s6); \draw[arr] (s6) -- (s7); \draw[arr] (s7) -- (s8);
+\begin{scope}[on background layer]
+\node[fit=(s1)(s2)(o1)(o2), draw=c1!50, dashed, rounded corners=3pt, inner sep=2.5mm, label={[lab]above:SEARCH \& APPRAISAL (as in Assignment 3, re-run)}] {};
+\node[fit=(s3)(s4)(o3)(o4), draw=c3!60, dashed, rounded corners=3pt, inner sep=2.5mm, label={[lab]above:DATA QUALITY (new)}] {};
+\node[fit=(s5)(s6), draw=c2!60, dashed, rounded corners=3pt, inner sep=2.5mm, label={[lab]above:ANALYSIS \& SYNTHESIS}] {};
+\end{scope}
+\end{tikzpicture}
+\caption{Workflow of the investigation. Blue: search and appraisal, re-run from the documented protocol of Assignment 3; green: data quality steps added for science mapping; orange: the bibliometrix analysis and synthesis menus; violet: the step that turns the maps into a reading list.}
+\label{fig:workflow}
+\end{figure*}
+
+\subsection{Keywords, Thesaurus and Main Corpus}
+
+The search terms are unchanged from Assignment 3, because the point of a documented protocol is that it can be repeated. They come from two controlled vocabularies, the ACM Computing Classification System 2012 \cite{ACMCCS} (\emph{Security and privacy $\to$ Intrusion/anomaly detection and malware mitigation}) and the IEEE Thesaurus \cite{IEEEThesaurus} (edge, fog and multi-access edge computing, intrusion and anomaly detection, containers). They are organised in a keyword matrix with six columns: A edge environment, B detection, C security context, D containers and orchestration, E response, F constraints and test bed. Terms are joined with OR inside a column and with AND between columns. Columns A--C form the core query; D--F only size the niche of my project. Because ``anomaly detection'' alone also matches fault, video and sensor-drift studies, it enters the query only next to a column-C term:
+\begin{center}\footnotesize
+A \texttt{AND} ( B \texttt{OR} (``anomaly detection'' \texttt{AND} C) )
+\end{center}
+The boundaries are also unchanged: 2015--2024 (ten complete years, excluding 2025 and 2026), journal articles, conference papers and reviews, English, and the cyber-security of computing and network systems as subject.
+
+\subsection{Database and Queries}
+
+The query runs on Semantic Scholar \cite{Kinney2023} through the bulk-search endpoint of its Academic Graph API, the same database as before; the mapped Scopus (\texttt{TITLE-ABS-KEY}) and Web of Science (\texttt{TS=}) strings are kept in the repository, ready for the moment I get e-nformation access. I re-ran every query on 8 December 2026 between 11:03 and 11:06 UTC. Table~\ref{tab:rerun} compares the counts with the values I recorded on 31 October. The differences are small and all in the same direction (records added to the database), which is what a documented query should show after five weeks. The positioning queries were rebuilt from the matrix columns, so their term lists are close to, but not identical with, the October ones, and their counts are only roughly comparable.
+
+\begin{table}[t]
+\caption{Re-run of the Assignment 3 queries (Semantic Scholar, 2015--2024)}
+\label{tab:rerun}
+\centering\footnotesize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Query & 31 Oct & 8 Dec \\
+\midrule
+I0 \; A (all of edge computing) & 60,834 & 61,175 \\
+I1 \; A AND security & 9,184 & 9,278 \\
+I2 \; A AND (B OR bare ``anomaly detection'') & 1,740 & 1,760 \\
+I3 \; core query (adopted) & 1,322 & 1,338 \\
+I3t \; core query with type filter (rejected) & 1,161 & 1,174 \\
+\midrule
+Core AND D (containers) & 30 & 36 \\
+Core AND E (response) & 237 & 220 \\
+Core AND D AND E & 12 & 10 \\
+Core AND D AND E AND F (test bed) & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Semantic Scholar has two gaps that matter for science mapping: in Assignment 3 affiliations existed for under 2\% of the authors, and the records carry neither author keywords nor reference lists that bibliometrix can read. In Assignment 3 these gaps blocked every institution and country analysis and every citation-based map. I therefore matched each included paper to OpenAlex \cite{Priem2022}, an open (CC0) index, first by DOI and, for papers without a DOI, by exact normalised title and year. OpenAlex supplies the institutions and countries of each author, the corresponding author, machine-assigned keywords and the list of cited works. 1,096 of the 1,107 papers matched (1,072 by DOI, 24 by title), 995 of them with affiliations, and 21,254 of the 21,443 distinct cited works could be resolved to an author, year, title and source.
+
+\subsection{Screening and Export}
+
+The eligibility rules of Assignment 3 were applied by script. \emph{R1 document type}: a record stays if it is typed as a journal article, conference paper or review, or is untyped but names its journal or conference; 40 records were removed and 116 kept by the venue rule. \emph{R2 peer review}: 25 records whose only venue is arXiv were removed. \emph{R3 duplicates}: 2 near-identical titles were merged. Of the remaining 1,271 records, every title without security vocabulary, or with words that often signal another field (video, surveillance, fault, patient, fence\dots), was checked against its abstract: 350 records in total. This removed 139 off-topic papers (EC1, e.g.\ video anomaly detection, physical intrusion, predictive maintenance), 17 editorials, retractions and front matter (EC2) and 3 non-English papers (EC3). A second pass over all remaining titles for physical-security wording (obstacle, X-ray, camera, image) found five more off-topic papers, for example railway obstacle ``intrusion'' detection, which the first pass had missed because the title contains a security word. This leaves \prismaincluded\ papers, the same number as my 11 November rebuild. When a decision was doubtful I kept the record, as before. All decisions are stored in a CSV file, which is what makes the manual part of the screening repeatable. The flow follows PRISMA 2020 \cite{Page2021} and is drawn in full on the project website.
+
+The corpus was exported in the Scopus CSV layout, which both biblioshiny and VOSviewer \cite{vanEck2010} read: authors, affiliations, OpenAlex keywords in the \emph{Author Keywords} field, the controlled tags of Assignment 3 in the \emph{Index Keywords} field, and the resolved cited works in the \emph{References} field.
+
+\subsection{Data Preparation}
+
+Science maps are only as good as the strings they count, so this step got more attention than in Assignment 3.
+\begin{itemize}
+\item \emph{Keywords.} OpenAlex assigns 8.9 keywords per paper on average (2,746 distinct). As in the \emph{synonyms} and \emph{terms to remove} options of biblioshiny, I merged 171 variants into 52 canonical terms (e.g.\ \emph{lstm}, \emph{bidirectional lstm} and \emph{gated recurrent unit} into \emph{rnn/lstm}; eight phrasings of resource constraints into \emph{lightweight models}) and removed 46 terms that repeat the search vocabulary itself (\emph{edge computing}, \emph{intrusion detection}, \dots). These terms occur in most papers by construction and would only pull every theme towards the centre of the maps.
+\item \emph{Controlled tags.} The 71-term dictionary of Assignment 3 (methods, attacks, domains, platform and response, datasets) is applied to titles and abstracts again. These tags are less noisy than the machine keywords, so I use them where interpretability matters more than coverage (factorial analysis, the selection rules).
+\item \emph{Sources.} As in my OpenRefine session, conference editions were merged into one series (e.g.\ 4 GLOBECOM and 8 ICC name variants), abbreviations expanded and capitalisation unified.
+\item \emph{Authors.} Author analyses use OpenAlex author identifiers instead of short names. Short names merge different people (``Wang Y.'' is several authors), which in a first run produced a collaboration network led by fictitious authors.
+\end{itemize}
+
+\subsection{Analyses Considered and Why}
+
+I went through the biblioshiny menus and kept the analyses that answer one of the four questions; Table~\ref{tab:analyses} lists them with their settings. All settings are the biblioshiny defaults unless stated otherwise. Several options were looked at and left out. The word cloud and tree map show the same information as the frequency table. \emph{Sources' production over time} adds little when only seven sources have more than ten papers. \emph{Most local cited sources} would need another cleaning round, because the source names of cited works mix proceedings titles and series. The countries' world map needs geographic data, so the same collaboration counts are drawn as a network instead.
+
+\begin{table*}[t]
+\caption{Bibliometrix analyses used in this study, their settings and the question each one answers}
+\label{tab:analyses}
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}P{1.55cm} P{3.7cm} P{5.2cm} Y c@{}}
+\toprule
+Menu & Analysis & Unit / field and settings & Why it matters for this project & SQ \\
+\midrule
+Overview & Main information, annual production, life cycle & all papers; logistic model on annual counts & is the field still growing, i.e.\ will my reading list age fast? & -- \\
+ & Three-field plot & sources -- keywords (DE, cleaned) -- countries & who publishes which topic where & 3, 4 \\
+Sources & Bradford's law, local impact & sources; zones of equal output; h-index in corpus & which journals/conferences are the core to watch & 4 \\
+Authors & Lotka's law, production over time & author IDs; top 10 by papers & is there a stable set of experts to follow? & 3 \\
+ & Affiliations, countries (SCP/MCP) & OpenAlex institutions; country of the first affiliation & where the research is done, how international & 3 \\
+Documents & Global vs.\ local cited documents & TC (Semantic Scholar) vs.\ citations inside the corpus & what the field itself builds on, not only what is popular & 2, 4 \\
+ & Local cited references, RPYS & cited works; 5-year median deviation \cite{Marx2014} & the historical roots of the field & 2 \\
+ & Trend topics & DE cleaned; $\geq 5$ papers, 3 terms/year & which topics are new and which are fading & 1 \\
+\textsc{Synthesis}: & Co-occurrence network & DE cleaned, 50 terms, association strength \cite{vanEck2009}, Louvain \cite{Blondel2008} & how the vocabulary groups into topics & 1 \\
+\ conceptual & Thematic map & DE cleaned, 250 terms, $\geq 5$ per 1,000 docs; Callon centrality/density \cite{Callon1991} & motor, basic, niche and emerging themes; where my topics sit & 1 \\
+ & Thematic evolution & cuts after 2019 and 2022 (as Assignment 3); lineage strength $\geq 0.1$ or two strongest links \cite{Cobo2011,Aria2026} & which themes persist, merge or disappear & 1 \\
+ & Factorial analysis & MCA on the 53 controlled tags in $\geq 20$ papers; average-linkage clusters, $k$ chosen automatically & latent dimensions behind the tag profiles & 1 \\
+\textsc{Synthesis}: & Co-citation network & cited works, 50 most co-cited, Louvain \cite{Small1973} & the knowledge base and its traditions & 2 \\
+\ intellectual & Historiograph & 30 papers with most local citations \cite{Garfield2004} & the citation backbone inside the corpus & 2, 4 \\
+\textsc{Synthesis}: & Collaboration network & authors (50), institutions (40), countries (30) & research groups and how isolated they are & 3 \\
+\ social & Countries' collaboration & country pairs on the same paper & international links & 3 \\
+Clustering & Coupling map & 300 papers \cite{Kessler1963}: the most coupled (figure) or the most cited with $\geq 2$ shared references (table); impact = global citations & current research fronts and their impact & 2, 4 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\subsection{Tools and Reproducibility}
+
+The menus and options of biblioshiny decided which analyses were run and with which settings. Figs.~\ref{fig:annual}--\ref{fig:coupling} were produced with bibliometrix 5.6.0 (R 4.6.2) from the exported corpus, by a script that records every setting. Only the presentation was adapted to the column width (text and marker sizes, label positions, ribbon opacity; titles and logos removed). The tables were computed by the Python scripts of the pipeline, which implement the same definitions (\texttt{biblioAnalysis}, \texttt{bradford}, \texttt{lotka}, \texttt{lifeCycle}, \texttt{thematicMap}, \texttt{thematicEvolution}, \texttt{conceptualStructure}, \texttt{histNetwork}, \texttt{couplingMap}) with a fixed random seed, and were cross-checked against bibliometrix. The counts agree: the same 1,107 papers, 31,724 citations, h-index, 45-source Bradford core and life-cycle fit. The clusterings are randomised and the implementations differ in details, so some clusters differ between a figure and its table; the text says where. The code, the settings and all figures are public.\footnote{Repository: \url{https://github.com/Andrei-Sturza/edge-security-bibliometrics}; website: \url{https://andrei-sturza.github.io/edge-security-bibliometrics/}}
+
+%=====================================================================
+\section{Results}
+%=====================================================================
+
+\subsection{Overview: A Young Field Still in Its Growth Phase}
+
+Table~\ref{tab:main} summarises the corpus. Its headline values agree with Assignment 3, which is a first sign that the re-run is sound: the h-index moves from 86 to 88, the citations from 30,060 to 31,724, and the 2017--2024 growth rate from 59.5\% to 60.8\% a year. The average document is only 3.9 years old, and citations are very skewed (mean 28.7, median 9).
+
+\begin{table}[t]
+\caption{Main information about the corpus (8 December 2026)}
+\label{tab:main}
+\centering\footnotesize
+\begin{tabular}{@{}lr@{}}
+\toprule
+Description & Value \\
+\midrule
+\inputtab{generated/main_info.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+Fig.~\ref{fig:annual} adds the life-cycle model of bibliometrix (\texttt{lifeCycle}), a logistic curve fitted to the annual production. The fit is close ($R^2=0.985$), but its message is not a forecast I would rely on: the model puts the peak of annual output around 2027--2028 and estimates that only about a fifth (22\%) of the field's eventual size had appeared by 2024. With all observations on the rising side of the curve, the saturation level is poorly constrained, so I read the result qualitatively: the field has not slowed down yet. For my project this means two things. The reading list will age quickly, so the search must be repeated before the final paper. And a contribution can still find room, because the field is far from settled.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs_bibliometrix/annual_production.pdf}
+\caption{Annual scientific production (black; \texttt{biblioAnalysis}) with the logistic model fitted by \texttt{lifeCycle} (red). The dashed part is the model's projection, not data.}
+\label{fig:annual}
+\end{figure}
+
+The three-field plot (Fig.~\ref{fig:threefield}) connects the main sources, keywords and countries. Two mega-journals, IEEE Access and the IEEE Internet of Things Journal, feed almost every topic, so a source alone says little about content. The country side is more telling. IoT detection is the largest flow for all three leading countries, but the profiles differ: Indian papers lean towards DDoS detection and false alarm reduction, while Chinese and US papers carry a higher share of privacy-preserving and federated learning work (14--15\% and 11\% of their keyword links, against 10\% for India).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs_bibliometrix/three_field.pdf}
+\caption{Three-field plot (\texttt{threeFieldsPlot}): the ten most productive sources (SO, left), the twelve most frequent cleaned keywords (DE, middle) and the ten most productive countries (AU\_CO, right). Ribbon width is the number of papers linking the two items.}
+\label{fig:threefield}
+\end{figure*}
+
+\subsection{Sources: A Large Bradford Core}
+
+Bradford's law \cite{Bradford1934} splits the sources into three zones that each publish about a third of the papers. In a mature field the first zone holds a handful of journals; here it holds 45 sources, followed by 196 in the second zone and 368 in the third (Fig.~\ref{fig:bradford}). In other words, a third of the literature is spread over 45 venues and the rest is almost one paper per venue. This matches the fragmentation I measured in Assignment 3 and has a practical consequence: watching two or three journals will not keep me up to date. Table~\ref{tab:sources} ranks the core sources by their local impact. The IEEE Internet of Things Journal and IEEE Transactions on Industrial Informatics combine a solid output with the highest citations per paper (90 and 103), while the two large IEEE conferences, GLOBECOM and ICC, publish many papers that are rarely cited (11 and 14 citations per paper).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs_bibliometrix/bradford.pdf}
+\caption{Bradford's law (\texttt{bradford}): cumulative papers against the logarithm of the source rank, with the fitted line (dashed) and the three zones. The seven papers without a source name are counted as one source.}
+\label{fig:bradford}
+\end{figure}
+
+\begin{table}[t]
+\caption{Core sources (Bradford zone 1) ranked by local h-index}
+\label{tab:sources}
+\centering\scriptsize
+\begin{tabularx}{\columnwidth}{@{}Y r r r r@{}}
+\toprule
+Source & Papers & TC & h & TC/paper \\
+\midrule
+\inputtab{generated/sources.tex}
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Authors, Affiliations and Countries}
+
+\emph{Productivity.} Lotka's law \cite{Lotka1926} expects about 61\% of the authors of a field to publish a single paper. Here the share is 87.9\%, and the observed curve falls much faster than the inverse-square law (Fig.~\ref{fig:lotka}; fitted exponent 3.8 instead of 2). Only three authors reach seven or more papers. (bibliometrix counts 3,666 authors, because it includes those without an OpenAlex identifier; Table~\ref{tab:main} counts the 3,477 identified ones, 87.6\% of them with one paper.) There is no stable group of experts that dominates the topic. Most authors pass through it with one or two papers, usually as part of a broader IoT or networking agenda.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs_bibliometrix/lotka.pdf}
+\caption{Lotka's law (\texttt{lotka}): share of authors by number of papers, observed (black), theoretical with exponent 2 (red, dashed) and fitted with exponent 3.8 (blue).}
+\label{fig:lotka}
+\end{figure}
+
+\emph{Production over time.} Fig.~\ref{fig:authorstime} follows the ten most productive authors. Two patterns stand out. The early fog-computing authors (F.~Lin and X.~An) were active in 2018--2019 and then stopped, while P.~Kumar and M.~Guizani have published every year since 2020 and F.~R.~Yu every year in 2021--2023. The citations per year (shade) are highest for the 2021 papers of N.~Moustafa and M.~Alazab. In this field, influence comes from single highly cited papers rather than from long publication records.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs_bibliometrix/authors_over_time.pdf}
+\caption{Production over time of the ten authors with the most papers (\texttt{authorProdOverTime}, OpenAlex author identifiers). Dot size: papers in the year; shade: citations per year.}
+\label{fig:authorstime}
+\end{figure}
+
+\emph{Groups.} Louvain clustering of the co-authorship network of the 50 most productive authors gives small, separate groups; Table~\ref{tab:groups} lists the largest. Thanks to the OpenAlex affiliations, the groups can now be placed. The Kumar--Guizani--Garg group (NIT Raipur and partners in Canada) is the most productive; the Moustafa group at UNSW Canberra is the most cited per paper, through the TON\_IoT test bed and datasets \cite{Moustafa2021}; the Yu--Chamola group at Carleton University works on edge-intelligence intrusion detection for intelligent transportation. One small group is directly relevant to my project: A.~D.~Jurcut and E.~Gyamfi (University College Dublin) wrote the review of MEC-based IoT intrusion detection \cite{Gyamfi2022}. The only paper that combines containers, a response mechanism and a physical test bed \cite{Imrith2020} comes from the same network: its authors are at University College Dublin and the University of Mauritius, and two of them, P.~Ranaweera and M.~Liyanage, co-authored with Jurcut the MEC security survey I used in Assignment 2.
+
+\begin{table*}[t]
+\caption{The largest research groups (Louvain clusters of the co-authorship network; papers with at least one member)}
+\label{tab:groups}
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}Y l l r r c@{}}
+\toprule
+Lead authors (papers) & Most frequent institution & Countries & Papers & Citations & Years \\
+\midrule
+\inputtab{generated/groups.tex}
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\emph{Institutions and countries.} The most productive institutions are SRM Institute of Science and Technology (19 papers), Vellore Institute of Technology (14), Deakin University, Shanghai Jiao Tong University and the State Grid Corporation of China (12 each). Vellore and Deakin publish far more cited work (1,029 and 717 citations) than SRM (230) or State Grid (82). Fig.~\ref{fig:countries} shows the country of the first affiliation of each paper, which stands for the corresponding author because the export carries no correspondence address. China (217 papers), India (202) and the USA (128) produce about half of the corpus, but they collaborate very differently. Only 17\% of the US papers have co-authors from another country, against 34\% for China and 26\% for India. Some smaller producers are much more international: 67\% for Pakistan, 61\% for the United Kingdom, 54\% for Egypt and Italy. The papers of Australia and the UK are also cited more (115 and 61 citations per paper, against 22--30 for the three leaders).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs_bibliometrix/countries_scp_mcp.pdf}
+\caption{The 15 most productive countries (\texttt{biblioAnalysis}; country of the first affiliation), split into single-country (SCP) and multiple-country (MCP) publications.}
+\label{fig:countries}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs_bibliometrix/country_collaboration.pdf}
+\caption{Country collaboration network (\texttt{networkPlot}): 30 countries, association strength, Louvain clusters. Node size: number of collaboration links; dashed lines join different clusters.}
+\label{fig:countrynet}
+\end{figure}
+
+The country network (Fig.~\ref{fig:countrynet}) has four communities. India and the USA form one (blue) with Saudi Arabia, Australia, Pakistan, Egypt, Ireland and Iraq. China forms a separate one (red) with Japan, Taiwan, Turkey and Hong Kong. The United Kingdom and Canada are grouped (green) with the United Arab Emirates, Jordan, Malaysia, Singapore, Sweden and Algeria. The strongest pairs are China--USA (25 papers), Australia--China (19) and India--USA (16). The European countries do not form a community of their own: Spain, Italy, Greece, Germany, France and Portugal are grouped with South Korea, Vietnam and Brazil (violet), while Ireland belongs to the India--USA community.
+
+\subsection{Documents and References}
+
+\emph{Global versus local citations.} The most cited papers globally are the TON\_IoT dataset paper (828 citations), a federated IDS review and a recurrent-network IDS \cite{Moustafa2021}. Counting only citations from inside the corpus (Table~\ref{tab:local}) gives a different list: the papers the field itself builds on are 2016--2020 intrusion detection designs for fog nodes, led by Khater et al.'s lightweight perceptron IDS \cite{Khater2019}, Passban IDS \cite{Eskandari2020} and Prabavathy et al.'s cognitive fog IDS \cite{Prabavathy2018}. Khater et al.\ have 114 global citations but are cited by 36 corpus papers, a local-to-global ratio of 32\%, the highest among the top papers. A paper that is cited mostly by the specialised community is a better reading candidate than one cited by the whole IoT world.
+
+\begin{table}[t]
+\caption{Most locally cited documents (LCS: citations from corpus papers; TC: all citations)}
+\label{tab:local}
+\centering\scriptsize
+\begin{tabularx}{\columnwidth}{@{}l Y r r@{}}
+\toprule
+Paper & Title & LCS & TC \\
+\midrule
+\inputtab{generated/local_cited.tex}
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{Historical roots.} The reference publication year spectroscopy (Fig.~\ref{fig:rpys}) counts the citations to all cited works by the year in which those works appeared \cite{Marx2014}. Above the steady rise driven by recent work, the peaks against the five-year median (red) mark the roots of the field. Apart from small early peaks with few citations (1992, 1994), they are 1997 (the LSTM paper, cited by 20 corpus papers), 2002 (SMOTE, used against class imbalance, and early k-NN intrusion detection) and, most clearly, 2009, the year of the NSL-KDD analysis \cite{Tavallaee2009}, cited by 74 papers. The 2020 peak and the fall after it are effects of the end of the series and of the short time recent papers have had to be cited, not findings. The spectroscopy confirms what Assignment 3 found with term counts. The field still depends on a 2009 refinement of the KDD Cup 1999 data, which matters for my project because a physical test bed produces its own data.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs_bibliometrix/rpys.pdf}
+\caption{Reference publication year spectroscopy, 1990--2024 (\texttt{rpys}): citations to works of each year (black) and deviation from the centred five-year median (red, peaks labelled).}
+\label{fig:rpys}
+\end{figure}
+
+\emph{Trend topics.} For each cleaned keyword with at least five papers, Fig.~\ref{fig:trends} places the median publication year and the interquartile range. The oldest topics, traffic monitoring, hidden Markov models and computational efficiency, have a median year of 2019--2020. Collaborative IDS, SDN/NFV and offloading sit in 2021, mitigation in 2022, lightweight models and privacy in 2023, and non-IID data, the CICIDS2017 dataset and zero trust in 2024. Two topics I care about are therefore not fading. Mitigation is a 2022 topic with a range reaching 2024, and lightweight models are among the most recent large topics.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs_bibliometrix/trend_topics.pdf}
+\caption{Trend topics (\texttt{fieldByYear}): median publication year (dot, size $\propto$ papers) and interquartile range of each cleaned keyword; at least five papers, three terms per year.}
+\label{fig:trends}
+\end{figure}
+
+\subsection{Conceptual Structure (SQ1)}
+
+\emph{Co-occurrence network.} The 50 most frequent cleaned keywords form three clusters (Fig.~\ref{fig:cooc}). The red cluster (21 terms) is the detection mainstream: IoT, lightweight models, feature selection, false alarm reduction, real-time detection, the neural models (CNN, RNN/LSTM, autoencoder), the classical learners (random forest, boosting, SVM), class imbalance and the public datasets (UNSW-NB15, NSL-KDD, BoT-IoT). The blue cluster (20 terms) joins privacy preservation and federated learning with the application domains (industrial IoT, vehicles, healthcare, smart grid) and the system-level terms (cloud--edge collaboration, edge AI, collaborative IDS). The green cluster (9 terms) is the smallest and, for my project, the most interesting. It is a \emph{network defence} cluster in which \emph{mitigation/response} sits with DDoS, 5G/6G, SDN/NFV, reinforcement learning, adversarial attacks, zero-day attacks, online learning and explainable AI. In other words, when papers talk about responding to attacks, they do it mostly at the network level (SDN rules, 5G functions), not at the level of hosts or containers. The terms with the highest betweenness are \emph{IoT}, \emph{privacy preservation}, \emph{federated learning} and \emph{DDoS}, which bridge the three clusters.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs_bibliometrix/cooccurrence_network.pdf}
+\caption{Keyword co-occurrence network (\texttt{networkPlot}): 50 cleaned OpenAlex keywords with the most co-occurrences, association strength, Louvain clusters (colours), Fruchterman--Reingold layout. Node size $\propto$ co-occurrences; edges with fewer than three co-occurrences are hidden; dashed edges join different clusters.}
+\label{fig:cooc}
+\end{figure*}
+
+\emph{Thematic map.} The strategic diagram (Fig.~\ref{fig:tm}, Table~\ref{tab:themes}) places the themes by their relevance (centrality: strength of links to other themes) and development (density: strength of internal links) \cite{Callon1991,Cobo2011}. 136 keywords reach the frequency threshold (5 papers). bibliometrix groups them into six themes (Fig.~\ref{fig:tm}), the pipeline into seven (Table~\ref{tab:themes}). The two partitions are equally good (modularity 0.303 in both), but the quadrants also depend on how links are counted: bibliometrix counts each link between two themes once, for the theme of the more frequent term, while the pipeline counts it for both. I therefore separate what both show from what depends on the implementation:
+\begin{itemize}
+\item \emph{Basic theme in both}: \emph{privacy preservation} with federated learning, industrial IoT, blockchain and the application domains. It connects to everything but has a loose internal structure.
+\item \emph{Dense themes in both}: \emph{5G/6G} with cloud security, access control, zero trust and microservices, and \emph{latency/overhead} with autoencoders, zero-day detection, non-IID data and model compression. Their terms are the same in both; they are niche themes in the figure and motor themes in the table.
+\item \emph{IoT} detection, the largest theme, with lightweight models, DDoS, feature selection and false alarm reduction. It is among the two most central themes in both, but less dense in the figure (basic) than in the table (motor).
+\item \emph{Systems theme}: SDN/NFV, collaborative IDS, edge AI, \emph{Raspberry Pi}, \emph{host-based intrusion detection} and \emph{edge gateway} stay together in both. In the figure they belong to a theme labelled \emph{malware}, just inside the motor quadrant; in the table they form a theme of their own, in the niche quadrant at the border with the emerging one.
+\item \emph{Mitigation/response} has no theme of its own in either: it sits in the privacy theme in the figure and with RNN/LSTM, in the emerging-or-declining quadrant, in the table.
+\end{itemize}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs_bibliometrix/thematic_map.pdf}
+\caption{Thematic map (\texttt{thematicMap}) of the cleaned keywords: 250 terms, $\geq 5$ occurrences per 1,000 papers, Louvain clusters, three labels per theme. Bubble size: keyword occurrences of the theme.}
+\label{fig:tm}
+\end{figure}
+
+\begin{table*}[t]
+\caption{Themes found by the pipeline (label = term with the highest combined frequency and PageRank score); the text compares them with Fig.~\ref{fig:tm}}
+\label{tab:themes}
+\centering\footnotesize
+\begin{tabularx}{\textwidth}{@{}l l r r Y@{}}
+\toprule
+Theme & Quadrant & Terms & Occurrences & Next five terms by score \\
+\midrule
+\inputtab{generated/themes.tex}
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+This answers the second half of SQ1. The terms that describe my platform, a physical node (Raspberry Pi), host-level telemetry and cooperation between detectors, stay together in both maps, in a medium-sized theme that is clearly less central than IoT detection and privacy. Containers appear only as \emph{microservices}, inside the 5G/6G theme. Mitigation does not have a theme of its own. A test bed that connects host-level detection on real nodes with orchestrated mitigation would join topics that the literature treats separately, which is a reasonable place for a contribution.
+
+\emph{Thematic evolution.} Fig.~\ref{fig:evolution} follows the themes over the three periods used in Assignment 3 (119, 429 and 559 papers). In 2015--2019 the field is small, with eight themes, among them lightweight detection, collaborative IDS, privacy preservation and early deep learning. By 2020--2022 the \emph{IoT} theme receives links from five of them, \emph{federated learning} becomes a theme of its own next to \emph{privacy preservation}, and \emph{mitigation/response} appears as a small separate theme. In 2023--2024 \emph{federated learning} flows back into \emph{privacy preservation} (lineage strength 0.30, the strongest link between the last two periods), and \emph{DDoS}, \emph{latency/overhead}, \emph{blockchain}, \emph{ICS/SCADA} and \emph{5G/6G} are themes of their own. Four theme labels persist across all three periods: IoT, privacy preservation, lightweight models and real-time detection. The \emph{collaborative IDS} theme, the one closest to my project, exists in the first two periods. In 2023--2024 the term moves into the \emph{lightweight models} theme (lineage strength 0.11), while its edge AI part joins \emph{privacy preservation} (0.15). The \emph{mitigation/response} theme does not survive either: it is absorbed by \emph{latency/overhead} (0.13), together with SDN/NFV, cloud security and threat intelligence. The infrastructure view of cooperating detectors therefore survives, but as a part of the question of running detection on constrained nodes.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs_bibliometrix/thematic_evolution.pdf}
+\caption{Thematic evolution (\texttt{thematicEvolution}), 2015--2019, 2020--2022 and 2023--2024. Ribbon width: lineage strength of the retained links ($\geq 0.1$ or among the two strongest of their source theme); coloured ribbons join themes of the same lineage. Themes without a retained link are not shown.}
+\label{fig:evolution}
+\end{figure*}
+
+\emph{Factorial analysis.} The multiple correspondence analysis of the controlled tags (Fig.~\ref{fig:mca}) explains 35.6\% and 20.3\% of the inertia on the first two dimensions, after the correction that bibliometrix applies (the raw shares are below 5\%, as is usual for MCA on many binary variables). The dimensions read clearly. Dimension~1 separates \emph{benchmark-style} papers (left: k-NN, SVM, random forest, boosting, BoT-IoT, UNSW-NB15, NSL-KDD) from \emph{architecture} papers (right: trust, containers/Kubernetes, blockchain, vehicular networks, 5G/MEC). Dimension~2 separates the recent learning paradigms (top: transformers, federated learning, explainable AI, poisoning) from virtualisation, SDN/NFV, wireless sensor networks and classical machine learning (bottom). The automatic clustering keeps only two clusters: the four classical learners (k-NN, random forest, SVM, decision trees/boosting) and all the other 49 tags. The project's tags sit on both sides: containers/Kubernetes is, after trust, the most extreme term on the architecture side, test bed/prototype, mitigation and host-based telemetry lie near the origin, and \emph{raspberry pi/jetson} lies on the benchmark side. This suggests that in this literature single-board computers are mostly used to deploy and time classifiers trained on public datasets, rather than to generate data.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs_bibliometrix/factorial_map.pdf}
+\caption{Factorial analysis (\texttt{conceptualStructure}, MCA) of the 53 controlled-dictionary tags used by at least 20 papers. Colours and hulls: two average-linkage clusters; round markers: cluster centres.}
+\label{fig:mca}
+\end{figure*}
+
+\subsection{Intellectual Structure (SQ2)}
+
+\emph{Co-citation network.} The 50 most co-cited works form three communities, with 24, 20 and 6 works in bibliometrix (Fig.~\ref{fig:cocit}) and 20, 22 and 8 in the pipeline (Table~\ref{tab:cocit}). The first (C1, red in the figure) is the \emph{benchmark and federated} tradition: the datasets UNSW-NB15 \cite{Moustafa2015}, NSL-KDD \cite{Tavallaee2009}, CICIDS2017 \cite{Sharafaldin2018}, BoT-IoT and N-BaIoT, the federated averaging paper \cite{McMahan2017} and the federated IDS papers built on it. The second (C2, blue) is the \emph{edge and fog security} tradition: the fog computing paper of Bonomi et al.\ \cite{Bonomi2012}, the threat survey of Román et al.\ \cite{Roman2016}, and the first fog IDS designs \cite{Diro2018,Khater2019}. The third (C3, green) holds the \emph{IoT intrusion detection surveys} \cite{Zarpelao2017}. The borders depend on the implementation: the edge computing vision paper \cite{Shi2016} and Passban IDS \cite{Eskandari2020} are in the first community in the figure but in C2 in the table, and three early learning-based IDS papers are in the second community in the figure but in C3 in the table. The three communities are tightly interlinked, but the second is the one whose works come from the same community as my corpus. The first is the methodological toolbox borrowed from general network security and machine learning.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs_bibliometrix/cocitation_network.pdf}
+\caption{Co-citation network (\texttt{networkPlot}) of the 50 most co-cited works: association strength, Louvain clusters (colours). Node size $\propto$ co-citations. Labels: first author and publication year as indexed by OpenAlex; a final number separates works with the same label.}
+\label{fig:cocit}
+\end{figure*}
+
+\begin{table}[t]
+\caption{Co-citation clusters of the pipeline: size, most co-cited works, median year}
+\label{tab:cocit}
+\centering\scriptsize
+\begin{tabularx}{\columnwidth}{@{}l r Y r@{}}
+\toprule
+Cl. & Works & Most co-cited (first author, year) & Year \\
+\midrule
+\inputtab{generated/cocitation.tex}
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\emph{Historiograph.} The direct citations among the 30 most locally cited papers (Fig.~\ref{fig:hist}) show how the corpus built on itself. Hosseinpour et al.'s 2016 fog IDS is the earliest node. A 2018 layer of fog and edge detection papers (Diro, An, Prabavathy, Rathore, Lin) is followed by Khater et al.\ (2019), the most locally cited paper, and by a 2020 layer (Eskandari, Sadaf, Souza, Pacheco, Samy, Chen). From 2021 the nodes thin out: the newer papers cite the 2018--2020 layer, but few of them are cited back inside the corpus yet. Three papers of 2020 that belong to the top 30 by local citations are missing from the figure, among them Almiani et al., with 23 in Table~\ref{tab:local}: bibliometrix matches references by author, title and year, and OpenAlex dates these papers 2019. The backbone of the field is therefore a compact 2016--2020 literature on intrusion detection \emph{at fog nodes}, which is the closest to my test bed and still the most cited inside the field.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs_bibliometrix/historiograph.pdf}
+\caption{Historiograph (\texttt{histNetwork}, \texttt{histPlot}) of the 30 most locally cited papers, placed by publication year. Lines are direct citations between them.}
+\label{fig:hist}
+\end{figure*}
+
+\emph{Research fronts.} Co-citation looks backwards; bibliographic coupling of recent, cited papers shows the current fronts \cite{Kessler1963}. The coupling map of bibliometrix (Fig.~\ref{fig:coupling}) selects the 300 papers with the most coupling links and finds four clusters; the pipeline (Table~\ref{tab:coupling}) takes the 300 most cited papers and finds six. Two results hold in both. \emph{Federated and privacy-preserving detection} is the front with the highest impact (70 papers in the figure; C1, 67 papers in the table), although it is the most central one only in the table. The cluster with the lowest impact is the one with most of the Raspberry Pi and multilayer perceptron papers (99 papers in the figure; C3, 51 papers, in the table). This is the part of the literature that is most similar to my project and the least rewarded by citations. The other IoT detection papers form two clusters in the figure, a large one around UNSW-NB15 that contains the TON\_IoT work \cite{Moustafa2021} and a small one on botnets, and four in the table, where C4 (SDN/NFV, feature selection and DDoS, also led by the TON\_IoT work) has almost the same impact as the federated front.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs_bibliometrix/coupling_map.pdf}
+\caption{Coupling map (\texttt{couplingMap}): 300 papers coupled by their references, Louvain clusters, by centrality and impact (global citations). Labels: three keywords per cluster; \emph{conf}: share of the keyword's papers on the map that belong to the cluster.}
+\label{fig:coupling}
+\end{figure}
+
+\begin{table}[t]
+\caption{Coupling clusters of the pipeline (NGCS: normalised global citation score)}
+\label{tab:coupling}
+\centering\scriptsize
+\begin{tabularx}{\columnwidth}{@{}l r Y r r@{}}
+\toprule
+Cl. & Docs & Distinctive keywords & Centrality & NGCS \\
+\midrule
+\inputtab{generated/coupling.tex}
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Social Structure (SQ3)}
+
+The social structure was described with the authors and countries above. Taken together: the field has many authors and few repeat authors (Lotka), small and mostly national groups (Table~\ref{tab:groups}), 28.6\% international papers, and a core of three producing countries with different collaboration styles. Institutional collaboration follows the country communities. The institution network splits into seven communities, most of them national or bilateral: an Indian--Saudi--Irish one (SRM, King Abdulaziz University, University College Dublin), a Chinese--US one (Shanghai Jiao Tong, Xidian, Tennessee Tech), a Chinese one (UESTC, Central South University, Chinese Academy of Sciences), an Indian--Saudi one (Vellore, King Saud University, NIT Raipur), Deakin with Carleton and Guangzhou, and two single-country pairs (two Hanoi universities; UNSW Canberra and UNSW Sydney). No institution acts as a hub across communities. For a newcomer this means that the field has no single school to follow, which is one more reason to select sources by content (the maps above) rather than by author.
+
+\subsection{From the Maps to the Next Step (SQ4)}
+
+The purpose of this study is to decide what to read next. I turned the maps into four selection rules, each tied to a figure or a table:
+\begin{IEEEdescription}[\IEEEsetlabelwidth{S4}]
+\item[S1] \emph{Knowledge base}: the three most co-cited works of each co-citation cluster (Table~\ref{tab:cocit}).
+\item[S2] \emph{Local backbone}: the eight papers with the most local citations (Table~\ref{tab:local}, Fig.~\ref{fig:hist}).
+\item[S3] \emph{Research fronts}: the two papers with the highest normalised impact in each coupling cluster with at least five papers (Table~\ref{tab:coupling}).
+\item[S4] \emph{Project niche}: empirical papers that combine at least two of containers/orchestration, a physical test bed and a response mechanism, most combinations first (the positioning of Assignment 3).
+\end{IEEEdescription}
+After removing duplicates the rules give 35 documents (Table~\ref{tab:reading}). The rules are mechanical, so the list still needs a short abstract check. For example, entry 30 is about large cloud Kubernetes clusters rather than the edge and will probably be dropped. The sources to keep watching are the ten core sources of Table~\ref{tab:sources}. For news on my exact niche, however, the S4 entries show that the relevant papers appear in very different places (IEEE Access, ACM Transactions on Sensor Networks, ICC, SEC, UEMCON). For this niche, a saved query works better than following particular journals.
+
+\begin{table*}[t]
+\caption{Reading list for the full-text stage, produced by the selection rules S1--S4 (LCS: local citations; TC: all citations; NGCS: normalised global citation score)}
+\label{tab:reading}
+\centering\scriptsize
+\begin{tabularx}{\textwidth}{@{}r l Y l@{}}
+\toprule
+\# & Paper & Title & Evidence \\
+\midrule
+\inputtab{generated/reading_list.tex}
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+%=====================================================================
+\section{Similar Work}
+%=====================================================================
+
+Bibliometric studies of neighbouring topics exist, but none of those I found covers attack detection specifically at the edge. Goranin et al.\ \cite{Goranin2024} analyse IoT intrusion detection in Web of Science with co-occurrence, citation and burst analysis, and point to advanced machine learning as the main direction for future work. Wang et al.\ \cite{Wang2021bib} map edge computing for IoT with VOSviewer, without a security focus, and also find China and the USA as the leading countries and IEEE Access among the leading venues. Vinueza Naranjo et al.\ \cite{Vinueza2024} combine performance analysis, science mapping and clustering on fog computing research from Scopus. The closest result to mine is the recent study of Bejan et al.\ \cite{Bejan2026}: in AI-driven IoT security, detection is part of the method in about half of the papers, but only 9.2\% connect detection with risk prioritisation and response selection. This agrees with my finding that mitigation is not an independent theme.
+
+On the method side, Ullah et al.\ \cite{Ullah2023} propose an integrated bibliometrix workflow on several databases, tested on IoT in healthcare, and Pessin et al.\ \cite{Pessin2022} combine science mapping with a systematic selection of the most relevant documents. Their final step is similar in spirit to my selection rules S1--S4.
+
+%=====================================================================
+\section{Limitations}
+%=====================================================================
+
+The results rest on one database for the search (Semantic Scholar), whose coverage differs from Scopus and Web of Science. The OpenAlex enrichment fills the affiliation and reference gaps, but OpenAlex keywords are machine-assigned, not chosen by authors, and 1\% of the papers could not be matched. The first period of the thematic evolution has only 119 papers, so its themes are fragile. Screening was done by one reviewer. The clustering is randomised (fixed seeds), and the figures (bibliometrix) and the tables (Python) place some borderline terms and works in different clusters. Finally, citation counts are those of 8 December 2026 and will change.
+
+%=====================================================================
+\section{Conclusions}
+%=====================================================================
+
+The quantitative study of Assignment 3 showed a fast-growing and fragmented field. This study shows how it is organised. Its knowledge base combines benchmark datasets and federated learning with a compact fog/edge security literature from 2016--2020 (SQ2). Its largest themes are IoT detection and privacy with federated learning; 5G/6G security and the cost of detection (latency, overhead, compression) are dense, specialised themes; Raspberry Pi nodes, host-based detection and collaborative IDS share a smaller systems theme, and mitigation has no theme of its own (SQ1). Production is concentrated in China, India and the USA, inside small and mostly national groups (SQ3). The maps produce a traceable reading list of 35 documents and ten core sources (SQ4). The next step is the full-text reading of this list, with the S4 papers first, followed by the virtual Kubernetes prototype (objective O1). Before the final paper, the search should be repeated: the life-cycle model suggests that the field is still in its growth phase.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}
