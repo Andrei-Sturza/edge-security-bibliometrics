@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>From the maps to the next step – Edge Security Bibliometrics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-1fafca94726b564f179480a0524dd4a4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Edge Security Bibliometrics</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./methodology.html"> 
+<span class="menu-text">Methodology</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./prisma.html"> 
+<span class="menu-text">PRISMA</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./performance.html"> 
+<span class="menu-text">Performance analysis</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./synthesis.html"> 
+<span class="menu-text">Science mapping</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./reading-list.html" aria-current="page"> 
+<span class="menu-text">Reading list</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./reproducibility.html"> 
+<span class="menu-text">Reproducibility</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/Andrei-Sturza/edge-security-bibliometrics"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#sources-to-keep-watching" id="toc-sources-to-keep-watching" class="nav-link active" data-scroll-target="#sources-to-keep-watching">Sources to keep watching</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/blob/main/site/reading-list.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">From the maps to the next step</h1>
+<p class="subtitle lead">Documents to read in full and sources to keep watching</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>The purpose of the science mapping was to decide what to read next. Each selection rule takes its candidates from one map, so every entry can be traced back to a figure:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Rule</th>
+<th>Candidates</th>
+<th>Map</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>S1 knowledge base</strong></td>
+<td>the 3 most co-cited works of each co-citation cluster</td>
+<td><a href="./synthesis.html#co-citation-network">co-citation network</a></td>
+</tr>
+<tr class="even">
+<td><strong>S2 local backbone</strong></td>
+<td>the 8 papers with the most citations from inside the corpus</td>
+<td><a href="./synthesis.html#historiograph">historiograph</a></td>
+</tr>
+<tr class="odd">
+<td><strong>S3 research fronts</strong></td>
+<td>the 2 papers with the highest normalised impact in each coupling cluster (≥ 5 papers)</td>
+<td><a href="./synthesis.html#research-fronts-coupling-map">coupling map</a></td>
+</tr>
+<tr class="even">
+<td><strong>S4 project niche</strong></td>
+<td>empirical papers combining at least two of: containers/orchestration, physical test bed, response mechanism</td>
+<td>positioning (RO5)</td>
+</tr>
+</tbody>
+</table>
+<p>The rules give <strong>35 documents</strong> after removing duplicates. They are mechanical, so a short abstract check comes before the full-text reading (for example, one S4 entry is about large cloud Kubernetes clusters rather than the edge).</p>
+<div id="4bd4133d" class="cell" data-execution_count="2">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="2">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 1%">
+<col style="width: 7%">
+<col style="width: 12%">
+<col style="width: 8%">
+<col style="width: 2%">
+<col style="width: 56%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">#</th>
+<th style="text-align: left;">Rule</th>
+<th style="text-align: left;">From</th>
+<th style="text-align: left;">Paper</th>
+<th style="text-align: right;">Year</th>
+<th style="text-align: left;">Title</th>
+<th style="text-align: left;">Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">S1 knowledge base</td>
+<td style="text-align: left;">co-citation cluster 1</td>
+<td style="text-align: left;">Moustafa N., 2015</td>
+<td style="text-align: right;">2015</td>
+<td style="text-align: left;">UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set)</td>
+<td style="text-align: left;">co-cited by 90 corpus papers</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">S1 knowledge base</td>
+<td style="text-align: left;">co-citation cluster 1</td>
+<td style="text-align: left;">Tavallaee M., 2009</td>
+<td style="text-align: right;">2009</td>
+<td style="text-align: left;">A detailed analysis of the KDD CUP 99 data set</td>
+<td style="text-align: left;">co-cited by 74 corpus papers</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">S1 knowledge base</td>
+<td style="text-align: left;">co-citation cluster 1</td>
+<td style="text-align: left;">McMahan H.B., 2016</td>
+<td style="text-align: right;">2016</td>
+<td style="text-align: left;">Communication-Efficient Learning of Deep Networks from Decentralized Data</td>
+<td style="text-align: left;">co-cited by 72 corpus papers</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">S1 knowledge base</td>
+<td style="text-align: left;">co-citation cluster 2</td>
+<td style="text-align: left;">Shi W., 2016</td>
+<td style="text-align: right;">2016</td>
+<td style="text-align: left;">Edge Computing: Vision and Challenges</td>
+<td style="text-align: left;">co-cited by 51 corpus papers</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">S1 knowledge base</td>
+<td style="text-align: left;">co-citation cluster 2</td>
+<td style="text-align: left;">Bonomi F., 2012</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: left;">Fog computing and its role in the internet of things</td>
+<td style="text-align: left;">co-cited by 48 corpus papers</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">S1 knowledge base</td>
+<td style="text-align: left;">co-citation cluster 2</td>
+<td style="text-align: left;">Diro A.A., 2017</td>
+<td style="text-align: right;">2017</td>
+<td style="text-align: left;">Distributed attack detection scheme using deep learning approach for Internet of Things</td>
+<td style="text-align: left;">co-cited by 47 corpus papers</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">S1 knowledge base</td>
+<td style="text-align: left;">co-citation cluster 3</td>
+<td style="text-align: left;">Zarpelão B.B., 2017</td>
+<td style="text-align: right;">2017</td>
+<td style="text-align: left;">A survey of intrusion detection in Internet of Things</td>
+<td style="text-align: left;">co-cited by 34 corpus papers</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">S1 knowledge base</td>
+<td style="text-align: left;">co-citation cluster 3</td>
+<td style="text-align: left;">Pajouh H.H., 2016</td>
+<td style="text-align: right;">2016</td>
+<td style="text-align: left;">A Two-Layer Dimension Reduction and Two-Tier Classification Model for Anomaly-Based Intrusion Detection in IoT Backbone Networks</td>
+<td style="text-align: left;">co-cited by 31 corpus papers</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">9</td>
+<td style="text-align: left;">S1 knowledge base</td>
+<td style="text-align: left;">co-citation cluster 3</td>
+<td style="text-align: left;">Elrawy M.F., 2018</td>
+<td style="text-align: right;">2018</td>
+<td style="text-align: left;">Intrusion detection systems for IoT-based smart environments: a survey</td>
+<td style="text-align: left;">co-cited by 30 corpus papers</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">S2 local backbone</td>
+<td style="text-align: left;">historiograph</td>
+<td style="text-align: left;">Khater (2019)</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: left;">A Lightweight Perceptron-Based Intrusion Detection System for Fog Computing</td>
+<td style="text-align: left;">LCS 36, TC 114</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">S2 local backbone</td>
+<td style="text-align: left;">historiograph</td>
+<td style="text-align: left;">Eskandari (2020)</td>
+<td style="text-align: right;">2020</td>
+<td style="text-align: left;">Passban IDS: An Intelligent Anomaly-Based Intrusion Detection System for IoT Edge Devices</td>
+<td style="text-align: left;">LCS 32, TC 394</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">12</td>
+<td style="text-align: left;">S2 local backbone</td>
+<td style="text-align: left;">historiograph</td>
+<td style="text-align: left;">Prabavathy (2018)</td>
+<td style="text-align: right;">2018</td>
+<td style="text-align: left;">Design of cognitive fog computing for intrusion detection in Internet of Things</td>
+<td style="text-align: left;">LCS 31, TC 137</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">13</td>
+<td style="text-align: left;">S2 local backbone</td>
+<td style="text-align: left;">historiograph</td>
+<td style="text-align: left;">Sadaf (2020)</td>
+<td style="text-align: right;">2020</td>
+<td style="text-align: left;">Intrusion Detection Based on Autoencoder and Isolation Forest in Fog Computing</td>
+<td style="text-align: left;">LCS 26, TC 168</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">S2 local backbone</td>
+<td style="text-align: left;">historiograph</td>
+<td style="text-align: left;">Diro (2018)</td>
+<td style="text-align: right;">2018</td>
+<td style="text-align: left;">Deep Learning: The Frontier for Distributed Attack Detection in Fog-to-Things Computing</td>
+<td style="text-align: left;">LCS 25, TC 338</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td style="text-align: left;">S2 local backbone</td>
+<td style="text-align: left;">historiograph</td>
+<td style="text-align: left;">An (2018)</td>
+<td style="text-align: right;">2018</td>
+<td style="text-align: left;">Sample Selected Extreme Learning Machine Based Intrusion Detection in Fog Computing and MEC</td>
+<td style="text-align: left;">LCS 25, TC 95</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">16</td>
+<td style="text-align: left;">S2 local backbone</td>
+<td style="text-align: left;">historiograph</td>
+<td style="text-align: left;">Hosseinpour (2016)</td>
+<td style="text-align: right;">2016</td>
+<td style="text-align: left;">An Intrusion Detection System for Fog Computing and IoT based Logistic Systems using a Smart Data Approach</td>
+<td style="text-align: left;">LCS 24, TC 143</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">17</td>
+<td style="text-align: left;">S2 local backbone</td>
+<td style="text-align: left;">historiograph</td>
+<td style="text-align: left;">Almiani (2020)</td>
+<td style="text-align: right;">2020</td>
+<td style="text-align: left;">Deep recurrent neural network for IoT intrusion detection system</td>
+<td style="text-align: left;">LCS 23, TC 418</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">18</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 1</td>
+<td style="text-align: left;">Bhavsar (2024)</td>
+<td style="text-align: right;">2024</td>
+<td style="text-align: left;">FL-IDS: Federated Learning-Based Intrusion Detection System Using Edge Devices for Transportation IoT</td>
+<td style="text-align: left;">NGCS 15.0, TC 166</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">19</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 1</td>
+<td style="text-align: left;">Jithish (2023)</td>
+<td style="text-align: right;">2023</td>
+<td style="text-align: left;">Distributed Anomaly Detection in Smart Grids: A Federated Learning-Based Approach</td>
+<td style="text-align: left;">NGCS 11.5, TC 219</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">20</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 2</td>
+<td style="text-align: left;">Abdullahi (2022)</td>
+<td style="text-align: right;">2022</td>
+<td style="text-align: left;">Detecting Cybersecurity Attacks in Internet of Things Using Artificial Intelligence Methods: A Systematic Literature Review</td>
+<td style="text-align: left;">NGCS 11.3, TC 323</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">21</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 2</td>
+<td style="text-align: left;">Arisdakessian (2023)</td>
+<td style="text-align: right;">2023</td>
+<td style="text-align: left;">A Survey on IoT Intrusion Detection: Federated Learning, Game Theory, Social Psychology, and Explainable AI as Future Directions</td>
+<td style="text-align: left;">NGCS 9.8, TC 186</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">22</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 3</td>
+<td style="text-align: left;">Gyamfi (2022)</td>
+<td style="text-align: right;">2022</td>
+<td style="text-align: left;">Intrusion Detection in Internet of Things Systems: A Review on Design Approaches Leveraging Multi-Access Edge Computing, Machine Learning, and Datasets</td>
+<td style="text-align: left;">NGCS 6.3, TC 180</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">23</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 4</td>
+<td style="text-align: left;">Moustafa (2021)</td>
+<td style="text-align: right;">2021</td>
+<td style="text-align: left;">A new distributed architecture for evaluating AI-based security systems at the edge: Network TON_IoT datasets</td>
+<td style="text-align: left;">NGCS 18.3, TC 828</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 4</td>
+<td style="text-align: left;">Alkanhel (2023)</td>
+<td style="text-align: right;">2023</td>
+<td style="text-align: left;">Network Intrusion Detection Based on Feature Selection and Hybrid Metaheuristic Optimization</td>
+<td style="text-align: left;">NGCS 8.6, TC 163</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">25</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 5</td>
+<td style="text-align: left;">Javeed (2024)</td>
+<td style="text-align: right;">2024</td>
+<td style="text-align: left;">An Intrusion Detection System for Edge-Envisioned Smart Agriculture in Extreme Environment</td>
+<td style="text-align: left;">NGCS 8.2, TC 90</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">26</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 5</td>
+<td style="text-align: left;">Kim (2024)</td>
+<td style="text-align: right;">2024</td>
+<td style="text-align: left;">Security of 6G-Enabled Vehicle-to-Everything Communication in Emerging Federated Learning and Blockchain Technologies</td>
+<td style="text-align: left;">NGCS 5.1, TC 56</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">27</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 6</td>
+<td style="text-align: left;">Tian (2019)</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: left;">Real-Time Lateral Movement Detection Based on Evidence Reasoning Network for Edge Computing Environment</td>
+<td style="text-align: left;">NGCS 5.8, TC 201</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">28</td>
+<td style="text-align: left;">S3 research front</td>
+<td style="text-align: left;">coupling cluster 6</td>
+<td style="text-align: left;">Dovom (2019)</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: left;">Fuzzy pattern tree for edge malware detection and categorization in IoT</td>
+<td style="text-align: left;">NGCS 5.5, TC 191</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">29</td>
+<td style="text-align: left;">S4 project niche</td>
+<td style="text-align: left;">containers + test bed + response</td>
+<td style="text-align: left;">Imrith (2020)</td>
+<td style="text-align: right;">2020</td>
+<td style="text-align: left;">Dynamic Orchestration of Security Services at Fog Nodes for 5G IoT</td>
+<td style="text-align: left;">TC 16</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">30</td>
+<td style="text-align: left;">S4 project niche</td>
+<td style="text-align: left;">containers + test bed</td>
+<td style="text-align: left;">Li (2024)</td>
+<td style="text-align: right;">2024</td>
+<td style="text-align: left;">AI-Driven Optimization System for Large-Scale Kubernetes Clusters: Enhancing Cloud Infrastructure Availability, Security, and Disaster Recovery</td>
+<td style="text-align: left;">TC 24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">31</td>
+<td style="text-align: left;">S4 project niche</td>
+<td style="text-align: left;">containers + response</td>
+<td style="text-align: left;">Köksal (2024)</td>
+<td style="text-align: right;">2024</td>
+<td style="text-align: left;">Flexible and Lightweight Mitigation Framework for Distributed Denial-of-Service Attacks in Container-Based Edge Networks Using Kubernetes</td>
+<td style="text-align: left;">TC 18</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">32</td>
+<td style="text-align: left;">S4 project niche</td>
+<td style="text-align: left;">containers + response</td>
+<td style="text-align: left;">Huang (2024)</td>
+<td style="text-align: right;">2024</td>
+<td style="text-align: left;">SecEG: A Secure and Efficient Strategy against DDoS Attacks in Mobile Edge Computing</td>
+<td style="text-align: left;">TC 15</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">33</td>
+<td style="text-align: left;">S4 project niche</td>
+<td style="text-align: left;">containers + response</td>
+<td style="text-align: left;">Tourani (2019)</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: left;">Towards security-as-a-service in multi-access edge</td>
+<td style="text-align: left;">TC 9</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">34</td>
+<td style="text-align: left;">S4 project niche</td>
+<td style="text-align: left;">containers + test bed</td>
+<td style="text-align: left;">Li (2024)</td>
+<td style="text-align: right;">2024</td>
+<td style="text-align: left;">Past, Present, Future: A Comprehensive Exploration of AI Use Cases in the UMBRELLA IoT Testbed</td>
+<td style="text-align: left;">TC 7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">35</td>
+<td style="text-align: left;">S4 project niche</td>
+<td style="text-align: left;">containers + test bed</td>
+<td style="text-align: left;">Miya (2024)</td>
+<td style="text-align: right;">2024</td>
+<td style="text-align: left;">InDeKX: A High Efficiency Intrusion Detection and Knowledge Exchange Architecture for Secure Edge Computing Services</td>
+<td style="text-align: left;">TC 2</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<section id="sources-to-keep-watching" class="level2">
+<h2 class="anchored" data-anchor-id="sources-to-keep-watching">Sources to keep watching</h2>
+<p>The ten Bradford core sources with the highest local h-index. Papers in my exact niche appear in very different places (IEEE Access, ACM Transactions on Sensor Networks, ICC, SEC, UEMCON), so a saved query works better for them than following particular journals.</p>
+<div id="af52d0c2" class="cell" data-execution_count="3">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="3">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 60%">
+<col style="width: 12%">
+<col style="width: 13%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Source</th>
+<th style="text-align: right;">Articles</th>
+<th style="text-align: right;">Citations</th>
+<th style="text-align: right;">h (local)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">IEEE Internet of Things Journal</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">3058</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IEEE Access</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">2521</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sensors</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">1107</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IEEE Transactions on Industrial Informatics</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">1232</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Electronics</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">942</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IEEE Transactions on Intelligent Transportation Systems</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">517</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IEEE ICC (incl.&nbsp;workshops)</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IEEE GLOBECOM (incl.&nbsp;workshops)</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">183</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Security and Communication Networks</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Transactions on Emerging Telecommunications Technologies</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">8</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Andrei-Sturza\.github\.io\/edge-security-bibliometrics\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Andrei Sturza · Methodology of Research, AIDC, West University of Timișoara · 2026</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/blob/main/site/reading-list.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Code MIT · data: Semantic Scholar, OpenAlex (CC0)</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

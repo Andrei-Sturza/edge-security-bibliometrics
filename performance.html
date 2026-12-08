@@ -1,0 +1,1633 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Performance analysis – Edge Security Bibliometrics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-1fafca94726b564f179480a0524dd4a4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Edge Security Bibliometrics</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./methodology.html"> 
+<span class="menu-text">Methodology</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./prisma.html"> 
+<span class="menu-text">PRISMA</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./performance.html" aria-current="page"> 
+<span class="menu-text">Performance analysis</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./synthesis.html"> 
+<span class="menu-text">Science mapping</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./reading-list.html"> 
+<span class="menu-text">Reading list</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./reproducibility.html"> 
+<span class="menu-text">Reproducibility</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/Andrei-Sturza/edge-security-bibliometrics"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#main-information" id="toc-main-information" class="nav-link active" data-scroll-target="#main-information">Main information</a></li>
+  <li><a href="#annual-production-and-life-cycle" id="toc-annual-production-and-life-cycle" class="nav-link" data-scroll-target="#annual-production-and-life-cycle">Annual production and life cycle</a></li>
+  <li><a href="#three-field-plot" id="toc-three-field-plot" class="nav-link" data-scroll-target="#three-field-plot">Three-field plot</a></li>
+  <li><a href="#sources" id="toc-sources" class="nav-link" data-scroll-target="#sources">Sources</a></li>
+  <li><a href="#authors" id="toc-authors" class="nav-link" data-scroll-target="#authors">Authors</a></li>
+  <li><a href="#institutions-and-countries" id="toc-institutions-and-countries" class="nav-link" data-scroll-target="#institutions-and-countries">Institutions and countries</a></li>
+  <li><a href="#documents-and-references" id="toc-documents-and-references" class="nav-link" data-scroll-target="#documents-and-references">Documents and references</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/blob/main/site/performance.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Performance analysis</h1>
+<p class="subtitle lead">Overview, sources, authors, institutions, countries, documents (biblioshiny: ANALYSIS menus)</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="main-information" class="level2">
+<h2 class="anchored" data-anchor-id="main-information">Main information</h2>
+<div id="ad46e913" class="cell" data-execution_count="2">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="2">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Description</th>
+<th style="text-align: left;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Timespan</td>
+<td style="text-align: left;">2015-2024</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sources</td>
+<td style="text-align: left;">610</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Documents</td>
+<td style="text-align: left;">1107</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Annual growth rate % 2017-2024</td>
+<td style="text-align: left;">60.76</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Document average age</td>
+<td style="text-align: left;">3.92</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Average citations per doc</td>
+<td style="text-align: left;">28.66</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Median citations per doc</td>
+<td style="text-align: left;">9.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Total citations</td>
+<td style="text-align: left;">31724</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">h-index</td>
+<td style="text-align: left;">88</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">g-index</td>
+<td style="text-align: left;">140</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">i10-index</td>
+<td style="text-align: left;">545</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">References (distinct cited works)</td>
+<td style="text-align: left;">21443</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Keywords (OpenAlex, distinct)</td>
+<td style="text-align: left;">2746</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Authors</td>
+<td style="text-align: left;">3477</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Single-authored docs</td>
+<td style="text-align: left;">86</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Co-authors per doc</td>
+<td style="text-align: left;">3.89</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">International co-authorships %</td>
+<td style="text-align: left;">28.55</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Article</td>
+<td style="text-align: left;">702</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Conference Paper</td>
+<td style="text-align: left;">310</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Review</td>
+<td style="text-align: left;">95</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">With affiliation</td>
+<td style="text-align: left;">995</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="annual-production-and-life-cycle" class="level2">
+<h2 class="anchored" data-anchor-id="annual-production-and-life-cycle">Annual production and life cycle</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figures/annual.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Annual production with the logistic life-cycle model of bibliometrix; the dashed part is a projection, not data."><img src="figures/annual.png" class="img-fluid figure-img" style="width:80.0%" alt="Annual production with the logistic life-cycle model of bibliometrix; the dashed part is a projection, not data."></a></p>
+<figcaption>Annual production with the logistic life-cycle model of bibliometrix; the dashed part is a projection, not data.</figcaption>
+</figure>
+</div>
+<div id="6fdeb62c" class="cell" data-execution_count="3">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="3">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Life-cycle parameter</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">K (saturation, papers)</td>
+<td style="text-align: right;">5118.20</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">peak year</td>
+<td style="text-align: right;">2027.50</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">delta_t (10%-&gt;90%, years)</td>
+<td style="text-align: right;">10.78</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">year 10%</td>
+<td style="text-align: right;">2022.10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">year 90%</td>
+<td style="text-align: right;">2032.90</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">share of K reached by 2024 %</td>
+<td style="text-align: right;">21.60</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">R2 (annual)</td>
+<td style="text-align: right;">0.98</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>The model fits well, but with all observations on the rising side of the curve its saturation level is poorly constrained. I read it qualitatively: the field has not slowed down, so the search should be repeated before the final paper.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figures/mean_tc.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Mean citations per year of the papers of each publication year."><img src="figures/mean_tc.png" class="img-fluid figure-img" style="width:70.0%" alt="Mean citations per year of the papers of each publication year."></a></p>
+<figcaption>Mean citations per year of the papers of each publication year.</figcaption>
+</figure>
+</div>
+</section>
+<section id="three-field-plot" class="level2">
+<h2 class="anchored" data-anchor-id="three-field-plot">Three-field plot</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figures/three_field.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Sources (left), cleaned keywords (middle) and countries (right); ribbon width = papers linking the two items."><img src="figures/three_field.png" class="img-fluid figure-img" alt="Sources (left), cleaned keywords (middle) and countries (right); ribbon width = papers linking the two items."></a></p>
+<figcaption>Sources (left), cleaned keywords (middle) and countries (right); ribbon width = papers linking the two items.</figcaption>
+</figure>
+</div>
+<p>The two mega-journals (IEEE Access, IEEE Internet of Things Journal) feed almost every topic. On the country side, Indian papers lean towards DDoS detection and false alarm reduction, while Chinese and US papers carry a larger share of privacy-preserving and federated learning work.</p>
+</section>
+<section id="sources" class="level2">
+<h2 class="anchored" data-anchor-id="sources">Sources</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figures/bradford.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Bradford’s law: cumulative papers against source rank (log scale)."><img src="figures/bradford.png" class="img-fluid figure-img" style="width:75.0%" alt="Bradford’s law: cumulative papers against source rank (log scale)."></a></p>
+<figcaption>Bradford’s law: cumulative papers against source rank (log scale).</figcaption>
+</figure>
+</div>
+<p>Zone 1 holds <strong>45</strong> sources, zone 2 197 and zone 3 367. A core of 45 venues is large for one third of a field’s output, which is another sign of fragmentation.</p>
+<div id="6c2bcab1" class="cell" data-execution_count="5">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="5">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 57%">
+<col style="width: 11%">
+<col style="width: 5%">
+<col style="width: 12%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Core source (Bradford zone 1)</th>
+<th style="text-align: right;">Articles</th>
+<th style="text-align: right;">TC</th>
+<th style="text-align: right;">h (local)</th>
+<th style="text-align: right;">TC/paper</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">IEEE Internet of Things Journal</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">3058</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">89.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IEEE Access</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">2521</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">54.8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sensors</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">1107</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">61.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IEEE Transactions on Industrial Informatics</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">1232</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">102.7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Electronics</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">942</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">72.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IEEE Transactions on Intelligent Transportation Systems</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">517</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">57.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">IEEE ICC (incl.&nbsp;workshops)</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">14.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">IEEE GLOBECOM (incl.&nbsp;workshops)</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">183</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">11.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Security and Communication Networks</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">250</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">25.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Transactions on Emerging Telecommunications Technologies</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">24.0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="authors" class="level2">
+<h2 class="anchored" data-anchor-id="authors">Authors</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figures/lotka.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Lotka’s law: observed share of authors by number of papers vs.&nbsp;the inverse-square law."><img src="figures/lotka.png" class="img-fluid figure-img" style="width:60.0%" alt="Lotka’s law: observed share of authors by number of papers vs.&nbsp;the inverse-square law."></a></p>
+<figcaption>Lotka’s law: observed share of authors by number of papers vs.&nbsp;the inverse-square law.</figcaption>
+</figure>
+</div>
+<p>Lotka’s law expects about 61% single-paper authors; here the share is 87.6% (fitted exponent 3.763). No stable group of experts dominates the topic.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figures/authors_time.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6" title="Authors’ production over time (top 10 authors)."><img src="figures/authors_time.png" class="img-fluid figure-img" style="width:80.0%" alt="Authors’ production over time (top 10 authors)."></a></p>
+<figcaption>Authors’ production over time (top 10 authors).</figcaption>
+</figure>
+</div>
+<div id="7c3d5478" class="cell" data-execution_count="6">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="6">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 15%">
+<col style="width: 23%">
+<col style="width: 16%">
+<col style="width: 6%">
+<col style="width: 11%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Author</th>
+<th style="text-align: right;">Articles</th>
+<th style="text-align: right;">Fractionalized</th>
+<th style="text-align: right;">Citations</th>
+<th style="text-align: right;">h</th>
+<th style="text-align: right;">First</th>
+<th style="text-align: right;">Last</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Kumar P.</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1.87</td>
+<td style="text-align: right;">556</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">2020</td>
+<td style="text-align: right;">2024</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Yu F.R.</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1.67</td>
+<td style="text-align: right;">293</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">2021</td>
+<td style="text-align: right;">2023</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Guizani M.</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">1.52</td>
+<td style="text-align: right;">702</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: right;">2024</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Moustafa N.</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2.20</td>
+<td style="text-align: right;">1346</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: right;">2022</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Lin F.</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1.30</td>
+<td style="text-align: right;">383</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2018</td>
+<td style="text-align: right;">2019</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Jurcut A.D.</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2.45</td>
+<td style="text-align: right;">348</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2020</td>
+<td style="text-align: right;">2023</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rawat D.B.</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2.75</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2021</td>
+<td style="text-align: right;">2024</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Alazab M.</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0.90</td>
+<td style="text-align: right;">621</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: right;">2023</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Choo K.R.</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0.96</td>
+<td style="text-align: right;">420</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2018</td>
+<td style="text-align: right;">2023</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Garg S.</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0.90</td>
+<td style="text-align: right;">385</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2018</td>
+<td style="text-align: right;">2023</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tripathi R.</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1.58</td>
+<td style="text-align: right;">371</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2020</td>
+<td style="text-align: right;">2023</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pacheco J.</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1.83</td>
+<td style="text-align: right;">346</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2016</td>
+<td style="text-align: right;">2020</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Gyamfi E.</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2.20</td>
+<td style="text-align: right;">321</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2022</td>
+<td style="text-align: right;">2023</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Kumar R.</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0.95</td>
+<td style="text-align: right;">243</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2022</td>
+<td style="text-align: right;">2023</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Chamola V.</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1.07</td>
+<td style="text-align: right;">239</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2021</td>
+<td style="text-align: right;">2023</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="institutions-and-countries" class="level2">
+<h2 class="anchored" data-anchor-id="institutions-and-countries">Institutions and countries</h2>
+<div id="f30f18d2" class="cell" data-execution_count="7">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="7">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 69%">
+<col style="width: 14%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Institution (OpenAlex)</th>
+<th style="text-align: right;">Articles</th>
+<th style="text-align: right;">Citations</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">SRM Institute of Science and Technology</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">230</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vellore Institute of Technology University</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">1029</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">State Grid Corporation of China (China)</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">82</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Deakin University</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">717</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Shanghai Jiao Tong University</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">629</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">University of Electronic Science and Technology of China</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">171</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Koneru Lakshmaiah Education Foundation</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">139</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">University College Dublin</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">392</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">King Abdulaziz University</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">282</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Carleton University</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">494</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Xidian University</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">173</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Beijing University of Technology</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">333</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figures/countries.png" class="lightbox" data-gallery="quarto-lightbox-gallery-7" title="Corresponding author’s countries: single-country (SCP) and multiple-country (MCP) publications."><img src="figures/countries.png" class="img-fluid figure-img" style="width:70.0%" alt="Corresponding author’s countries: single-country (SCP) and multiple-country (MCP) publications."></a></p>
+<figcaption>Corresponding author’s countries: single-country (SCP) and multiple-country (MCP) publications.</figcaption>
+</figure>
+</div>
+<div id="2d7ee0c0" class="cell" data-execution_count="8">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="8">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Country</th>
+<th style="text-align: right;">Articles</th>
+<th style="text-align: right;">SCP</th>
+<th style="text-align: right;">MCP</th>
+<th style="text-align: right;">MCP %</th>
+<th style="text-align: right;">TC/paper</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">China</td>
+<td style="text-align: right;">209</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">33.0</td>
+<td style="text-align: right;">29.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">India</td>
+<td style="text-align: right;">178</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">27.0</td>
+<td style="text-align: right;">24.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">USA</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">97</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">11.8</td>
+<td style="text-align: right;">25.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Saudi Arabia</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">38.5</td>
+<td style="text-align: right;">33.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">United Kingdom</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">61.3</td>
+<td style="text-align: right;">48.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">South Korea</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">31.0</td>
+<td style="text-align: right;">35.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Australia</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">42.3</td>
+<td style="text-align: right;">93.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vietnam</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">27.3</td>
+<td style="text-align: right;">27.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Canada</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">42.1</td>
+<td style="text-align: right;">45.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Spain</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">26.7</td>
+<td style="text-align: right;">25.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Brazil</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">20.0</td>
+<td style="text-align: right;">29.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Malaysia</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">66.7</td>
+<td style="text-align: right;">51.8</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="documents-and-references" class="level2">
+<h2 class="anchored" data-anchor-id="documents-and-references">Documents and references</h2>
+<div id="b7c5cc70" class="cell" data-execution_count="9">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="9">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 61%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Paper</th>
+<th style="text-align: left;">Title</th>
+<th style="text-align: right;">Citations (global)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">MOUSTAFA, 2021, SUSTAINABLE CITIES AND SOCIETY</td>
+<td style="text-align: left;">A new distributed architecture for evaluating AI-based security systems at the edge: Network TON_IoT datasets</td>
+<td style="text-align: right;">828</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">AGRAWAL, 2021, COMPUTER COMMUNICATIONS</td>
+<td style="text-align: left;">Federated Learning for Intrusion Detection System: Concepts, Challenges and Future Directions</td>
+<td style="text-align: right;">490</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ALMIANI, 2020, SIMULATION MODELLING PRACTICE AND THEORY</td>
+<td style="text-align: left;">Deep recurrent neural network for IoT intrusion detection system</td>
+<td style="text-align: right;">418</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ESKANDARI, 2020, IEEE INTERNET OF THINGS JOURNAL</td>
+<td style="text-align: left;">Passban IDS: An Intelligent Anomaly-Based Intrusion Detection System for IoT Edge Devices</td>
+<td style="text-align: right;">394</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SARANYA, 2020, PROCEDIA COMPUTER SCIENCE</td>
+<td style="text-align: left;">Performance Analysis of Machine Learning Algorithms in Intrusion Detection System: A Review</td>
+<td style="text-align: right;">379</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">YANG, 2021, IEEE/CAA JOURNAL OF AUTOMATICA SINICA</td>
+<td style="text-align: left;">A Survey on Smart Agriculture: Development Modes, Technologies, and Security and Privacy Challenges</td>
+<td style="text-align: right;">350</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">DIRO, 2018, IEEE COMMUNICATIONS MAGAZINE</td>
+<td style="text-align: left;">Deep Learning: The Frontier for Distributed Attack Detection in Fog-to-Things Computing</td>
+<td style="text-align: right;">338</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">POPOOLA, 2021, IEEE INTERNET OF THINGS JOURNAL</td>
+<td style="text-align: left;">Federated Deep Learning for Zero-Day Botnet Attack Detection in IoT-Edge Devices</td>
+<td style="text-align: right;">331</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ABDULLAHI, 2022, ELECTRONICS</td>
+<td style="text-align: left;">Detecting Cybersecurity Attacks in Internet of Things Using Artificial Intelligence Methods: A Systematic Literature Review</td>
+<td style="text-align: right;">323</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">TIAN, 2020, IEEE TRANSACTIONS ON INDUSTRIAL INFORMAT</td>
+<td style="text-align: left;">A Distributed Deep Learning System for Web Attack Detection on Edge Devices</td>
+<td style="text-align: right;">312</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Counted only inside the corpus (local citations, LCS), the ranking changes: the field builds on 2016–2020 intrusion detection designs for fog nodes.</p>
+<div id="fad8a98f" class="cell" data-execution_count="10">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="10">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 29%">
+<col style="width: 63%">
+<col style="width: 3%">
+<col style="width: 2%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Paper</th>
+<th style="text-align: left;">Title</th>
+<th style="text-align: right;">LCS</th>
+<th style="text-align: right;">TC</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">KHATER, 2019, APPLIED SCIENCES</td>
+<td style="text-align: left;">A Lightweight Perceptron-Based Intrusion Detection System for Fog Computing</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">114</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ESKANDARI, 2020, IEEE INTERNET OF THINGS JOURNAL</td>
+<td style="text-align: left;">Passban IDS: An Intelligent Anomaly-Based Intrusion Detection System for IoT Edge Devices</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">394</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">PRABAVATHY, 2018, JOURNAL OF COMMUNICATIONS AND NETWORKS</td>
+<td style="text-align: left;">Design of cognitive fog computing for intrusion detection in Internet of Things</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">137</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SADAF, 2020, IEEE ACCESS</td>
+<td style="text-align: left;">Intrusion Detection Based on Autoencoder and Isolation Forest in Fog Computing</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">168</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">DIRO, 2018, IEEE COMMUNICATIONS MAGAZINE</td>
+<td style="text-align: left;">Deep Learning: The Frontier for Distributed Attack Detection in Fog-to-Things Computing</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">338</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">AN, 2018, WIRELESS COMMUNICATIONS AND MOBILE COMPU</td>
+<td style="text-align: left;">Sample Selected Extreme Learning Machine Based Intrusion Detection in Fog Computing and MEC</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">95</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">HOSSEINPOUR, 2016, INTERNATIONAL JOURNAL OF DIGITAL CONTENT</td>
+<td style="text-align: left;">An Intrusion Detection System for Fog Computing and IoT based Logistic Systems using a Smart Data Approach</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">143</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ALMIANI, 2020, SIMULATION MODELLING PRACTICE AND THEORY</td>
+<td style="text-align: left;">Deep recurrent neural network for IoT intrusion detection system</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">418</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SOUZA, 2020, COMPUTER NETWORKS</td>
+<td style="text-align: left;">Hybrid approach to intrusion detection in fog-based IoT environments</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">155</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">LIN, 2018, IEEE CONSUMER ELECTRONICS MAGAZINE</td>
+<td style="text-align: left;">Fair Resource Allocation in an Intrusion-Detection System for Edge Computing: Ensuring the Security of Internet of Things Devices</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">153</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figures/rpys.png" class="lightbox" data-gallery="quarto-lightbox-gallery-8" title="Reference publication year spectroscopy (RPYS): citations to cited works by publication year, with the deviation from the 5-year median."><img src="figures/rpys.png" class="img-fluid figure-img" style="width:80.0%" alt="Reference publication year spectroscopy (RPYS): citations to cited works by publication year, with the deviation from the 5-year median."></a></p>
+<figcaption>Reference publication year spectroscopy (RPYS): citations to cited works by publication year, with the deviation from the 5-year median.</figcaption>
+</figure>
+</div>
+<p>The roots of the field are visible as peaks: 1997 (LSTM), 2002 (SMOTE) and 2009 (the NSL-KDD analysis, cited by 74 corpus papers). The 2019–2020 peak and the final drop are edge effects of the median and of recent papers not yet being cited.</p>
+<div id="ac247f1c" class="cell" data-execution_count="11">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="11">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 48%">
+<col style="width: 35%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Cited work</th>
+<th style="text-align: left;">title</th>
+<th style="text-align: left;">source</th>
+<th style="text-align: right;">Cited by (corpus)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Moustafa N., 2015</td>
+<td style="text-align: left;">UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set)</td>
+<td style="text-align: left;">Military Communications and Information Systems Conference</td>
+<td style="text-align: right;">90</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Tavallaee M., 2009</td>
+<td style="text-align: left;">A detailed analysis of the KDD CUP 99 data set</td>
+<td style="text-align: left;">IEEE Symposium on Computational Intelligence for Security and Defense Applications (CISDA)</td>
+<td style="text-align: right;">74</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">McMahan H.B., 2016</td>
+<td style="text-align: left;">Communication-Efficient Learning of Deep Networks from Decentralized Data</td>
+<td style="text-align: left;">International Conference on Artificial Intelligence and Statistics</td>
+<td style="text-align: right;">72</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharafaldin I., 2018</td>
+<td style="text-align: left;">Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization</td>
+<td style="text-align: left;">International Conference on Information Systems Security and Privacy (ICISSP)</td>
+<td style="text-align: right;">70</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Koroniotis N., 2019</td>
+<td style="text-align: left;">Towards the development of realistic botnet dataset in the Internet of Things for network forensic analytics: Bot-IoT dataset</td>
+<td style="text-align: left;">Future Generation Computer Systems</td>
+<td style="text-align: right;">54</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Shi W., 2016</td>
+<td style="text-align: left;">Edge Computing: Vision and Challenges</td>
+<td style="text-align: left;">IEEE Internet of Things Journal</td>
+<td style="text-align: right;">51</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bonomi F., 2012</td>
+<td style="text-align: left;">Fog computing and its role in the internet of things</td>
+<td style="text-align: left;">nan</td>
+<td style="text-align: right;">48</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Diro A.A., 2017</td>
+<td style="text-align: left;">Distributed attack detection scheme using deep learning approach for Internet of Things</td>
+<td style="text-align: left;">Future Generation Computer Systems</td>
+<td style="text-align: right;">47</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Meidan Y., 2018</td>
+<td style="text-align: left;">N-BaIoT—Network-Based Detection of IoT Botnet Attacks Using Deep Autoencoders</td>
+<td style="text-align: left;">IEEE Pervasive Computing</td>
+<td style="text-align: right;">46</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Román R., 2016</td>
+<td style="text-align: left;">Mobile edge computing, Fog et al.: A survey and analysis of security threats and challenges</td>
+<td style="text-align: left;">Future Generation Computer Systems</td>
+<td style="text-align: right;">43</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nguyen T.D., 2019</td>
+<td style="text-align: left;">DÏoT: A Federated Self-learning Anomaly Detection System for IoT</td>
+<td style="text-align: left;">IEEE International Conference on Distributed Computing Systems (ICDCS)</td>
+<td style="text-align: right;">37</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Khater B.S., 2019</td>
+<td style="text-align: left;">A Lightweight Perceptron-Based Intrusion Detection System for Fog Computing</td>
+<td style="text-align: left;">Applied Sciences</td>
+<td style="text-align: right;">36</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figures/trend_topics.png" class="lightbox" data-gallery="quarto-lightbox-gallery-9" title="Trend topics: median publication year and interquartile range of each cleaned keyword (≥ 5 papers, 3 per year)."><img src="figures/trend_topics.png" class="img-fluid figure-img" style="width:70.0%" alt="Trend topics: median publication year and interquartile range of each cleaned keyword (≥ 5 papers, 3 per year)."></a></p>
+<figcaption>Trend topics: median publication year and interquartile range of each cleaned keyword (≥ 5 papers, 3 per year).</figcaption>
+</figure>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Andrei-Sturza\.github\.io\/edge-security-bibliometrics\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Andrei Sturza · Methodology of Research, AIDC, West University of Timișoara · 2026</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/blob/main/site/performance.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Code MIT · data: Semantic Scholar, OpenAlex (CC0)</p>
+</div>
+  </div>
+</footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>

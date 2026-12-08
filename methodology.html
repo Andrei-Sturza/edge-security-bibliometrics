@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Methodology – Edge Security Bibliometrics</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-1fafca94726b564f179480a0524dd4a4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Edge Security Bibliometrics</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./methodology.html" aria-current="page"> 
+<span class="menu-text">Methodology</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./prisma.html"> 
+<span class="menu-text">PRISMA</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./performance.html"> 
+<span class="menu-text">Performance analysis</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./synthesis.html"> 
+<span class="menu-text">Science mapping</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./reading-list.html"> 
+<span class="menu-text">Reading list</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./reproducibility.html"> 
+<span class="menu-text">Reproducibility</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/Andrei-Sturza/edge-security-bibliometrics"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#scope" id="toc-scope" class="nav-link active" data-scroll-target="#scope">Scope</a>
+  <ul class="collapse">
+  <li><a href="#boundaries" id="toc-boundaries" class="nav-link" data-scroll-target="#boundaries">Boundaries</a></li>
+  </ul></li>
+  <li><a href="#controlled-vocabulary-and-keyword-matrix" id="toc-controlled-vocabulary-and-keyword-matrix" class="nav-link" data-scroll-target="#controlled-vocabulary-and-keyword-matrix">Controlled vocabulary and keyword matrix</a></li>
+  <li><a href="#database-and-queries" id="toc-database-and-queries" class="nav-link" data-scroll-target="#database-and-queries">Database and queries</a>
+  <ul class="collapse">
+  <li><a href="#iterations-positioning-queries-and-reference-values" id="toc-iterations-positioning-queries-and-reference-values" class="nav-link" data-scroll-target="#iterations-positioning-queries-and-reference-values">Iterations, positioning queries and reference values</a></li>
+  </ul></li>
+  <li><a href="#screening-and-export" id="toc-screening-and-export" class="nav-link" data-scroll-target="#screening-and-export">Screening and export</a></li>
+  <li><a href="#enrichment-with-openalex" id="toc-enrichment-with-openalex" class="nav-link" data-scroll-target="#enrichment-with-openalex">Enrichment with OpenAlex</a></li>
+  <li><a href="#data-preparation" id="toc-data-preparation" class="nav-link" data-scroll-target="#data-preparation">Data preparation</a></li>
+  <li><a href="#analyses" id="toc-analyses" class="nav-link" data-scroll-target="#analyses">Analyses</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/blob/main/site/methodology.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Methodology</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>The investigation follows the steps of the course guideline (scope, controlled vocabulary, keyword matrix, database, iterative search, screening and export, cleaning, analysis) and the Search–Appraisal–Analysis–Synthesis workflow of bibliometrix/biblioshiny <span class="citation" data-cites="Aria2017 Aria2026">(<a href="#ref-Aria2017" role="doc-biblioref">Aria and Cuccurullo 2017</a>; <a href="#ref-Aria2026" role="doc-biblioref">Aria et al. 2026</a>)</span>. The overall approach of a bibliometric study follows <span class="citation" data-cites="Donthu2021">Donthu et al. (<a href="#ref-Donthu2021" role="doc-biblioref">2021</a>)</span>.</p>
+<section id="scope" class="level2">
+<h2 class="anchored" data-anchor-id="scope">Scope</h2>
+<p><strong>Quantitative objectives (Assignment 3).</strong> RO1 volume and growth compared with edge computing as a whole; RO2 impact (citations, h-, g- and i10-index); RO3 actors (authors, groups, venues); RO4 methods, attacks, domains and datasets, and their trends; RO5 positioning of the project (containers, response, physical test bed).</p>
+<p><strong>Structural questions (Assignment 4).</strong> SQ1 conceptual structure (themes, their centrality, development and evolution); SQ2 intellectual structure (knowledge base, historical roots, citation backbone); SQ3 social structure (groups, institutions, countries); SQ4 selection of the sources for the next stage.</p>
+<section id="boundaries" class="level3">
+<h3 class="anchored" data-anchor-id="boundaries">Boundaries</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Boundary</th>
+<th>Setting</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Time span</td>
+<td>2015–2024 (10 years)</td>
+<td>excludes the current (2026) and the previous (2025) year; covers edge computing from its start</td>
+</tr>
+<tr class="even">
+<td>Document types</td>
+<td>journal articles, conference papers, reviews</td>
+<td>untyped records are kept when they name a journal or venue</td>
+</tr>
+<tr class="odd">
+<td>Fields</td>
+<td>title and abstract</td>
+<td>what the Semantic Scholar bulk index covers</td>
+</tr>
+<tr class="even">
+<td>Language</td>
+<td>English</td>
+<td>checked at screening (EC3)</td>
+</tr>
+<tr class="odd">
+<td>Subject</td>
+<td>cyber-security of computing and network systems</td>
+<td>removes physical intrusion, video surveillance, fault and health monitoring (EC1)</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="controlled-vocabulary-and-keyword-matrix" class="level2">
+<h2 class="anchored" data-anchor-id="controlled-vocabulary-and-keyword-matrix">Controlled vocabulary and keyword matrix</h2>
+<p>The terms come from the <strong>ACM Computing Classification System 2012</strong> (<em>Security and privacy → Intrusion/anomaly detection and malware mitigation</em>) and the <strong>IEEE Thesaurus</strong> (2023 version: edge, fog and multi-access edge computing, intrusion and anomaly detection, malware, denial-of-service, containers, microservices) <span class="citation" data-cites="ACMCCS IEEEThesaurus">(<a href="#ref-ACMCCS" role="doc-biblioref">Association for Computing Machinery 2012</a>; <a href="#ref-IEEEThesaurus" role="doc-biblioref">IEEE 2023</a>)</span>. Terms in a column are joined with OR, columns with AND. Columns A–C form the core query; D–F only measure the project’s niche.</p>
+<div id="5a3da17a" class="cell" data-execution_count="2">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="2">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 92%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Column</th>
+<th style="text-align: left;">Terms (Semantic Scholar syntax)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A. Edge environment</td>
+<td style="text-align: left;">“edge computing”, “fog computing”, “multi-access edge computing”, “mobile edge computing”, “edge-of-things”, “edge intelligence”, “edge device”, “edge node”, “edge server”, “edge network”, “edge cluster”, “edge environment”, “edge layer”, “fog node”, cloudlet</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B. Detection</td>
+<td style="text-align: left;">“intrusion detection”, “attack detection”, “malware detection”, “threat detection”, “intrusion prevention”, “security monitoring”, “DDoS detection”, “botnet detection”</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">C. Security context</td>
+<td style="text-align: left;">security, attack, intrusion, malicious, cyberattack, cybersecurity, threat, malware, DDoS</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">D. Containers</td>
+<td style="text-align: left;">container*, docker, kubernetes, k3s, microservice*, “cloud-native”</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">E. Response</td>
+<td style="text-align: left;">mitigation, mitigate, countermeasure*, “incident response”, “intrusion response”, quarantine, “self-healing”, “moving target defense”</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">F. Lightweight</td>
+<td style="text-align: left;">lightweight, “low-power”, “limited resources”, “resource-constrained”, “energy-efficient”</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">F. Test bed</td>
+<td style="text-align: left;">“raspberry pi”, jetson, “single-board computer”, testbed, “test bed”, prototype</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Because <em>“anomaly detection”</em> alone also matches fault, video and sensor-drift studies, it enters the core query only together with a column-C term: <strong>A AND (B OR (“anomaly detection” AND C))</strong>.</p>
+</section>
+<section id="database-and-queries" class="level2">
+<h2 class="anchored" data-anchor-id="database-and-queries">Database and queries</h2>
+<p><strong>Semantic Scholar</strong> <span class="citation" data-cites="Kinney2023">(<a href="#ref-Kinney2023" role="doc-biblioref"><span class="nocase">Kinney et al.</span> 2023</a>)</span> was searched through the bulk-search endpoint of its Academic Graph API. It supports a full Boolean query over titles and abstracts, exports complete records with citation counts and author identifiers, and is free, so the query and the date reproduce the result. Scopus and Web of Science need an institutional login through e-nformation; the mapped strings below are ready for that run.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Semantic Scholar (executed)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Scopus</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">Web of Science</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<pre class="text"><code>("edge computing" | "fog computing" | "multi-access edge computing" | "mobile edge computing" | "edge-of-things" | "edge intelligence" | "edge device" | "edge node" | "edge server" | "edge network" | "edge cluster" | "edge environment" | "edge layer" | "fog node" | cloudlet) + ("intrusion detection" | "attack detection" | "malware detection" | "threat detection" | "intrusion prevention" | "security monitoring" | "DDoS detection" | "botnet detection" | ("anomaly detection" + (security | attack | intrusion | malicious | cyberattack | cybersecurity | threat | malware | DDoS)))</code></pre>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<pre class="text"><code>TITLE-ABS-KEY ( "edge computing" OR "fog computing" OR "multi-access edge computing" OR "mobile edge computing" OR "edge-of-things" OR "edge intelligence" OR "edge device*" OR "edge node*" OR "edge server*" OR "edge network*" OR "edge cluster*" OR "edge environment*" OR "edge layer*" OR "fog node*" OR cloudlet* )
+AND ( TITLE-ABS-KEY ( "intrusion detection" OR "attack detection" OR "malware detection" OR "threat detection" OR "intrusion prevention" OR "security monitoring" OR "DDoS detection" OR "botnet detection" )
+  OR ( TITLE-ABS-KEY ( "anomaly detection" ) AND TITLE-ABS-KEY ( security OR attack* OR intrusion* OR malicious OR cyberattack* OR cybersecurity OR threat* OR malware OR DDoS ) ) )</code></pre>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<pre class="text"><code>TS=("edge computing" OR "fog computing" OR "multi-access edge computing" OR "mobile edge computing" OR "edge-of-things" OR "edge intelligence" OR "edge device*" OR "edge node*" OR "edge server*" OR "edge network*" OR "edge cluster*" OR "edge environment*" OR "edge layer*" OR "fog node*" OR cloudlet*)
+AND ( TS=("intrusion detection" OR "attack detection" OR "malware detection" OR "threat detection" OR "intrusion prevention" OR "security monitoring" OR "DDoS detection" OR "botnet detection")
+  OR ( TS=("anomaly detection") AND TS=(security OR attack* OR intrusion* OR malicious OR cyberattack* OR cybersecurity OR threat* OR malware OR DDoS)))</code></pre>
+</div>
+</div>
+</div>
+<section id="iterations-positioning-queries-and-reference-values" class="level3">
+<h3 class="anchored" data-anchor-id="iterations-positioning-queries-and-reference-values">Iterations, positioning queries and reference values</h3>
+<p>The search was started broad and narrowed step by step. The table gives the counts recorded on <strong>31 October 2026</strong> (Assignment 3) as reference values and the counts of the re-run on <strong>2026-12-08</strong> (11:03–11:06 UTC).</p>
+<div id="53de40ba" class="cell" data-execution_count="6">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="6">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 44%">
+<col style="width: 18%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Id</th>
+<th style="text-align: left;">Query</th>
+<th style="text-align: right;">31 Oct 2026</th>
+<th style="text-align: right;">Re-run</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">I0</td>
+<td style="text-align: left;">A (all of edge computing)</td>
+<td style="text-align: right;">60,834</td>
+<td style="text-align: right;">61,175</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">I1</td>
+<td style="text-align: left;">A AND security</td>
+<td style="text-align: right;">9,184</td>
+<td style="text-align: right;">9,278</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">I2</td>
+<td style="text-align: left;">A AND (B OR bare anomaly detection)</td>
+<td style="text-align: right;">1,740</td>
+<td style="text-align: right;">1,760</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">I3</td>
+<td style="text-align: left;">core query (adopted)</td>
+<td style="text-align: right;">1,322</td>
+<td style="text-align: right;">1,338</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">I3t</td>
+<td style="text-align: left;">core query + type filter (rejected)</td>
+<td style="text-align: right;">1,161</td>
+<td style="text-align: right;">1,174</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">core_D</td>
+<td style="text-align: left;">core AND D</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">36</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">core_E</td>
+<td style="text-align: left;">core AND E</td>
+<td style="text-align: right;">237</td>
+<td style="text-align: right;">220</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">core_F_lightweight</td>
+<td style="text-align: left;">core AND F (lightweight)</td>
+<td style="text-align: right;">364</td>
+<td style="text-align: right;">300</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">core_F_testbed</td>
+<td style="text-align: left;">core AND F (test bed)</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">101</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">core_D_E</td>
+<td style="text-align: left;">core AND D AND E</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">core_D_F_testbed</td>
+<td style="text-align: left;">core AND D AND F (test bed)</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">core_D_E_F_testbed</td>
+<td style="text-align: left;">core AND D AND E AND F (test bed)</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">D_B_any_environment</td>
+<td style="text-align: left;">D AND B, any environment</td>
+<td style="text-align: right;">440</td>
+<td style="text-align: right;">470</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section id="screening-and-export" class="level2">
+<h2 class="anchored" data-anchor-id="screening-and-export">Screening and export</h2>
+<p>The eligibility rules R1–R3 run as code; the title/abstract screening (EC1–EC3) is stored as a decision file. Details and numbers are on the <a href="./prisma.html">PRISMA</a> page. The corpus is exported in the <strong>Scopus CSV layout</strong>, which biblioshiny and VOSviewer <span class="citation" data-cites="vanEck2010">(<a href="#ref-vanEck2010" role="doc-biblioref">Eck and Waltman 2010</a>)</span> read directly.</p>
+</section>
+<section id="enrichment-with-openalex" class="level2">
+<h2 class="anchored" data-anchor-id="enrichment-with-openalex">Enrichment with OpenAlex</h2>
+<p>Semantic Scholar holds affiliations for under 2% of the authors in this field and no reference lists usable by bibliometrix. Each included paper was therefore matched to <strong>OpenAlex</strong> <span class="citation" data-cites="Priem2022">(<a href="#ref-Priem2022" role="doc-biblioref">Priem et al. 2022</a>)</span>, by DOI or by exact normalised title and year: 1,096 of 1,107 papers matched (1,072 by DOI, 24 by title), and 21,254 of the 21,443 distinct cited works were resolved.</p>
+</section>
+<section id="data-preparation" class="level2">
+<h2 class="anchored" data-anchor-id="data-preparation">Data preparation</h2>
+<ul>
+<li><strong>Keywords.</strong> OpenAlex keywords are cleaned like the <em>Synonyms</em> / <em>Terms to remove</em> options of biblioshiny (<code>config/keyword_cleaning.yaml</code>): 171 variants merged into 52 canonical terms, 46 terms that repeat the search vocabulary removed.</li>
+<li><strong>Controlled tags.</strong> The 71-term dictionary of Assignment 3 (methods, attacks, domains, platform and response, datasets) is applied to titles and abstracts.</li>
+<li><strong>Sources.</strong> Conference editions merged into one series, abbreviations expanded, capitalisation unified (the OpenRefine rules of Assignment 3, now in code).</li>
+<li><strong>Authors.</strong> OpenAlex author identifiers instead of short names, so that different people with the same short name (e.g.&nbsp;“Wang Y.”) are not merged.</li>
+</ul>
+</section>
+<section id="analyses" class="level2">
+<h2 class="anchored" data-anchor-id="analyses">Analyses</h2>
+<div id="0c64f054" class="cell" data-execution_count="7">
+<div class="cell-output cell-output-display cell-output-markdown" data-execution_count="7">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 48%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Menu (biblioshiny)</th>
+<th style="text-align: left;">Analyses</th>
+<th style="text-align: left;">Question answered</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Overview</td>
+<td style="text-align: left;">main information, annual production, life cycle, three-field plot</td>
+<td style="text-align: left;">is the field still growing; who publishes what, where</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sources</td>
+<td style="text-align: left;">Bradford’s law, local impact</td>
+<td style="text-align: left;">the core venues to watch</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Authors</td>
+<td style="text-align: left;">Lotka’s law, production over time, affiliations, countries (SCP/MCP)</td>
+<td style="text-align: left;">who does the research, how international</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Documents</td>
+<td style="text-align: left;">global vs.&nbsp;local citations, local cited references, RPYS, trend topics</td>
+<td style="text-align: left;">what the field builds on; new and fading topics</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SYNTHESIS – conceptual</td>
+<td style="text-align: left;">co-occurrence network, thematic map, thematic evolution, factorial analysis (MCA)</td>
+<td style="text-align: left;">themes, their relevance and development, where my topics sit</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SYNTHESIS – intellectual</td>
+<td style="text-align: left;">co-citation network, historiograph</td>
+<td style="text-align: left;">knowledge base and citation backbone</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">SYNTHESIS – social</td>
+<td style="text-align: left;">collaboration networks (authors, institutions, countries)</td>
+<td style="text-align: left;">groups and how isolated they are</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Clustering</td>
+<td style="text-align: left;">coupling map (documents)</td>
+<td style="text-align: left;">current research fronts and their impact</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Settings, the corresponding bibliometrix functions and the output tables are listed in <a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/blob/main/docs/05_analysis.md"><code>docs/05_analysis.md</code></a>. The methods behind them are co-word analysis and strategic diagrams <span class="citation" data-cites="Callon1991 Cobo2011">(<a href="#ref-Callon1991" role="doc-biblioref">Callon et al. 1991</a>; <a href="#ref-Cobo2011" role="doc-biblioref">Cobo et al. 2011</a>)</span>, co-citation <span class="citation" data-cites="Small1973">(<a href="#ref-Small1973" role="doc-biblioref">Small 1973</a>)</span>, bibliographic coupling <span class="citation" data-cites="Kessler1963">(<a href="#ref-Kessler1963" role="doc-biblioref">Kessler 1963</a>)</span>, historiographs <span class="citation" data-cites="Garfield2004">(<a href="#ref-Garfield2004" role="doc-biblioref">Garfield 2004</a>)</span>, RPYS <span class="citation" data-cites="Marx2014">(<a href="#ref-Marx2014" role="doc-biblioref">Marx et al. 2014</a>)</span>, association-strength normalisation <span class="citation" data-cites="vanEck2009">(<a href="#ref-vanEck2009" role="doc-biblioref">Eck and Waltman 2009</a>)</span> and Louvain clustering <span class="citation" data-cites="Blondel2008">(<a href="#ref-Blondel2008" role="doc-biblioref">Blondel et al. 2008</a>)</span>.</p>
+
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-Aria2017" class="csl-entry" role="listitem">
+Aria, Massimo, and Corrado Cuccurullo. 2017. <span>“Bibliometrix: An <span>R</span>-Tool for Comprehensive Science Mapping Analysis.”</span> <em>Journal of Informetrics</em> 11 (4): 959–75. <a href="https://doi.org/10.1016/j.joi.2017.08.007">https://doi.org/10.1016/j.joi.2017.08.007</a>.
+</div>
+<div id="ref-Aria2026" class="csl-entry" role="listitem">
+Aria, Massimo, Corrado Cuccurullo, Luca D’Aniello, and Maria Spano. 2026. <span>“Biblioshiny and the <span>SAAS</span> Workflow: An Integrated Framework for Transparent and Reproducible Science Mapping. <span>A</span> Demonstration Through the Replication of a Study.”</span> <em>Journal of Informetrics</em> 20 (3): 101837. <a href="https://doi.org/10.1016/j.joi.2026.101837">https://doi.org/10.1016/j.joi.2026.101837</a>.
+</div>
+<div id="ref-ACMCCS" class="csl-entry" role="listitem">
+Association for Computing Machinery. 2012. <em>The 2012 <span>ACM</span> Computing Classification System</em>. Https://dl.acm.org/ccs.
+</div>
+<div id="ref-Blondel2008" class="csl-entry" role="listitem">
+Blondel, Vincent D., Jean-Loup Guillaume, Renaud Lambiotte, and Etienne Lefebvre. 2008. <span>“Fast Unfolding of Communities in Large Networks.”</span> <em>Journal of Statistical Mechanics: Theory and Experiment</em>, P10008. <a href="https://doi.org/10.1088/1742-5468/2008/10/P10008">https://doi.org/10.1088/1742-5468/2008/10/P10008</a>.
+</div>
+<div id="ref-Callon1991" class="csl-entry" role="listitem">
+Callon, Michel, Jean-Pierre Courtial, and Françoise Laville. 1991. <span>“Co-Word Analysis as a Tool for Describing the Network of Interactions Between Basic and Technological Research: The Case of Polymer Chemistry.”</span> <em>Scientometrics</em> 22 (1): 155–205. <a href="https://doi.org/10.1007/BF02019280">https://doi.org/10.1007/BF02019280</a>.
+</div>
+<div id="ref-Cobo2011" class="csl-entry" role="listitem">
+Cobo, Manuel J., Antonio Gabriel López-Herrera, Enrique Herrera-Viedma, and Francisco Herrera. 2011. <span>“An Approach for Detecting, Quantifying, and Visualizing the Evolution of a Research Field: A Practical Application to the Fuzzy Sets Theory Field.”</span> <em>Journal of Informetrics</em> 5 (1): 146–66. <a href="https://doi.org/10.1016/j.joi.2010.10.002">https://doi.org/10.1016/j.joi.2010.10.002</a>.
+</div>
+<div id="ref-Donthu2021" class="csl-entry" role="listitem">
+Donthu, Naveen, Satish Kumar, Debmalya Mukherjee, Nitesh Pandey, and Weng Marc Lim. 2021. <span>“How to Conduct a Bibliometric Analysis: An Overview and Guidelines.”</span> <em>Journal of Business Research</em> 133: 285–96. <a href="https://doi.org/10.1016/j.jbusres.2021.04.070">https://doi.org/10.1016/j.jbusres.2021.04.070</a>.
+</div>
+<div id="ref-vanEck2009" class="csl-entry" role="listitem">
+Eck, Nees Jan van, and Ludo Waltman. 2009. <span>“How to Normalize Cooccurrence Data? <span>A</span>n Analysis of Some Well-Known Similarity Measures.”</span> <em>Journal of the American Society for Information Science and Technology</em> 60 (8): 1635–51. <a href="https://doi.org/10.1002/asi.21075">https://doi.org/10.1002/asi.21075</a>.
+</div>
+<div id="ref-vanEck2010" class="csl-entry" role="listitem">
+Eck, Nees Jan van, and Ludo Waltman. 2010. <span>“Software Survey: <span>VOSviewer</span>, a Computer Program for Bibliometric Mapping.”</span> <em>Scientometrics</em> 84 (2): 523–38. <a href="https://doi.org/10.1007/s11192-009-0146-3">https://doi.org/10.1007/s11192-009-0146-3</a>.
+</div>
+<div id="ref-Garfield2004" class="csl-entry" role="listitem">
+Garfield, Eugene. 2004. <span>“Historiographic Mapping of Knowledge Domains Literature.”</span> <em>Journal of Information Science</em> 30 (2): 119–45. <a href="https://doi.org/10.1177/0165551504042802">https://doi.org/10.1177/0165551504042802</a>.
+</div>
+<div id="ref-IEEEThesaurus" class="csl-entry" role="listitem">
+IEEE. 2023. <em><span>IEEE</span> Thesaurus</em>. Https://vocabularyserver.com/ieee/thesaurus/.
+</div>
+<div id="ref-Kessler1963" class="csl-entry" role="listitem">
+Kessler, Myer M. 1963. <span>“Bibliographic Coupling Between Scientific Papers.”</span> <em>American Documentation</em> 14 (1): 10–25. <a href="https://doi.org/10.1002/asi.5090140103">https://doi.org/10.1002/asi.5090140103</a>.
+</div>
+<div id="ref-Kinney2023" class="csl-entry" role="listitem">
+<span class="nocase">Kinney, Rodney et al.</span> 2023. <em>The <span>Semantic Scholar</span> Open Data Platform</em>. arXiv:2301.10140.
+</div>
+<div id="ref-Marx2014" class="csl-entry" role="listitem">
+Marx, Werner, Lutz Bornmann, Andreas Barth, and Loet Leydesdorff. 2014. <span>“Detecting the Historical Roots of Research Fields by Reference Publication Year Spectroscopy (<span>RPYS</span>).”</span> <em>Journal of the Association for Information Science and Technology</em> 65 (4): 751–64. <a href="https://doi.org/10.1002/asi.23089">https://doi.org/10.1002/asi.23089</a>.
+</div>
+<div id="ref-Priem2022" class="csl-entry" role="listitem">
+Priem, Jason, Heather Piwowar, and Richard Orr. 2022. <em><span>OpenAlex</span>: A Fully-Open Index of Scholarly Works, Authors, Venues, Institutions, and Concepts</em>. arXiv:2205.01833. <a href="https://doi.org/10.48550/arXiv.2205.01833">https://doi.org/10.48550/arXiv.2205.01833</a>.
+</div>
+<div id="ref-Small1973" class="csl-entry" role="listitem">
+Small, Henry. 1973. <span>“Co-Citation in the Scientific Literature: A New Measure of the Relationship Between Two Documents.”</span> <em>Journal of the American Society for Information Science</em> 24 (4): 265–69. <a href="https://doi.org/10.1002/asi.4630240406">https://doi.org/10.1002/asi.4630240406</a>.
+</div>
+</div></section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/Andrei-Sturza\.github\.io\/edge-security-bibliometrics\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Andrei Sturza · Methodology of Research, AIDC, West University of Timișoara · 2026</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/blob/main/site/methodology.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li><li><a href="https://github.com/Andrei-Sturza/edge-security-bibliometrics/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+<p>Code MIT · data: Semantic Scholar, OpenAlex (CC0)</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
