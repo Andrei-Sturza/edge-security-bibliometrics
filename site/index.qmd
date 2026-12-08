@@ -67,6 +67,3 @@ of 35 documents and ten core sources to keep watching.
 | [Science mapping](synthesis.qmd) | the SYNTHESIS menu of bibliometrix: conceptual, intellectual and social structure |
 | [Reading list](reading-list.qmd) | documents and sources selected for the next stage |
 | [Reproducibility](reproducibility.qmd) | environment, how to re-run every step, reference values and how today's run compares |
-
-The work continues my earlier assignments: the research idea (Assignments 1–2), the search methodology and
-quantitative findings (Assignment 3) and the science-mapping study (Assignment 4).

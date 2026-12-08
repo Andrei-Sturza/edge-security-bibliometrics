@@ -1,11 +1,10 @@
 # Reproduce the whole investigation:  make all
 # Individual steps can be run on their own (they read the previous step's output).
 PY ?= python
-LATEXMK ?= latexmk -pdf -interaction=nonstopmode -halt-on-error
 
-.PHONY: all data search screen enrich corpus analysis figures tables paper site test clean
+.PHONY: all data search screen enrich corpus analysis figures tables site test clean
 
-all: data analysis tables figures paper
+all: data analysis tables figures
 
 data: search screen enrich corpus
 
@@ -23,14 +22,12 @@ figures: tables     ## 6  networks / flows (matplotlib) + pgfplots figures (LaTe
 	$(PY) scripts/06_figures.py
 	cd paper/figures && for f in annual mean_tc bradford lotka countries rpys trend_topics thematic_map authors_time prisma; do \
 	  pdflatex -interaction=nonstopmode -halt-on-error $$f.tex > /dev/null || exit 1; done; rm -f *.aux *.log
-tables:            ## 7  LaTeX tables for the paper
+tables:            ## 7  LaTeX tables and PRISMA numbers
 	$(PY) scripts/07_paper_tables.py
-paper:             ## Assignment 4 paper (IEEEtran)
-	cd paper && $(LATEXMK) main.tex
 site:              ## Assignment 5 website (Quarto)
 	$(PY) scripts/08_site_assets.py
 	cd site && quarto render
 test:
 	$(PY) -m pytest -q
 clean:
-	cd paper && latexmk -C main.tex; rm -rf site/_site site/.quarto
+	rm -rf site/_site site/.quarto

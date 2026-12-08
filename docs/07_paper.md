@@ -1,11 +1,9 @@
-# Step 7 – Paper tables and build (`scripts/07_paper_tables.py`, `paper/`)
+# Step 7 – LaTeX tables and PRISMA numbers (`scripts/07_paper_tables.py`)
 
-`07_paper_tables.py` writes the bodies of the paper's tables and the PRISMA numbers as LaTeX to `paper/generated/`,
-so that no number in a table is typed by hand. Then:
+`07_paper_tables.py` writes the result tables and the PRISMA numbers as LaTeX to `paper/generated/`,
+so that no number in a table is typed by hand. The PRISMA flow diagram (`paper/figures/prisma.tex`, step 6) reads its
+numbers from there, so this step runs before the figures:
 
 ```bash
-make figures tables paper      # → paper/main.pdf (IEEEtran, conference)
+make tables      # → paper/generated/*.tex
 ```
-
-On Overleaf: upload the `paper/` folder together with `outputs/figures/` (keep the relative path `../outputs/figures`)
-or change `\fig` in `main.tex` to the new location.

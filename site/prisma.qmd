@@ -34,9 +34,9 @@ md(pd.DataFrame([(a, b, f"{c:,}") for a, b, c in rows], columns=["Phase", "Step"
 
 | # | Item | Where / how it is addressed |
 |---|---|---|
-| 1 | Title | Identified as a bibliometric investigation (paper title, site title) |
-| 2 | Abstract | Paper abstract |
-| 3 | Rationale | [Home](index.qmd); paper, Section I |
+| 1 | Title | Identified as a bibliometric investigation (site title) |
+| 2 | Abstract | Summary on [Home](index.qmd) |
+| 3 | Rationale | [Home](index.qmd) |
 | 4 | Objectives | RO1–RO5 and SQ1–SQ4 ([Methodology](methodology.qmd#scope)) |
 | 5 | Eligibility criteria | Boundaries table; rules R1–R3 and EC1–EC3 (`docs/02_screening.md`) |
 | 6 | Information sources | Semantic Scholar (searched), OpenAlex (enrichment only); dates on [Methodology](methodology.qmd#database-and-queries) |
@@ -56,7 +56,7 @@ md(pd.DataFrame([(a, b, f"{c:,}") for a, b, c in rows], columns=["Phase", "Step"
 | 20 | Results of syntheses | [Science mapping](synthesis.qmd) |
 | 21 | Reporting biases | Not applicable |
 | 22 | Certainty of evidence | Not applicable |
-| 23 | Discussion | Paper, Sections III–VI; [Reproducibility](reproducibility.qmd#limitations) |
+| 23 | Discussion | [Performance analysis](performance.qmd), [Science mapping](synthesis.qmd); [limitations](reproducibility.qmd#limitations) |
 | 24 | Registration and protocol | Not registered; the protocol is `config/search.yaml` + `docs/`, versioned in git |
 | 25 | Support | None |
 | 26 | Competing interests | None |

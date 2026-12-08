@@ -2,7 +2,6 @@
 
 The analyses follow the menus of biblioshiny (bibliometrix 5.x, SAAS workflow) and re-implement the definitions of
 the corresponding bibliometrix functions in Python (`src/edgebib/descriptive.py`, `src/edgebib/science_mapping.py`).
-`r/bibliometrix_analysis.R` runs the original functions with the same settings for a cross-check.
 
 | biblioshiny menu | Analysis | bibliometrix function | Settings used | Output table(s) |
 |---|---|---|---|---|
